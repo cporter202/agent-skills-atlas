@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="22" viewBox="0 0 128 22">
+  <title>CATEGORIES 12</title>
+  <rect width="92" height="22" fill="#555"/>
+  <rect x="92" width="36" height="22" fill="#4a8000"/>
+  <g text-anchor="middle" fill="#fff" font-family="Verdana, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">
+    <text x="46" y="15">CATEGORIES</text>
+    <text x="110" y="15">12</text>
+  </g>
+</svg>

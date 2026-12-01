@@ -3,10 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://agentskillsatlas.com/skills/"><img src="assets/search.svg" height="28" alt="Search the Atlas"></a>
-  <a href="#browse-by-category"><img src="assets/categories.svg" height="28" alt="Browse categories"></a>
-  <a href="https://agentskillsatlas.com/guide/"><img src="assets/install-guide.svg" height="28" alt="Install guide"></a>
+  <a href="https://agentskillsatlas.com/skills/"><img src="assets/badge-skills.svg" height="22" alt="SKILLS 141,783"></a>
+  <a href="#browse-by-category"><img src="assets/badge-categories.svg" height="22" alt="CATEGORIES 12"></a>
+  <a href="https://agentskillsatlas.com"><img src="assets/badge-catalog.svg" height="22" alt="CATALOG LIVE"></a>
 </p>
+
+**[Search the Atlas](https://agentskillsatlas.com/skills/)** · **[Install guide](https://agentskillsatlas.com/guide/)**
 
 # Agent Skills Atlas
 
