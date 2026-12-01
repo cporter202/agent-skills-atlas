@@ -6,6 +6,20 @@
 
 | Skill on Atlas | What it does | Author | Language |
 | --- | --- | --- | --- |
+| [Install Effect Package](https://agentskillsatlas.com/skill/?id=dd289cff924f58117478e988) | Install &#64;effect&#47; packages safely&#46; | mattpocock | English |
+| [Instinct Apply](https://agentskillsatlas.com/skill/?id=862aee66c22ddc21a32666a5) | Surfaces relevant instincts during work&#46; | humanplane | English |
+| [Intent First](https://agentskillsatlas.com/skill/?id=37d51691224fa893018ea9a1) | Clarify user intent before executing tasks&#46; | j&#45;token | English |
+| [Interfaces That Feel](https://agentskillsatlas.com/skill/?id=474e3a9b89158cce1365cfa8) | Apply an emotional resonance lens to any UI&#46; | Owl&#45;Listener | English |
+| [Interfaze](https://agentskillsatlas.com/skill/?id=cd6413abb96977dea94d0a69) | Interfaze API for deterministic AI models&#46; | vm0&#45;ai | English |
+| [Issues Deduplication](https://agentskillsatlas.com/skill/?id=0717e6f3e8b16083a44f3c2a) | Handles deduplication of YouTrack issues&#46; | JetBrains | English |
+| [Items and Distribution](https://agentskillsatlas.com/skill/?id=d97bd298ff05b37613aff707) | Item distribution patterns for Valkyrie MoM&#46; | thijs&#45;hakkenberg | English |
+| [Iterate PR](https://agentskillsatlas.com/skill/?id=069236a3f3243f4320459f21) | Iterate on a PR until CI passes&#46; | bg&#45;szy | English |
+| [Ivkova Slava Likovi Chat](https://agentskillsatlas.com/skill/?id=594f9276455bdc369e04fda3) | Character chat skill for Ivkova slava&#46; | sasa5linkar | English |
+| [Jira Workflow](https://agentskillsatlas.com/skill/?id=bc960812a67a119c70af2683) | Orchestrate Jira workflows end&#45;to&#45;end&#46; | bg&#45;szy | English |
+| [Jj Resolve Conflicts](https://agentskillsatlas.com/skill/?id=f6b1a1d75504ee792cf98e35) | Resolve conflicts in the current jj commit&#46; | TomerAberbach | English |
+| [Jotai Patterns](https://agentskillsatlas.com/skill/?id=1ffe65925bf1a96a8f501501) | Jotai atomic state management patterns&#46; | MolcajeteAI | English |
+| [Jupyter Notebooks](https://agentskillsatlas.com/skill/?id=882de909aee7e8044925266f) | Jupyter notebook execution MCP server&#46; | rogue&#45;dev&#45;studio | English |
+| [Kimi Datasource](https://agentskillsatlas.com/skill/?id=cc0b6844a2acf030e43898fc) | Universal data&#45;source assistant&#46; | wangyuahn | English |
 | [Kudosity Sms](https://agentskillsatlas.com/skill/?id=eddcc17136c26b3a7cc62c93) | Send SMS messages via the Kudosity platform&#46; | kudosity | English |
 | [Langgraph Human in Loop](https://agentskillsatlas.com/skill/?id=91204eb29429e9ec7c9ae50b) | LangGraph human&#45;in&#45;the&#45;loop patterns&#46; | SkillForge | English |
 | [Langgraph Parallel](https://agentskillsatlas.com/skill/?id=5a2d0f4502d287224fdd6a1b) | LangGraph parallel execution patterns&#46; | SkillForge | English |
@@ -292,19 +306,5 @@
 | [Update Item](https://agentskillsatlas.com/skill/?id=faad8dc4d3e5f6ddf65325ad) | Update item in live Sanka&#46; | sankaHQ | English |
 | [Update PR Body](https://agentskillsatlas.com/skill/?id=57e79400b144e4e7b6ad8b1e) | Update the body of a GitHub pull request&#46; | allenai | English |
 | [Updating Dependencies](https://agentskillsatlas.com/skill/?id=f4ed008d74380bff44461245) | Update Elixir&#47;Phoenix dependencies safely&#46; | xu&#45;chris | English |
-| [Upload Expense Attachment](https://agentskillsatlas.com/skill/?id=ae65b91b39c0db82c9efccec) | Upload expense attachment into live Sanka&#46; | sankaHQ | English |
-| [Upload Img](https://agentskillsatlas.com/skill/?id=fa06046c972c9c08a187cdf7) | 이미지를 GitHub 저장소에 업로드하고 URL을 반환한다&#46; | kssumin | English |
-| [Upstash Qstash V2](https://agentskillsatlas.com/skill/?id=b0b56152b545dc36b1d35034) | Upstash QStash workflow skill&#46; | sickn33 | English |
-| [Use Case Layer](https://agentskillsatlas.com/skill/?id=15ccc8bbfa31a915e80c6103) | Use&#45;case layer conventions for NestJS DDD&#46; | mthang1801 | English |
-| [Using Agent Skills](https://agentskillsatlas.com/skill/?id=dd3d493da43299e825a31aed) | Discovers and invokes agent skills&#46; | addyosmani | English |
-| [Using Cloud CLI](https://agentskillsatlas.com/skill/?id=40bd56a9408581e080b17a6f) | Cloud CLI patterns for GCP and AWS&#46; | alexei&#45;led | English |
-| [Using Ecosystem](https://agentskillsatlas.com/skill/?id=23131b0cabf6123c5bddb160) | Ecosystem discovery advisor&#46; | krzysztofsurdy | English |
-| [Using Loreconvo](https://agentskillsatlas.com/skill/?id=ea47d56e56917a174ef7a20e) | Overview and orientation for LoreConvo&#46; | labyrinth&#45;analytics | English |
-| [Using Loredocs](https://agentskillsatlas.com/skill/?id=dc543c46864e07c28f18a60a) | Overview and orientation for LoreDocs&#46; | labyrinth&#45;analytics | English |
-| [Vault Setup](https://agentskillsatlas.com/skill/?id=0067075f309808348ae21f2a) | Interactive Obsidian vault configurator&#46; | bg&#45;szy | English |
-| [Verify Before Trust](https://agentskillsatlas.com/skill/?id=273478b7bec29b873ea2adb3) | Verification protocol for agent outputs&#46; | ejacklab | English |
-| [Victoria Metrics](https://agentskillsatlas.com/skill/?id=2c99eb8452f1fbbab02ca211) | Route to the correct VictoriaMetrics skill&#46; | Aidas&#45;dev | English |
-| [Visual Creation](https://agentskillsatlas.com/skill/?id=09df5ab3dc11ad5c7747a4f9) | AI image and video generation&#46; | yzavyas | English |
-| [Voicemode](https://agentskillsatlas.com/skill/?id=d74f24af811af430221ac136) | Voice interaction for Claude Code&#46; | mbailey | English |
 
 [← Previous](page-128.md) · [Next →](page-130.md) · [First page](README.md) · [All categories](../README.md)

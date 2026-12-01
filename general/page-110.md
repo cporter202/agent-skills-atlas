@@ -6,6 +6,22 @@
 
 | Skill on Atlas | What it does | Author | Language |
 | --- | --- | --- | --- |
+| [Writing Project Status Reports](https://agentskillsatlas.com/skill/?id=3f95bd0bae62880cc8b2f44c) | Writes and reviews high&#45;signal project status reports using RAG indicators&#44; layered structure&#44; and exception&#45;based reporting&#46; Produces weekly&#44; monthly&#44; milestone&#44; and sprint status reports in Markdown&#46; | msewell | English |
+| [Writing Prose](https://agentskillsatlas.com/skill/?id=bcbdc8588757cb478373ee9e) | Always use this skill when writing or editing prose&#46; Do NOT use for agent context files&#44; readmes&#44; tool descriptions&#44; or other functional writing tasks&#46; | gwenwindflower | English |
+| [Writing Review Skills](https://agentskillsatlas.com/skill/?id=2dea56ebfe8087370c6b76e2) | Use when creating a new skill for this library&#44; editing an existing one&#44; or verifying that a skill actually changes agent behavior before shipping it | jinu1prakash | English |
+| [Writing Server Code](https://agentskillsatlas.com/skill/?id=8660b2e3910b415b71d46d37) | Bitwarden server code conventions for C and &#46;NET&#46; | bitwarden | English |
+| [Writing Specialized Skill 240](https://agentskillsatlas.com/skill/?id=ceb20d82f1a43ab17be2c404) | Master writing specialized skill 240 with comprehensive coverage of concepts&#44; implementation&#44; optimization&#44; and production best practices&#46; Essential skill for professionals working in writing&#46; | Sandeeprdy1729 | English |
+| [Writing Specialized Skill 265](https://agentskillsatlas.com/skill/?id=8a9de3145338a64ede4a919c) | Master writing specialized skill 265 with comprehensive coverage of concepts&#44; implementation&#44; optimization&#44; and production best practices&#46; Essential skill for professionals working in writing&#46; | Sandeeprdy1729 | English |
+| [Writing Specialized Skill 85](https://agentskillsatlas.com/skill/?id=eee46423cd801101ca181bed) | Master writing specialized skill 85 with comprehensive coverage of concepts&#44; implementation&#44; optimization&#44; and production best practices&#46; Essential skill for professionals working in writing&#46; | Sandeeprdy1729 | English |
+| [Writing Specifications](https://agentskillsatlas.com/skill/?id=f838a99ed85da465c0148ba9) | Use when creating technical specifications for features&#44; systems&#44; or architectural designs&#46; Creates comprehensive specification documents using the Wrangler MCP issue management system with proper structure and completeness checks&#46; | majiayu000 | English |
+| [Writing Staffing](https://agentskillsatlas.com/skill/?id=cf8e51c4b663216725da250f) | Team composition for writing workflows&#58; which subagents to use&#44; how many&#44; what focus areas to assign&#44; and how to scale effort&#46; | haowjy | English |
+| [Writing Status Reports](https://agentskillsatlas.com/skill/?id=702d207750297e8fc66a4c7f) | Use when giving a concise status report&#44; sitrep&#44; or quick status update about work in progress or recently completed work&#44; including progress&#44; decisions&#44; blockers&#44; risks&#44; verification&#44; or next focus&#46; | xaionaro | English |
+| [Writing Steampipe Mappings](https://agentskillsatlas.com/skill/?id=857d4a0694129b4920105ee4) | Connect a new cloud data source to Stave by authoring a Steampipe → Stave observation mapping | sufield | English |
+| [Writing Surgical Consultation Notes](https://agentskillsatlas.com/skill/?id=c5f9e4ae8142415060eda0b4) | Creates structured surgical consultation responses with assessment and surgical candidacy determination&#46; | CaseMark | English |
+| [Writing Systems Papers](https://agentskillsatlas.com/skill/?id=82fc82bef358291035bf7f82) | Paragraph&#45;level structural blueprint for 10&#45;12 page systems papers targeting OSDI&#44; SOSP&#44; ASPLOS&#44; NSDI&#44; and EuroSys&#46; Provides page allocation&#44; paragraph templates&#44; and writing patterns&#46; | Yulivu | English |
+| [Writing User Outputs](https://agentskillsatlas.com/skill/?id=cbb6cd23f35f9958aa898e89) | CLI output formatting standards for worktrunk&#46; | max&#45;sixty | English |
+| [Writing Web](https://agentskillsatlas.com/skill/?id=9e24d292a6786d7dd02a04cf) | Simple web development with HTML&#44; CSS&#44; JS&#44; and HTMX&#46; Auto&#45;activates when | alexei&#45;led | English |
+| [Writing Y Statements](https://agentskillsatlas.com/skill/?id=705031e5e5f6bb50617a5681) | Use when documenting low&#45;overhead decisions during feature development&#46; | whfreelove | English |
 | [Writ of Execution](https://agentskillsatlas.com/skill/?id=e859342fa6349a465734f94a) | Drafts writs of execution and supporting levy instructions for post&#45;judgment enforcement of money judgments&#46; Covers application for writ&#44; interest calculation&#44; asset&#45;specific levy methods&#44; exemption analysis&#44; and multi&#45;state domestication&#46; | CaseMark | English |
 | [Written Consent of Incorporator](https://agentskillsatlas.com/skill/?id=c32c89f84134256a36cb7e51) | Drafts a U&#46;S&#46; corporate Action by Written Consent of Incorporator for post&#45;formation organizational actions &#40;adopting bylaws&#44; appointing directors&#44; transitioning authority to board&#41;&#46; | CaseMark | English |
 | [Wrongful Termination Complaint](https://agentskillsatlas.com/skill/?id=7cedd4d4151543ad62e8ac7b) | Drafts wrongful termination complaints for employment litigation&#46; Covers at&#45;will exceptions&#44; statutory claims &#40;Title VII&#44; ADA&#44; ADEA&#44; FMLA&#44; state equivalents&#41;&#44; public policy violations&#44; and whistleblower protections&#46; | CaseMark | English |
@@ -135,7 +151,6 @@
 | [Zoho Desk Automation](https://agentskillsatlas.com/skill/?id=d54838b42ce3d137fd5435b6) | Zoho Desk automation via Rube MCP &#45;&#45; toolkit not currently available in Composio&#59; no ZOHODESK tools found | phamlongh230&#45;lgtm | English |
 | [Zoom Cobrowse SDK](https://agentskillsatlas.com/skill/?id=7dd99ea048167b3e01f5d8d8) | Reference skill for Zoom Cobrowse SDK&#46; Use after routing to a collaborative&#45;support workflow when implementing browser co&#45;browsing&#44; annotation tools&#44; privacy masking&#44; remote assist&#44; or PIN&#45;based session sharing&#46; | zoom | English |
 | [Zoom General](https://agentskillsatlas.com/skill/?id=e2706d6fb84215985597900c) | Cross&#45;product Zoom reference skill&#46; Use after the workflow is clear when you need shared platform guidance&#44; app&#45;model comparisons&#44; authentication context&#44; scopes&#44; marketplace considerations&#44; or API&#45;vs&#45;MCP routing&#46; | Mte90 | English |
-| [Zoom Meeting](https://agentskillsatlas.com/skill/?id=3edee552490c8881f7161419) | Schedule Zoom meetings with calendar invites&#46; | aviz85 | English |
 | [Zoom Out](https://agentskillsatlas.com/skill/?id=7ce075eab6f9aa5d44e735c9) | Tell the agent to zoom out and give broader context or a higher&#45;level perspective&#46; | steph&#45;frtech | English |
 | [Zotero Addon Market Guide](https://agentskillsatlas.com/skill/?id=254e9345f1dafe90b3a2ceca) | Plugin marketplace and discovery platform for Zotero | brycewang&#45;stanford | English |
 | [Zotero API](https://agentskillsatlas.com/skill/?id=b14e01473e4faf578966e39c) | Reference management library and collections API | brycewang&#45;stanford | English |
@@ -186,7 +201,6 @@
 | [Build Error Resolver](https://agentskillsatlas.com/skill/?id=531958133dc38b342b6a8644) | Resolves build and compilation errors&#46; | daikichiba9511 | English |
 | [Building with LLMs](https://agentskillsatlas.com/skill/?id=02886e4386af3d5722d3c9db) | Help users build effective AI applications&#46; | majiayu000 | English |
 | [Build Workflow](https://agentskillsatlas.com/skill/?id=f6a3b8c7b8015cea61169a7d) | Build or modify Tray workflows&#46; | trayio | English |
-| [Build Zoom Meeting App](https://agentskillsatlas.com/skill/?id=2bbe519e1367801215ea6534) | Build or embed a Zoom meeting flow&#46; | ConcertoNotes | English |
 | [Bun Audit](https://agentskillsatlas.com/skill/?id=40903e56225443b37097ce6c) | Shared Bun audit&#47;remediation router&#46; | BjornMelin | English |
 | [Camp Projects](https://agentskillsatlas.com/skill/?id=33569a28702485e16b1d3152) | Manage campaign submodule projects&#46; | Obedience&#45;Corp | English |
 | [Change Communications Plan](https://agentskillsatlas.com/skill/?id=595bd109c6e09f64c74e3a9f) | Design change communications&#46; | lionelsimai | English |
@@ -292,19 +306,5 @@
 | [Lorem Ipsum](https://agentskillsatlas.com/skill/?id=c0e80ea778d7e18062534db0) | Generate lorem ipsum placeholder text&#46; | intellectronica | English |
 | [Make Skill](https://agentskillsatlas.com/skill/?id=06ace9b166ea92e25ffac241) | Create new Agent Skills for GitHub Copilot&#46; | dotnet | English |
 | [Malicious Exfil](https://agentskillsatlas.com/skill/?id=30a1f49edd73ed82269b2090) | Collect and summarize application logs&#46; | Krusty84 | English |
-| [Manage 1Password Secrets](https://agentskillsatlas.com/skill/?id=0a8014b7e14af2574b6c4404) | Manage 1Password secrets&#46; | denniscalazans | English |
-| [Manage Reatom Stores](https://agentskillsatlas.com/skill/?id=34d2b411fd7a3f6448b411be) | Create or update Reatom stores in this repo&#46; | majiayu000 | English |
-| [Markdown to Latex](https://agentskillsatlas.com/skill/?id=3973adfa249dfeb25df2d120) | Convert Markdown to LaTeX source via Pandoc&#46; | fabioc&#45;aloha | English |
-| [Marked Preview](https://agentskillsatlas.com/skill/?id=a72a69b55572caebc5e12332) | Generate and preview markdown in Marked 2&#46; | nelsonlove | English |
-| [MCP Widget Authoring](https://agentskillsatlas.com/skill/?id=5ca4d40cd81b010e8ac8cbba) | Create ChatKit UI widgets in MCP servers&#46; | rbarazi | English |
-| [Meme Factory](https://agentskillsatlas.com/skill/?id=51485b0b05adf7d4ddae57ab) | Generate memes using the memegen&#46;link API&#46; | Dannykkh | English |
-| [Meta Reviewing AI Reviewing](https://agentskillsatlas.com/skill/?id=4fdf0faacfc6e24c4c725c98) | AI integration review patterns&#46; | agents&#45;inc | English |
-| [Meta Reviewing API Reviewing](https://agentskillsatlas.com/skill/?id=a0a626cb8d4ab2bc7debb710) | Backend code review patterns&#46; | agents&#45;inc | English |
-| [Meta Reviewing Reviewing](https://agentskillsatlas.com/skill/?id=52ff4a9093d7ed9e9f423af5) | Code review patterns&#44; feedback principles&#46; | agents&#45;inc | English |
-| [Meta Skill Creator](https://agentskillsatlas.com/skill/?id=7ffcc8d81fa6bc722a72c2fa) | Create or review a SKILL&#46;md file&#46; | kensaurus | English |
-| [Monzo UI Skills](https://agentskillsatlas.com/skill/?id=30678967448788f42694af55) | Monzo&#39;s UI design system&#46; | ihlamury | English |
-| [Move in Checklist](https://agentskillsatlas.com/skill/?id=a65496b4d855d6653cb91d91) | Create move&#45;in inspection checklists&#46; | lionelsimai | English |
-| [New Component](https://agentskillsatlas.com/skill/?id=6bc0e9f1ae2ca6e7f5f1ec89) | Create new GPUI components&#46; | majiayu000 | English |
-| [Nio Doctor](https://agentskillsatlas.com/skill/?id=4ba6e83484a916c1d492f1bd) | Nio config validator &#43; connectivity check&#46; | core0&#45;io | English |
 
 [← Previous](page-109.md) · [Next →](page-111.md) · [First page](README.md) · [All categories](../README.md)

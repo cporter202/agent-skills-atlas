@@ -6,6 +6,20 @@
 
 | Skill on Atlas | What it does | Author | Language |
 | --- | --- | --- | --- |
+| [Acestep Docs](https://agentskillsatlas.com/skill/?id=65a66e98c882f58c39822772) | ACE&#45;Step documentation and troubleshooting&#46; | diskfoexe | English |
+| [Ac Parallel Coordinator](https://agentskillsatlas.com/skill/?id=809cd46da388229e14aca43b) | Coordinate parallel autonomous operations&#46; | diegosouzapw | English |
+| [Acuris Address](https://agentskillsatlas.com/skill/?id=748d4d5f12162ddc701dc548) | Acuris Address Validation &#38; Geocoding APIs&#46; | Acuris&#45;GmbH | English |
+| [Add AI Provider](https://agentskillsatlas.com/skill/?id=c71c0a3620764f3beb368150) | Add a new AI provider integration to GitLens | iice257 | English |
+| [Add Gmail](https://agentskillsatlas.com/skill/?id=bc7730b629f3ff6efcd39772) | Add Gmail read and send integration | betaclaw | English |
+| [Adding Commands](https://agentskillsatlas.com/skill/?id=3e303b9af954ea26bb73bd41) | How to add new CLI commands to flow&#46; | milldr | English |
+| [Adding Tweets](https://agentskillsatlas.com/skill/?id=08bf1ec9c26f72d641f8a558) | Add tweets to the Second Brain&#46; | alexanderop | English |
+| [Add Model Bundle](https://agentskillsatlas.com/skill/?id=b0b9d5251ef769c76cecb880) | Add or update UniRL model package support&#46; | Tencent&#45;Hunyuan | English |
+| [Add Tool](https://agentskillsatlas.com/skill/?id=992e7eacd5679d50048a98e8) | Add a new tool to the dotfiles repository&#46; | ooloth | English |
+| [Add Video](https://agentskillsatlas.com/skill/?id=6de0161671d8d2f5b57fb745) | Add a video recording to an existing talk&#46; | timdamen | English |
+| [Admin GCP](https://agentskillsatlas.com/skill/?id=7bb8d6c761c524d50be77508) | Google Cloud Platform administration&#46; | akarelin | English |
+| [Adr Code Traceability](https://agentskillsatlas.com/skill/?id=d264bc9aa5dc44b449232635) | Add ADR references to code for traceability&#46; | terrylica | English |
+| [Aegis Operator](https://agentskillsatlas.com/skill/?id=3b62d74ac5ae8b1184c61588) | Operate Aegis inside Claude Code&#46; | HaloForgeAI | English |
+| [Agent Authoring](https://agentskillsatlas.com/skill/?id=75389fb3e60fdb9ede8c4228) | Guide for authoring specialized AI agents&#46; | diegosouzapw | English |
 | [Agent Dev](https://agentskillsatlas.com/skill/?id=ff085a936528a898de3e0977) | Dev server process manager for AI agents&#46; | arnavsurve | English |
 | [Agenticx Quickstart](https://agentskillsatlas.com/skill/?id=9d732e18c99069ae2c8b8062) | AgenticX zero&#45;to&#45;hero quickstart guide&#46; | opencue | English |
 | [Agent Memory Snapshot](https://agentskillsatlas.com/skill/?id=13f96e890ae0569d6706f881) | 세션 상태를 압축 스냅샷으로 변환하여 서브에이전트 프롬프트에 주입&#46; | Yoodaddy0311 | English |
@@ -292,19 +306,5 @@
 | [Incremental Skill](https://agentskillsatlas.com/skill/?id=635a532c5d48aebd9478f3d7) | Delivers changes incrementally&#46; | kinqsradiollc | English |
 | [Index Assets](https://agentskillsatlas.com/skill/?id=13cfb417bb50b188f8e364c1) | Index brand photo library using AI vision&#46; | indranilbanerjee | English |
 | [Initiate Task](https://agentskillsatlas.com/skill/?id=9b0863355c2e4ac8a9844cab) | Canonical task creation skill for this repo&#46; | Eys&#45;55 | English |
-| [Install Effect Package](https://agentskillsatlas.com/skill/?id=dd289cff924f58117478e988) | Install &#64;effect&#47; packages safely&#46; | mattpocock | English |
-| [Instinct Apply](https://agentskillsatlas.com/skill/?id=862aee66c22ddc21a32666a5) | Surfaces relevant instincts during work&#46; | humanplane | English |
-| [Intent First](https://agentskillsatlas.com/skill/?id=37d51691224fa893018ea9a1) | Clarify user intent before executing tasks&#46; | j&#45;token | English |
-| [Interfaces That Feel](https://agentskillsatlas.com/skill/?id=474e3a9b89158cce1365cfa8) | Apply an emotional resonance lens to any UI&#46; | Owl&#45;Listener | English |
-| [Interfaze](https://agentskillsatlas.com/skill/?id=cd6413abb96977dea94d0a69) | Interfaze API for deterministic AI models&#46; | vm0&#45;ai | English |
-| [Issues Deduplication](https://agentskillsatlas.com/skill/?id=0717e6f3e8b16083a44f3c2a) | Handles deduplication of YouTrack issues&#46; | JetBrains | English |
-| [Items and Distribution](https://agentskillsatlas.com/skill/?id=d97bd298ff05b37613aff707) | Item distribution patterns for Valkyrie MoM&#46; | thijs&#45;hakkenberg | English |
-| [Iterate PR](https://agentskillsatlas.com/skill/?id=069236a3f3243f4320459f21) | Iterate on a PR until CI passes&#46; | bg&#45;szy | English |
-| [Ivkova Slava Likovi Chat](https://agentskillsatlas.com/skill/?id=594f9276455bdc369e04fda3) | Character chat skill for Ivkova slava&#46; | sasa5linkar | English |
-| [Jira Workflow](https://agentskillsatlas.com/skill/?id=bc960812a67a119c70af2683) | Orchestrate Jira workflows end&#45;to&#45;end&#46; | bg&#45;szy | English |
-| [Jj Resolve Conflicts](https://agentskillsatlas.com/skill/?id=f6b1a1d75504ee792cf98e35) | Resolve conflicts in the current jj commit&#46; | TomerAberbach | English |
-| [Jotai Patterns](https://agentskillsatlas.com/skill/?id=1ffe65925bf1a96a8f501501) | Jotai atomic state management patterns&#46; | MolcajeteAI | English |
-| [Jupyter Notebooks](https://agentskillsatlas.com/skill/?id=882de909aee7e8044925266f) | Jupyter notebook execution MCP server&#46; | rogue&#45;dev&#45;studio | English |
-| [Kimi Datasource](https://agentskillsatlas.com/skill/?id=cc0b6844a2acf030e43898fc) | Universal data&#45;source assistant&#46; | wangyuahn | English |
 
 [← Previous](page-127.md) · [Next →](page-129.md) · [First page](README.md) · [All categories](../README.md)
