@@ -1,0 +1,24 @@
+# Engineering · Ef
+
+[← Back](../../titles-e.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Efcore D2 Db Diagram](https://agentskillsatlas.com/skill/?id=76e5e5895b87ee39ce1d25d9) | Generate D2 database diagrams from Entity Framework Core models&#46; USE FOR&#58; EF Core database diagram&#44; Entity Framework Core ERD&#44; DbContext diagram&#44; C entity relationship diagram&#44; PostgreSQL schema visualization&#44; generate &#46;d2 file from EF… | ndesv21 | English |
+| [Effect](https://agentskillsatlas.com/skill/?id=89eb6971aa5c9d6d56d872d7) | Effect TypeScript best practices&#46; | akshatagarwl | English |
+| [Effect Encore](https://agentskillsatlas.com/skill/?id=5ea3e8fc6671ac2e4a350c37) | Declarative actors and durable workflows for &#64;effect&#47;cluster&#46; | cevr | English |
+| [Effective Testing Methods](https://agentskillsatlas.com/skill/?id=dfd0f3aa0662c6e14a079209) | Use for implementing or amending unit tests and Playwright tests when features or behavior change&#44; ensuring updates are validated with robust&#44; maintainable test coverage&#46; | matt&#45;bat | English |
+| [Effect Patterns](https://agentskillsatlas.com/skill/?id=dc59423b620de36994ff1432) | Effect&#45;TS pattern reference for TMNL&#46; Invoke when implementing services&#44; schemas&#44; atoms&#44; or Effect&#45;based architecture&#46; Provides canonical file locations and pattern precedents&#46; | creatifcoding | English |
+| [Effect Testing](https://agentskillsatlas.com/skill/?id=c0164f4e2f33db3e8c1abf1a) | Use when testing Effect code including Effect&#46;gen in tests&#44; test layers&#44; mocking services&#44; and testing error scenarios&#46; Use for writing tests for Effect applications&#46; | dubzzz | English |
+| [Effect Tutor](https://agentskillsatlas.com/skill/?id=53fa8b1ab566860abe28d73a) | Use when explaining&#44; debugging&#44; refactoring&#44; or teaching Effect&#45;TS and functional TypeScript&#46; | bphkns | English |
+| [Effect TypeScript](https://agentskillsatlas.com/skill/?id=c39d5caee3a1c087968d7f28) | Use when the user asks about Effect&#45;TS patterns&#44; services&#44; layers&#44; error handling&#44; service composition&#44; or writing&#47;refactoring code that imports from &#39;effect&#39;&#46; Also covers Effect &#43; Next&#46;js integration with &#64;prb&#47;effect&#45;next&#46; | PaulRBerg | English |
+| [Effect TypeScript 7layer Architecture](https://agentskillsatlas.com/skill/?id=3175042ca7fa344c9b450f0b) | 7&#45;layer Effect&#45;TS architecture for Holochain applications&#46; | happenings&#45;community | English |
+| [Effect TypeScript Debugging](https://agentskillsatlas.com/skill/?id=a2419b5651d80d623717b9fe) | Debug Effect TS schemas&#44; layers&#44; fibers&#44; typed errors&#44; retries&#44; streams&#44; and resources&#46; | itsoltech | English |
+| [Effect TypeScript Implementation](https://agentskillsatlas.com/skill/?id=24bd224b25496b0482b309cb) | Implement Effect TS services&#44; layers&#44; schemas&#44; resources&#44; concurrency&#44; and tests&#46; | itsoltech | English |
+| [Effect TypeScript Patterns](https://agentskillsatlas.com/skill/?id=184af453b69fe8f3a98ad80d) | Mandatory Effect&#45;TS coding patterns for the Reactive Agents framework&#46; | LongLeo287 | English |
+| [Effect TypeScript Review](https://agentskillsatlas.com/skill/?id=478b8a3f85873d92983b7ede) | Effect TS review&#58; services&#44; layers&#44; errors&#44; Schema&#44; concurrency&#44; resources&#44; tests&#46; | itsoltech | English |
+| [Effect TypeScript Standard Library Production](https://agentskillsatlas.com/skill/?id=10f6ec60eb32cf974ac4583c) | Effect is a comprehensive TypeScript standard library that provides structured concurrency&#44; typed errors&#44; dependency injection&#44; schema validation&#44; and observability — replacing dozens of individual packages with one cohesive&#44; type&#45;safe… | Community author | English |
+| [Efficient Coding](https://agentskillsatlas.com/skill/?id=799d76c255abd166da9174bf) | Use this skill on every programming task — writing code&#44; fixing bugs&#44; refactoring&#44; explaining code&#44; running tools&#44; or answering technical questions&#46; Apply token&#45;saving and quality&#45;preserving practices throughout&#46; Activate even when the… | EliasOulkadi | English |
+| [Efficient Compute](https://agentskillsatlas.com/skill/?id=e57716bfbf792b442296cec5) | Apply the Green IT &#34;Algorithmic Efficiency&#34; principle — every CPU cycle costs energy&#44; so minimize and avoid computation&#44; especially on high&#45;frequency paths&#46; | drnoa | English |
+
+[← Back](../../titles-e.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

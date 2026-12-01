@@ -1,0 +1,21 @@
+# Engineering · Teste
+
+[← Back](titles-test.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Test E2E](https://agentskillsatlas.com/skill/?id=1e3bf347bd0560465dfe1fbf) | End&#45;to&#45;end infrastructure pipeline validation across Terraform and Ansible repos | JacobPEvans | French |
+| [Test Earned Secrets](https://agentskillsatlas.com/skill/?id=f5f6b09a7465aa111002284e) | Use when evaluating the core insight or differentiation — test whether the &#34;secret&#34; is earned or faked&#46; The four&#45;follow&#45;up test is the highest&#45;value move in diligence&#59; be adversarial&#46; | wastedcode | English |
+| [Test Engine](https://agentskillsatlas.com/skill/?id=c358d788972cb6042a2edccb) | Use when creating or improving RSpec test coverage for Rails engines&#46; Covers dummy app setup&#44; request&#44; routing&#44; generator&#44; and configuration specs for proving engine beha | igmarin | English |
+| [Test Engineer](https://agentskillsatlas.com/skill/?id=60de3922c21d22d0c9d32bf7) | QA and testing agent that writes unit tests&#44; integration tests&#44; and edge case coverage for the codebase&#46; | mtsatryan | English |
+| [Test Engineering](https://agentskillsatlas.com/skill/?id=cc0740277e638a86324d3946) | Test design and authoring workflow for effective&#44; fast&#44; deterministic test suites&#46; | dayfinggg | English |
+| [Test Environment Management](https://agentskillsatlas.com/skill/?id=b1b9d9618e09fc43a5a5fa7b) | Use to provision test environments — real production&#45;engine datastores &#40;containerized&#41;&#44; faked externals&#44; isolated per&#45;run state&#44; and critical environment&#47;config validation so tests catch environment failures&#46; Covers local&#44; CI&#44; and… | ahtishamshahzad | English |
+| [Test Environment Parity](https://agentskillsatlas.com/skill/?id=9eb6535f545560b52fb13a17) | Close the gaps between test and production by matching versions&#44; data shape&#44; and configuration paths so a passing suite actually predicts prod behavior&#46; | Amey&#45;Thakur | English |
+| [Tester](https://agentskillsatlas.com/skill/?id=6d1b7db26d7a882caf8d0e44) | Comprehensive testing skill for GabeDA application &#45; designs test strategies &#40;UAT&#44; integration&#44; smoke&#44; unit&#41;&#44; creates tests for frontend &#40;React&#47;Playwright&#41; and backend &#40;D | coil398 | English |
+| [Tester](https://agentskillsatlas.com/skill/?id=7cc758bbcbcaade7cb16f25c) | Comprehensive testing skill for GabeDA application &#45; designs test strategies &#40;UAT&#44; integration&#44; smoke&#44; unit&#41;&#44; creates tests for frontend &#40;React&#47;Playwright&#41; and backend &#40;D | bg&#45;szy | English |
+| [Testerarmy](https://agentskillsatlas.com/skill/?id=cb5461dfd0df9a22a0cdf21f) | TesterArmy API for AI web and mobile app testing&#46; | vm0&#45;ai | English |
+| [Test Everything](https://agentskillsatlas.com/skill/?id=f395664737e7480a468bf0a4) | Full testing pipeline — automated test sweep&#44; browser&#47;Playwright testing&#44; dependency health audit&#44; and manual test checklist&#46; Use before releasing or when comprehensive validation is needed&#46; | hwatprogramming | English |
+| [Test Evidence](https://agentskillsatlas.com/skill/?id=74134d8fe6e98924a0e2abcc) | Design and execute risk&#45;based software verification that produces trustworthy evidence rather than false&#45;green checks&#46; Use for test planning&#44; regression selection&#44; bug&#45;fix verification&#44; contract tests&#44; integration tests&#44; end&#45;to&#45;end… | denelwu&#45;GH | English |
+| [Test Evidence Review](https://agentskillsatlas.com/skill/?id=d14cd49c12a98c174d49550a) | Quality review of test files and manual evidence documents&#46; Goes beyond existence checks — evaluates assertion coverage&#44; edge case handling&#44; naming conventions&#44; and evidence completeness&#46; Produces ADEQUATE&#47;INCOMPLETE&#47;MISSING verdict per… | striderZA | English |
+
+[← Back](titles-test.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

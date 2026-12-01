@@ -1,0 +1,19 @@
+# Growth & marketing · Am
+
+[← Back](../../titles-a.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=growth&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Amazon Brand Analytics](https://agentskillsatlas.com/skill/?id=39ece709d3a34a08f829fa20) | Amazon Brand Analytics interpretation and strategic insights for Brand Registry owners&#46; Decode Search Frequency Rank &#40;SFR&#41; data&#44; analyze Market Basket patterns&#44; interpret Item Comparison reports&#44; and extract demographic insights to… | nexscope&#45;ai | English |
+| [Amazon Brand Registry](https://agentskillsatlas.com/skill/?id=d4896c7c59bdf4b68015f422) | Brand Registry enrollment guide — eligibility&#44; application&#44; benefits&#44; A&#43; Content access&#44; brand protection tools | nexscope&#45;ai | English |
+| [Amazon Brand Tailored Promotions](https://agentskillsatlas.com/skill/?id=96fb42922c217337582cd404) | Brand Tailored Promotions — audience targeting&#44; discount tiers&#44; customer segmentation&#44; repeat purchase incentives | nexscope&#45;ai | English |
+| [Amazon Enhanced Brand Content](https://agentskillsatlas.com/skill/?id=eabdfe463c563d800ace6499) | Premium A&#43; and Brand Story — module design&#44; lifestyle imagery&#44; comparison charts&#44; mobile optimization | nexscope&#45;ai | English |
+| [Amazon Listing Competitor Analysis Skill](https://agentskillsatlas.com/skill/?id=3f9a7fcfc14676486c06f47d) | This skill helps users analyze Amazon competitor listings by ASIN and produce structured competitive intelligence plus strategic opportunity points for their own go&#45;to&#45;ma | aiskillstore | English |
+| [Amazon Listing Competitor Analysis Skill](https://agentskillsatlas.com/skill/?id=b7d04a2c43f49b15bd55b97d) | This skill helps users analyze Amazon competitor listings by ASIN and produce structured competitive intelligence plus strategic opportunity points for their own go&#45;to&#45;ma | majiayu000 | English |
+| [Amazon Listing Optimization](https://agentskillsatlas.com/skill/?id=b695e1b564ae8a5de8382c38) | Amazon listing builder and optimizer for sellers&#46; Two modes&#58; &#40;A&#41; Create — build keyword&#45;optimized listings from scratch using keyword lists &#43; product characteristics &#43; AI copywriting&#44; &#40;B&#41; Optimize — audit existing listings&#44; find keyword… | nexscope&#45;ai | English |
+| [Amazon Private Label](https://agentskillsatlas.com/skill/?id=4bef1db3e4c4beebfbe7c227) | Private label launch playbook — product selection&#44; branding&#44; supplier management&#44; differentiation strategy | nexscope&#45;ai | English |
+| [Amazon Review Analyzer](https://agentskillsatlas.com/skill/?id=59efbf0c0497705aab67883e) | Deep Amazon review analysis for competitive intelligence and product improvement&#46; Extract sentiment patterns&#44; recurring complaints&#44; feature requests&#44; and competitive insights from customer feedback&#46; Turn reviews into actionable product… | nexscope&#45;ai | English |
+| [Amazon Storefront Design](https://agentskillsatlas.com/skill/?id=b7a4ec9f0bde4a4f77c0d509) | Amazon Store builder — page layouts&#44; brand story&#44; shoppable images&#44; traffic driving&#44; conversion optimization | nexscope&#45;ai | English |
+| [Amo Improve](https://agentskillsatlas.com/skill/?id=1c9688e2f7d27e711ecb327f) | Use when the user asks how to improve&#44; extend&#44; adjust&#44; or redesign an existing feature or behavior before coding&#46; Do not use for brand&#45;new features&#44; broken behavior&#44; pure refactors&#44; or second&#45;pass solution challenges&#46; | lencamo | English |
+
+[← Back](../../titles-a.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=growth&lang=all)

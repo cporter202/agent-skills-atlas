@@ -1,0 +1,21 @@
+# General · Pet
+
+[← Back](titles-pe.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Pet](https://agentskillsatlas.com/skill/?id=2520c7b500e6dbde71c5e484) | Your MBTI pet companion&#46; Use when the user types &#47;pet or mentions their pet by name&#46; | nanami&#45;he | English |
+| [Pet Custody Best Interest](https://agentskillsatlas.com/skill/?id=226790cdb6bc75435abbcbab) | Produces a jurisdiction&#45;aware best&#45;interests analysis for companion animal disputes in domestic dissolutions&#46; Classifies the governing framework &#40;well&#45;being statute&#44; hybrid equitable&#44; or pure property&#41;&#44; builds distinct… | CaseMark | English |
+| [Peter Thiel Perspective](https://agentskillsatlas.com/skill/?id=b2fa7183c81638d2ae26a1e9) | Think like Peter Thiel — PayPal&#47;Palantir&#47;Founders Fund&#44; author of Zero to One&#46; Use for Thiel&#39;s contrarian&#45;monopoly lens&#46; | SunshinePeace213 | English |
+| [Pet First Aid](https://agentskillsatlas.com/skill/?id=0b8041eacdad51927763937c) | Emergency first aid and health assessment for dogs and cats&#46; | ndesv21 | English |
+| [Pet Health Monitoring Analysis](https://agentskillsatlas.com/skill/?id=5c0b992b87a041593cca8dd1) | Based on computer vision&#44; analyzes pet health indicators such as feeding frequency&#44; drinking frequency&#44; excretion status&#44; mental state&#44; vomiting behavior&#44; and limping abnormalities through camera&#47;feeder monitoring videos&#44; promptly… | ndesv21 | Chinese |
+| [Peticao](https://agentskillsatlas.com/skill/?id=23e0f3e41262b6ae6a46612b) | Redige petição inicial brasileira &#40;CPC art&#46; 319&#41; com fundamentação verificada&#46; Use para &#34;redige uma inicial&#34;&#44; &#34;vou ajuizar &#91;ação&#93;&#34;&#44; &#34;monta a inicial&#34;&#44; &#34;preciso entrar com &#91;ação&#93;&#34;&#44; ou qualquer peça inaugural cível&#44; trabalhista&#44; do… | letradalei | Portuguese |
+| [Pet Init](https://agentskillsatlas.com/skill/?id=d492981f7b277e744666bdfa) | Create a personal AI pet persona via interactive wizard&#46; No TOML editing required&#46; | KeiSeiLab | English |
+| [Petition Migration](https://agentskillsatlas.com/skill/?id=6b7255532a41e632385cf2ca) | Petition Migration&#58; Fachmodul im Migrationsrecht&#58; prüft Landtag&#47;Bundestag&#44; Ziel&#44; Timing&#44; Parallelverfahren&#59; mit deutschem Recht&#44; EU&#47;EMRK&#47;GFK&#44; Belegen&#44; Fristen und Quellencheck&#46; | Klotzkette | German |
+| [Petition Und Buergeranliegen](https://agentskillsatlas.com/skill/?id=3fc74029f81819b56f920411) | Erstellt Petition&#44; Bürgeranfrage&#44; Ratsanfrage oder Eingabe ohne falsche Rechtsmittel&#45;Erwartung&#46; | Klotzkette | German |
+| [Pet Memorial Creator](https://agentskillsatlas.com/skill/?id=1a5aa9e251cb043861c6e143) | Compassionate support for pet loss&#44; memorial creation&#44; and honoring the bond between humans and their animal companions&#46; Specializes in tribute writing&#44; keepsake ideas&#44; and navigating the unique | curiositech | English |
+| [Pet Owner Communication](https://agentskillsatlas.com/skill/?id=d81265a709b6f3f59518e69d) | Empathetic&#44; plain&#45;language communication for treatment discussions&#44; costs&#44; prognosis&#44; and end&#45;of&#45;life care | alexclowe | English |
+| [Petroleum Engineer](https://agentskillsatlas.com/skill/?id=2d41f6849eb5d7cb99bbd1ee) | Use when a task needs the judgment of a Petroleum Engineer — fitting and correcting a decline curve to estimate EUR and book reserves&#44; running a material balance check against a volumetric OOIP&#47;OGIP estimate&#44; sizing a well&#39;s producing… | wonsukchoi | English |
+| [Petropy](https://agentskillsatlas.com/skill/?id=de33c66f636a4cf963537040) | Petrophysical analysis and formation evaluation from well logs&#46; Calculate porosity&#44; water saturation&#44; permeability&#44; and lithology&#46; | Geoscience Skills | English |
+
+[← Back](titles-pe.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

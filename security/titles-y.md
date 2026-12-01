@@ -1,0 +1,19 @@
+# Security · Y
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Ya Claw Deploy](https://agentskillsatlas.com/skill/?id=aeb7bc6f6e502e88e44bf4d6) | Deploy&#44; configure&#44; operate&#44; and troubleshoot YA Claw&#44; the single&#45;node runtime web service in ya&#45;mono&#46; Use for production and self&#45;hosted Docker deployment&#44; docker&#45;compose&#44; systemd services&#44; SQLite or PostgreSQL storage&#44; Docker workspace… | Wh1isper | English |
+| [Yad2 Second Hand Trader](https://agentskillsatlas.com/skill/?id=e0addead7f18393d7f7f18d6) | Buy and sell second&#45;hand goods safely on Yad2 &#40;Yad2 Market&#41;&#58; writes optimized Hebrew listings with a comparable&#45;based fair&#45;price band&#44; drafts buyer&#47;seller negotiation messages&#44; and runs a fraud red&#45;flag checklist against suspicious… | skills&#45;il | English |
+| [Yamtam](https://agentskillsatlas.com/skill/?id=d4c749a021627165d1383c39) | Sovereign&#45;grade safety OS for AI coding agents&#46; 45 hooks&#44; 3&#44;440 skills&#44; L1 memory&#44; circuit breakers&#44; and cross&#45;engine enforcement — blocks rm &#45;rf&#44; force push&#44; pipe&#45;to&#45;she | phamlongh230&#45;lgtm | English |
+| [Yana AI](https://agentskillsatlas.com/skill/?id=5e654f201cda2bd9dffbe323) | Sovereign&#45;grade safety OS for AI coding agents&#46; 45 hooks&#44; 3&#44;440 skills&#44; L1 memory&#44; circuit breakers&#44; and cross&#45;engine enforcement — blocks rm &#45;rf&#44; force push&#44; pipe&#45;to&#45;she | yanacuti1121 | English |
+| [Yao Secret](https://agentskillsatlas.com/skill/?id=11477c6061dd170aaf9ce345) | Secret management expert&#46; ALWAYS invoke this skill when you need to read API keys&#44; tokens&#44; or other secrets configured by the user&#46; Never hardcode credentials — use this skill to retrieve them securely&#46; | YaoApp | English |
+| [Yara Authoring](https://agentskillsatlas.com/skill/?id=68c123ddcae3f647f491c898) | Write and test YARA rules for malware detection and threat hunting&#46; | Yara&#45;Rules | English |
+| [Yara Rule Authoring](https://agentskillsatlas.com/skill/?id=4c69daa24efc73a5714171ad) | Guides authoring of high&#45;quality YARA&#45;X detection rules for malware identification&#46; | John&#45;Wang&#45;0809 | English |
+| [Yatta](https://agentskillsatlas.com/skill/?id=b0db4cfa89c9bb504cf20484) | Personal productivity system for task and capacity management&#46; Create and organize tasks with rich attributes &#40;priority&#44; effort&#44; complexity&#44; tags&#41;&#44; track time and streaks&#44; manage capacity across projects and contexts&#44; view Eisenhower… | ndesv21 | English |
+| [Yc Jobs Scraper](https://agentskillsatlas.com/skill/?id=0735423aaad1ed17004d1fbe) | Scrape daily job listings from YCombinator&#39;s Workatastartup platform without duplicates&#46; | Varnan&#45;Tech | English |
+| [Yfinance](https://agentskillsatlas.com/skill/?id=be6715aaabc78f358c41a38e) | Fetch Yahoo Finance market data via the yfinance library&#46; Use for stock&#44; ETF&#44; mutual fund&#44; index&#44; crypto&#44; futures&#44; or FX questions — current quotes&#44; historical OHLCV &#40;daily &#47; intraday&#41;&#44; and company &#47; fund fundamentals &#40;P&#47;E&#44; dividend… | mthli | English |
+| [Yuri Shura](https://agentskillsatlas.com/skill/?id=1770e1d649d5f2357cc47d43) | 6&#45;perspective adversarial review for high&#45;stakes turns &#40;architecture decisions&#44; refactor planning&#44; deployment review&#41; — fans out architect&#44; adversary &#40;7&#45;vector attack&#41;&#44; maintainer&#44; ops&#44; product&#44; and security perspectives in parallel… | nexuslinkproductions | English |
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)

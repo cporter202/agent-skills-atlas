@@ -1,17 +1,21 @@
 # Sales
 
-[All categories](../README.md)
+[← All categories](../README.md)
 
-1,742 skill listings, sorted by title. Open a skill on Atlas to copy its install prompt.
+**[Search Sales on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)** · 1,742 skill listings
 
-| Listings | Titles |
-| --- | --- |
-| [1–200](page-001.md) | 100m Offers → Centralstationcrm Automation |
-| [201–400](page-002.md) | Centurion Dynamic Analysis → Direct Response Copy |
-| [401–600](page-003.md) | Discharge Chapter7 727 → Id Sales Tax |
-| [601–800](page-004.md) | Identify → Mds Messaging Direction Summary |
-| [801–1,000](page-005.md) | Me Sales Tax → Privacidad |
-| [1,001–1,200](page-006.md) | Prl Referee Strategy → Sales Freelogodesign |
-| [1,201–1,400](page-007.md) | Sales Freshlearn → Sales Sleekplan |
-| [1,401–1,600](page-008.md) | Sales Smashinglogo → Storytelling Storybrand |
-| [1,601–1,742](page-009.md) | Stripe Ledger Recon → Zoominfo |
+**Search by topic** · [prospecting](https://agentskillsatlas.com/skills/?category=sales&lang=all&q=prospecting) · [lead qualification](https://agentskillsatlas.com/skills/?category=sales&lang=all&q=lead+qualification) · [CRM](https://agentskillsatlas.com/skills/?category=sales&lang=all&q=CRM)
+
+## Browse by skill name
+
+Choose the first letter of the skill’s name. Select a skill to open its Atlas page and copy its install prompt.
+
+[A](titles-a.md) · [B](titles-b.md) · [C](titles-c.md) · [D](titles-d.md) · [E](titles-e.md) · [F](titles-f.md) · [G](titles-g.md) · [H](titles-h.md) · [I](titles-i.md)
+
+[J](titles-j.md) · [K](titles-k.md) · [L](titles-l.md) · [M](titles-m.md) · [N](titles-n.md) · [O](titles-o.md) · [P](titles-p.md) · [Q](titles-q.md) · [R](titles-r.md)
+
+[S](titles-s.md) · [T](titles-t.md) · [U](titles-u.md) · [V](titles-v.md) · [W](titles-w.md) · [X](titles-x.md) · [Y](titles-y.md) · [Z](titles-z.md)
+
+### Numbers, symbols, and other alphabets
+
+[1](titles-1.md) · [3](titles-3.md)

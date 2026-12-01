@@ -1,0 +1,19 @@
+# Product & design · Proj
+
+[← Back](titles-pro.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=product&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Project Architecting](https://agentskillsatlas.com/skill/?id=27651f51d7078dde0d85d94b) | Senior Architect methodology for greenfield projects — collects business requirements through 1&#45;3 chat phases&#44; then produces 6&#43;1 artifacts in docs&#47;plans&#47; &#47; &#40;brief&#44; architecture&#44; database&#44; structure&#44; risks&#44; deployment&#44; ai&#45;resources&#41; plus… | VKirill | English |
+| [Project Assess Shape](https://agentskillsatlas.com/skill/?id=182fae4125ce7c00b7006334) | Interview user and recommend a SweetClaude project mode &#40;Flow&#44; Kanban&#44; Shape Up&#44; or Agile&#41; | carson&#45;sweet | English |
+| [Project Explainer](https://agentskillsatlas.com/skill/?id=771c1982c382e4d661f884e1) | Use when&#58; a new developer&#44; stakeholder&#44; or non&#45;technical person asks &#34;what does this project do&#63;&#34;&#44; &#34;explain this codebase&#34;&#44; &#34;where do I start&#63;&#34;&#44; &#34;give me an overview of VorstersNV&#34;&#44; &#34;wat is dit project&#63;&#34;&#44; &#34;hoe is dit opgebouwd&#63;&#34;&#44; &#34;leg… | koenvorster | Dutch |
+| [Project Launcher](https://agentskillsatlas.com/skill/?id=818a4e26d904c17f59c6cb8f) | Guides the launch of a project — whether an internal product or a client engagement — through a 5&#45;phase workflow &#40;Framing &#47; Discovery &#47; MVP &#47; PMF &#47; Growth&#41; that draws on the playbooks of Altman&#44; Graham&#44; Cagan&#44; Ries&#44; the Mom Test… | tinkybeatz | English |
+| [Project Management Project Shepherd](https://agentskillsatlas.com/skill/?id=e3a41d98000a8da39372d109) | Expert project manager specializing in cross&#45;functional project coordination&#44; timeline management&#44; and stakeholder alignment&#46; Focused on shepherding projects from conception to completion while managing resources&#44; risks&#44; and… | sahiixx | English |
+| [Project Management Summary](https://agentskillsatlas.com/skill/?id=4edaa783c018dbc56d030843) | Produces U&#46;S&#46; legal project management summaries consolidating objectives&#44; scope&#44; timeline&#44; budget&#44; resources&#44; risks&#44; and next steps into a stakeholder&#45;ready document&#46; | CaseMark | English |
+| [Project Manager](https://agentskillsatlas.com/skill/?id=2e4a94eef2b23dc766445e41) | Project management expert for Agile&#44; estimation&#44; risk management&#44; and stakeholder communication | Vinix24 | English |
+| [Project Plan](https://agentskillsatlas.com/skill/?id=7a44880546db77f75bc0fae8) | Transform idea or brainstorm output into a prioritized feature backlog&#46; Auto&#45;detects stack &#40;web&#47;game&#41; from project&#46;json&#46; Use with &#47;project&#45;plan after &#47;thinking&#45;concept or &#47;thinking&#45;brainstorm to create implementation roadmaps&#46; | AirMile | English |
+| [Project Planner](https://agentskillsatlas.com/skill/?id=2e6637a43b2f0013aaf959a1) | Breaks down complex projects into actionable tasks with timelines&#44; dependencies&#44; and milestones&#46; | bg&#45;szy | English |
+| [Project Planning](https://agentskillsatlas.com/skill/?id=e742803f85377b4daf70c115) | Generate initial project planning documents &#40;PVS&#44; ADR&#44; Tech Spec&#44; Roadmap&#41; from a project concept description&#46; | dariopalminio | English |
+| [Project Roadmap](https://agentskillsatlas.com/skill/?id=30d57e3a1a7e94e9d994b946) | Create a visual roadmap for large projects&#46; Phases&#44; milestones&#44; timeline&#46; | ilang&#45;ai | English |
+
+[← Back](titles-pro.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=product&lang=all)

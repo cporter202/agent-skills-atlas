@@ -1,0 +1,19 @@
+# Content & writing · Sw
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=content&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Swarm Transcript](https://agentskillsatlas.com/skill/?id=a282e0ce08b4173958e01d04) | Alias for swarm&#45;transcript&#45;scan — chunks a long Claude Code session transcript and audits it for missed&#47;unfinished action items&#46; | eltonaguiar | English |
+| [Swarmvault](https://agentskillsatlas.com/skill/?id=b446145dc944fec1cf9ac674) | Use SwarmVault when the user needs a local&#45;first knowledge vault that writes durable markdown&#44; graph&#44; search&#44; dashboard&#44; review&#44; context&#45;pack&#44; task&#45;ledger&#44; retrieval&#44; and MCP artifacts to disk from books&#44; notes&#44; transcripts&#44; exports… | davila7 | English |
+| [Swedish Invoice Compliance](https://agentskillsatlas.com/skill/?id=4b4674c4380288f38dc1d6e2) | Swedish invoice compliance &#40;fakturering&#41; reference&#46; Covers mandatory invoice fields per ML 17 kap 24§ &#40;2023&#58;200&#41;&#44; förenklad faktura&#44; kreditfaktura&#47;ändringsfaktura&#44; självfakturering&#44; Peppol BIS 3&#46;0 e&#45;faktura for B2G&#47;B2B&#44; ROT&#47;RUT&#45;avdrag… | erp&#45;mafia | English |
+| [Swiftui Text Editing](https://agentskillsatlas.com/skill/?id=4dae87f2804b126ea9cdf1a9) | SwiftUI text styling and rich text editing patterns&#46; | bg&#45;szy | English |
+| [Swipe File](https://agentskillsatlas.com/skill/?id=76be3a24f4163426f4e838c4) | Curated swipe file of inspiring content — save URLs or text of content you admire&#44; auto&#45;analyze structure and hooks&#44; tag by category and technique&#46; A searchable inspiration database that content&#45;writer and hook&#45;library can reference&#46; | marketingLendario | English |
+| [Swiss Creative Mode Template](https://agentskillsatlas.com/skill/?id=8ce2365a6352ec8ccc91cf1a) | Swiss&#45;inspired creative&#45;mode presentation template skill with bold editorial typography&#44; high&#45;contrast geometric cards&#44; interactive slide navigation&#44; theme switching&#44; hotspot overlays&#44; and palette choreography in a single&#45;file HTML… | nexu&#45;io | English |
+| [Swiss Modern Website Design](https://agentskillsatlas.com/skill/?id=0938b3d85b30156ac5f950b3) | Design and implement Swiss modern websites and product web apps using International Typographic Style&#58; strict grids&#44; typography&#45;led hierarchy&#44; asymmetrical composition&#44; disciplined whitespace&#44; restrained color&#44; editorial clarity&#44; and… | curiositech | English |
+| [Swiss User Research Video Template](https://agentskillsatlas.com/skill/?id=cbe35edba4041505393cf819) | Swiss&#45;style user&#45;research narrative template in warm&#45;paper editorial aesthetics&#46; | nexu&#45;io | English |
+| [Swiz Transcript](https://agentskillsatlas.com/skill/?id=9d15534b10a1cb30c8da1eec) | Run swiz transcript from Claude Code | mherod | Latin |
+| [Sw Merchant Spatial Scene Editor](https://agentskillsatlas.com/skill/?id=1c60bc41fd3bb9950a5a987d) | Scene Editor Shopware&#44; 3D Szenen erstellen&#44; Produktbilder generieren&#44; 3D&#45;Objekte platzieren&#44; Verschieben Drehen Skalieren 3D&#44; Lichteinstellungen Scene Editor&#44; Bild exportieren 3D Szene&#44; Kamera auswählen Auflösung&#44; Formen Primitive… | zone1987 | German |
+| [Sw Translations](https://agentskillsatlas.com/skill/?id=637470863233f19b33c5fe4a) | Übersetzbare Felder in Shopware 6 DAL&#58; TranslatedField &#43; TranslationDefinition &#43; TranslationsAssociationField&#44; das translated&#45;Array&#44; Schreiben pro Sprache&#46; | zone1987 | German |
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=content&lang=all)

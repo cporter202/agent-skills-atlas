@@ -1,0 +1,16 @@
+# Science & research · Cj
+
+[← Back](../../titles-c.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=science&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Cja Dimension Analysis](https://agentskillsatlas.com/skill/?id=c1256abf15c8857645ed9bcb) | Comprehensive dimension analysis and reporting for CJA&#46; | adobe | English |
+| [Cjc Experiments](https://agentskillsatlas.com/skill/?id=c85092a94f4b3efa48683469) | 在为投向《计算机学报》&#40;Chinese Journal of Computers&#44; CJC&#41; 的长文设计与呈现实验、评估或理论验证时调用。覆盖如何按贡献类型&#40;算法&#47;系统&#47;理论&#47;实证&#47;学习类&#41;匹配证据、如何设立评估问题与公平基线、如何选数据集与指标、如何做消融与显著性分析、如何报告均值方差与统计检验而非单点最优、如何防数据泄漏与评测污染、以及如何用图表在长文中充分而不冗余地呈现结果。适用于让计算机全学科中文原创研究的实验部分经受本刊三审专家对&#34;数据充分真实、结论可信&#34;的审查。 | brycewang&#45;stanford | Chinese |
+| [Cjms Empirical Validation](https://agentskillsatlas.com/skill/?id=4442a5ae660186e90a8b283b) | Use when designing the real&#45;data validation of a 《中国管理科学》 &#40;Chinese Journal of Management Science&#41; manuscript — forecasting and financial&#45;engineering strands&#58; data provenance&#44; rolling out&#45;of&#45;sample tests&#44; benchmark batteries&#44; and… | brycewang&#45;stanford | English |
+| [Cjms Literature Review](https://agentskillsatlas.com/skill/?id=5e597ec71df7d570222929db) | Use when building the literature review and contribution positioning for a 《中国管理科学》 &#40;Chinese Journal of Management Science&#41; manuscript — running the Chinese and international literatures as two lanes and pinning a nameable… | brycewang&#45;stanford | English |
+| [Cjms Managerial Insights](https://agentskillsatlas.com/skill/?id=f520a44c52731ffdad7edcf9) | Use when writing the managerial insights and countermeasure suggestions of a 《中国管理科学》 &#40;Chinese Journal of Management Science&#41; manuscript — turning model and experiment results into condition&#45;decision&#45;effect rules instead of policy… | brycewang&#45;stanford | English |
+| [Cjms Numerical Experiments](https://agentskillsatlas.com/skill/?id=dfa2b2026c3563be80edd438) | Use when designing the numerical experiments and 算例 of a 《中国管理科学》 &#40;Chinese Journal of Management Science&#41; manuscript — grounded parameter calibration&#44; an experiment matrix&#44; sensitivity analysis&#44; and mechanism&#45;level reading of results&#46;… | brycewang&#45;stanford | English |
+| [Cjms Rebuttal](https://agentskillsatlas.com/skill/?id=861bff823f80f6e070bdadc6) | Use when responding to referee reports from 《中国管理科学》 &#40;Chinese Journal of Management Science&#41; — classifying comments&#44; planning supplementary experiments or derivations&#44; and drafting the point&#45;by&#45;point 修改说明&#46; Works after the manuscript has… | brycewang&#45;stanford | English |
+| [Cjms Solution Algorithm](https://agentskillsatlas.com/skill/?id=493bf7dc9b2ba461f1680fd7) | Use when choosing the solution route and delivering the algorithm section of a 《中国管理科学》 &#40;Chinese Journal of Management Science&#41; manuscript — exact vs heuristic vs learning&#45;based&#44; with pseudocode&#44; property analysis&#44; and baseline… | brycewang&#45;stanford | English |
+
+[← Back](../../titles-c.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=science&lang=all)

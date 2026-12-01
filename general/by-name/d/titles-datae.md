@@ -1,0 +1,19 @@
+# General · Datae
+
+[← Back](titles-data.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Data Effectiveness Audit](https://agentskillsatlas.com/skill/?id=298d65d560c5826088f67bdd) | Comprehensive audit of data system effectiveness — lifecycle scoring across Capture&#44; Storage&#44; Recall&#44; and Action dimensions for all data systems in the project&#46; | jasonmichaelbell78&#45;creator | English |
+| [Data Eng Sme](https://agentskillsatlas.com/skill/?id=b69d8bd96ffa28f4e633985e) | 데이터 엔지니어링·클라우드 글의 기술 깊이를 만든다&#46; GCP&#40;BigQuery&#47;Dataflow&#47;Pub&#45;Sub&#47;Composer&#41;와 OSS 데이터 스택&#40;Spark&#47;Airflow&#47;Kafka&#47;Flink&#47;dbt&#47;Iceberg&#41;의 아키텍처·실행 가능한 코드·트레이드오프·실제 스키마를 02smenotes&#46;md에 작성한다&#46; AWS&#47;Snowflake&#47;Databricks는 비교용&#46; 기술노트·코드예제·아키텍처·스키마 작업&#44; 그리고 &#39;기술… | dgnppr | Korean |
+| [Data Entry Keyer](https://agentskillsatlas.com/skill/?id=7247e3b6848c24e4de03b9fb) | Use when a task needs the judgment of a Data Entry Keyer — resolving an illegible or ambiguous source&#45;document field before keying it&#44; running key&#45;verification &#40;double&#45;key&#41; reconciliation on a batch&#44; deciding whether a production&#45;speed… | wonsukchoi | English |
+| [Data Evolution Analysis](https://agentskillsatlas.com/skill/?id=f200b22712d39507e4a2ccdf) | Analyze data evolution patterns in construction organizations&#46; Assess digital maturity and data strategy for construction companies | ndesv21 | English |
+| [Data Exchange](https://agentskillsatlas.com/skill/?id=ec980ac06342ad6dd8efd78c) | Обмен данными 1С&#46; Используй когда нужно реализовать или диагностировать планы обмена&#44; РИБ&#44; регистрацию изменений&#44; загрузку&#47;выгрузку сообщений&#44; конфликт данных или контракт обмена&#46; | IngvarConsulting | Russian |
+| [Data Exploration](https://agentskillsatlas.com/skill/?id=67fc6c06a63863f4b692ed74) | Profile and explore datasets to understand their shape&#44; quality&#44; and patterns before analysis&#46; | infometa | English |
+| [Data Explore Data](https://agentskillsatlas.com/skill/?id=78246863a1320f9e5f527923) | Profile and explore a dataset to understand its shape&#44; quality&#44; and patterns | frumu&#45;ai | English |
+| [Data Explorer](https://agentskillsatlas.com/skill/?id=0696d703ec6af31446930e6e) | Fast read&#45;only exploration agent for querying structured data files using dasel v3 — discovers structure&#44; lists keys&#44; samples arrays&#44; extracts values across JSON&#44; YAML&#44; TOML&#44; XML&#44; CSV&#44; HCL&#44; INI&#59; includes enterprise XML domain patterns… | tools&#45;only | English |
+| [Data Export Assessment](https://agentskillsatlas.com/skill/?id=b44e3330c110b1925049edbc) | 数据出境安全评估——评估个人信息和重要数据出境的合规路径&#44; 判断是否须申报安全评估、使用标准合同或通过认证。 适用情形&#58;用户说&#34;数据要传到国外去&#34;、&#34;海外子公司需要 中国用户数据&#34;、&#34;跨境传输怎么做&#34;、&#34;SCC还是安全评估&#34;。 | vivy&#45;yi | Chinese |
+| [Data Extract](https://agentskillsatlas.com/skill/?id=27623dea444573a1e2cae369) | Get STRUCTURED data OUT of documents — PDFs &#40;incl&#46; multi&#45;table&#47;scanned via local OCR&#41;&#44; Word&#44; PowerPoint &#40;&#46;pptx&#41;&#44; and Outlook &#46;msg — into a clean &#46;xlsx plus an audit report&#46; | moonlight&#45;lupin | English |
+| [Data Extractor](https://agentskillsatlas.com/skill/?id=2f3ad088af6f58604e2d0ffc) | Extract numerical data from scientific figure images using Claude vision &#43; OpenCV calibration&#46; Supports 26&#43; plot types including bar charts&#44; scatter plots&#44; forest plots&#44; Kaplan&#45;Meier curves&#44; box plots&#44; and more&#46; | beita6969 | English |
+
+[← Back](titles-data.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

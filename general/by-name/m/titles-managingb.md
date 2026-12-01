@@ -1,0 +1,28 @@
+# General · Managingb
+
+[← Back](titles-managing.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Managing Bank Regulatory Reporting](https://agentskillsatlas.com/skill/?id=375790ea20b98802b19f3157) | Structures regulatory report preparation including Call Reports&#44; FR Y&#45;9C&#44; and other required filings&#46; | CaseMark | English |
+| [Managing Bariatric Surgery Pathways](https://agentskillsatlas.com/skill/?id=847893654d6c0d7a4c08027b) | Structures bariatric surgery evaluation with insurance requirements&#44; preoperative optimization&#44; and post&#45;surgical nutrition protocols&#46; | CaseMark | English |
+| [Managing Best Execution Compliance](https://agentskillsatlas.com/skill/?id=a08cd5fc122fd431b58426b4) | Structures best execution monitoring with venue analysis&#44; systematic internalization assessment&#44; and regulatory compliance documentation&#46; | CaseMark | English |
+| [Managing Billing Compliance](https://agentskillsatlas.com/skill/?id=29f500804fbb432c716a2a62) | Structures billing compliance programs with audit methodology and corrective action protocols&#46; | CaseMark | English |
+| [Managing Biospecimen Protocols](https://agentskillsatlas.com/skill/?id=b5203f3bd59f4d5a8e733ad0) | Documents biospecimen collection&#44; processing&#44; storage&#44; and tracking with chain&#45;of&#45;custody requirements&#46; | CaseMark | English |
+| [Managing Block Trade Execution](https://agentskillsatlas.com/skill/?id=31268a261cbb9977e74a3cf2) | Coordinates large block execution with market impact minimization&#44; counterparty selection&#44; and crossing network utilization&#46; | CaseMark | English |
+| [Managing Board Financial Reporting](https://agentskillsatlas.com/skill/?id=590970bbfbe573b305d3f884) | Structures board&#45;level financial packages with executive summary&#44; strategic metrics&#44; and forward outlook&#46; | CaseMark | English |
+| [Managing Bone Marrow Transplant](https://agentskillsatlas.com/skill/?id=9f06d40260d6990a78306a22) | Guides BMT&#47;SCT workflow from conditioning through engraftment monitoring and GVHD assessment&#46; | CaseMark | English |
+| [Managing Book Operations](https://agentskillsatlas.com/skill/?id=ca516485332ef829012e40b5) | Use when generating table of contents&#44; validating metadata&#44; or exploring book content&#46; Triggers on &#34;generate TOC&#34;&#44; &#34;table of contents&#34;&#44; &#34;validate frontmatter&#34;&#44; &#34;book chat&#34;&#46; | jayminwest | English |
+| [Managing Branches](https://agentskillsatlas.com/skill/?id=7f000c75b706ca1bf62d3a40) | Investigates and creates Git branches&#46; Triggered when&#58; branch status check&#44; new branch creation&#44; branch&#45;related errors&#46; | C0ntr0lledCha0s | English |
+| [Managing Branches](https://agentskillsatlas.com/skill/?id=9a577f449f97b49c3729f421) | Git branching strategy expertise with flow&#45;aware automation&#46; Auto&#45;invokes when branching strategies &#40;gitflow&#44; github flow&#44; trunk&#45;based&#41;&#44; branch creation&#44; branch naming&#44; merging workflows&#44; release branches&#44; hotfixes&#44; environment… | bg&#45;szy | English |
+| [Managing Breastfeeding Support](https://agentskillsatlas.com/skill/?id=aae1dd133cae0dd5adb0ee1d) | Structures lactation assessment with latch evaluation and common problem management&#46; | CaseMark | English |
+| [Managing Bridge Financing Decisions](https://agentskillsatlas.com/skill/?id=58244e2415235caac7b39640) | Evaluates bridge round scenarios with insider dynamics&#44; signal risk&#44; and term structuring for existing portfolio companies&#46; | CaseMark | English |
+| [Managing Bridge Loan Commitments](https://agentskillsatlas.com/skill/?id=314b1cef00d105f0343fe368) | Structures bridge financing with commitment terms&#44; flex provisions&#44; and permanent takeout analysis for acquisition financing&#46; | CaseMark | English |
+| [Managing Broker Dealer Compliance](https://agentskillsatlas.com/skill/?id=d5bb2239431f9986634457e1) | Structures BD compliance monitoring with supervision&#44; registration&#44; and reporting requirements&#46; | CaseMark | English |
+| [Managing Bundles](https://agentskillsatlas.com/skill/?id=e0f702376de468a979033888) | Manages template bundles&#44; categories&#44; and ordering in the ComfyUI template repository&#46; Moves templates between bundles&#44; reorders templates&#44; creates or renames categories&#46; | Comfy&#45;Org | English |
+| [Managing Bundling Rules](https://agentskillsatlas.com/skill/?id=2c43296249e3c45e14c7b6df) | Navigates NCCI edits and CMS bundling policies with correct coding initiative compliance&#46; | CaseMark | English |
+| [Managing Business Case Development](https://agentskillsatlas.com/skill/?id=b23def2118fb5a36e5cf2f1a) | Structures business case documentation with financial impact&#44; risk assessment&#44; and decision criteria&#46; | CaseMark | English |
+| [Managing Business Combinations](https://agentskillsatlas.com/skill/?id=a7f99d56a89b23894d1cc2bc) | Structures acquisition accounting with purchase price allocation&#44; fair value measurement&#44; and goodwill calculation&#46; | CaseMark | English |
+| [Managing Business Succession Planning](https://agentskillsatlas.com/skill/?id=e5d07cb3681ca2fc659e80be) | Structures business exit and succession planning with valuation&#44; buyer identification&#44; and tax strategy&#46; | CaseMark | English |
+
+[← Back](titles-managing.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

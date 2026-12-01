@@ -1,0 +1,15 @@
+# General · Rop
+
+[← Back](titles-ro.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Ropa Art 30 Controller Deutsch Vorlage](https://agentskillsatlas.com/skill/?id=bde2c3d4b6dba3f0d9fcd6a5) | Vollvorlage fuer das Verzeichnis von Verarbeitungstaetigkeiten des Verantwortlichen nach Art&#46; 30 Abs&#46; 1 DSGVO&#46; Tabellenstruktur mit allen sieben Mindestinhalten&#44; ausgefuelltes Beispiel fuer Personalverwaltung&#44; Mandantenakte… | Klotzkette | German |
+| [Ropa Art 30 Dsgvo Grundlagen](https://agentskillsatlas.com/skill/?id=8a86c04317b169e49feb0a92) | Grundlagen des Verzeichnisses von Verarbeitungstaetigkeiten nach Art&#46; 30 DSGVO&#46; Anwendungsbereich&#44; Schwellenwert&#44; Mindestinhalte Controller und Processor&#44; Verhaeltnis zu § 70 BDSG&#44; Vorlagepflicht gegenueber der Aufsichtsbehoerde&#46;… | Klotzkette | German |
+| [Ropa Art 30 Processor Deutsch Vorlage](https://agentskillsatlas.com/skill/?id=d9a49bd0719a711727fc6498) | Vollvorlage fuer das Verzeichnis von Verarbeitungstaetigkeiten des Auftragsverarbeiters nach Art&#46; 30 Abs&#46; 2 DSGVO&#46; Vier Mindestinhalte&#44; Auftraggeberliste&#44; Verarbeitungskategorien&#44; Drittlandtransfer&#44; TOM&#45;Verweis&#46; Beispiele fuer Hosting… | Klotzkette | German |
+| [Ropa Bdsg Besondere Art 9 Categories](https://agentskillsatlas.com/skill/?id=1ed44709b8dba56acff75d2b) | RoPA&#45;Besonderheiten bei besonderen Datenkategorien nach Art&#46; 9 DSGVO &#40;Gesundheit&#44; biometrische Daten&#44; Religion&#44; Gewerkschaftszugehoerigkeit&#41;&#44; bei Beschaeftigtendaten § 26 BDSG und strafrechtlichen Verurteilungen Art&#46; 10 DSGVO&#46; Erhoehte… | Klotzkette | German |
+| [Ropa Fuer Ki Anwendungen Besonderheiten](https://agentskillsatlas.com/skill/?id=e88ba3dd2fb01c6cf4eeb0ef) | Besonderheiten des Verzeichnisses von Verarbeitungstaetigkeiten bei KI&#45;Anwendungen&#58; Trainingsdatensaetze&#44; Inferenz&#44; RAG&#44; Prompt&#45;Logs&#44; Fine&#45;Tuning&#44; Vector Stores&#44; automatisierte Entscheidungen &#40;Art&#46; 22 DSGVO&#41;&#44; Bezug zur KI&#45;Verordnung&#46;… | Klotzkette | German |
+| [Ropa Konzernumlauf Und Multi Entity](https://agentskillsatlas.com/skill/?id=2db1123612a65e663a9cf728) | Verzeichnis von Verarbeitungstaetigkeiten in Konzern&#45; und Multi&#45;Entity&#45;Strukturen&#46; Konzernklausel&#45;Mythos&#44; Rollenverteilung &#40;Verantwortlicher gemeinsam Verantwortlich Auftragsverarbeiter&#41;&#44; zentrale vs&#46; dezentrale Pflege… | Klotzkette | German |
+| [Ropa Tool Integration](https://agentskillsatlas.com/skill/?id=155dd59dbd112e75f2e6c35d) | Integrates Records of Processing Activities with privacy management platforms including OneTrust&#44; TrustArc&#44; Collibra&#44; and DataGrail&#46; Covers API&#45;based synchronization&#44; data mapping import&#44; and automated RoPA population from enterprise… | mukul975 | English |
+
+[← Back](titles-ro.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

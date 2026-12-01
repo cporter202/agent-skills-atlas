@@ -1,0 +1,23 @@
+# General · Hab
+
+[← Back](titles-ha.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Habeas Corpus Petition](https://agentskillsatlas.com/skill/?id=6eb550d05ae01ce95d16dafc) | Drafts federal and state habeas corpus petitions challenging unlawful detention on constitutional grounds under 28 U&#46;S&#46;C&#46; §§ 2241&#44; 2254&#44; 2255 with AEDPA compliance&#44; exhaustion tracking&#44; and grounds&#45;for&#45;relief framing&#46; | CaseMark | English |
+| [Habilitation Verfahren](https://agentskillsatlas.com/skill/?id=e5f33c0ff71b769a047e0d90) | Prüft Habilitationsverfahren&#44; Gutachten&#44; Lehrbefähigung&#44; Fristen und Gremien im Prüfungsrecht Hochschule&#46; | Klotzkette | German |
+| [Habit Builder](https://agentskillsatlas.com/skill/?id=daeade3f274ef1f888cdbb6d) | Design one habit so it actually sticks — small enough to be unmissable&#44; anchored to something you already do&#44; with a plan for the days you slip&#46; | mohitagw15856 | English |
+| [Habit Flow](https://agentskillsatlas.com/skill/?id=068928660b74a3a015ec5f7b) | AI&#45;powered atomic habit tracker with natural language logging&#44; streak tracking&#44; smart reminders&#44; and coaching&#46; Use for creating habits&#44; logging completions naturally &#40;&#34;I meditated today&#34;&#41;&#44; viewing progress&#44; and getting personalized… | ndesv21 | English |
+| [Habit Formation](https://agentskillsatlas.com/skill/?id=45f7960eebf0db9b6ec8d6e6) | Atomic habits&#44; cue&#45;routine&#45;reward loops&#44; habit stacking&#44; accountability systems&#44; and behavior change | cosmicstack&#45;labs | English |
+| [Habit Hooks Review](https://agentskillsatlas.com/skill/?id=c8f6270e169c947512677056) | Spawn a reviewer sub&#45;agent to assess a change set against habit&#45;hooks&#39;s coding principles&#46; Use AFTER habit&#45;hooks reports clean — habit&#45;hooks catches structural smells&#59; this catches what it cannot &#40;correctness&#44; tests&#44; design&#44; missed edge… | habit&#45;hooks | English |
+| [Habitica Automation](https://agentskillsatlas.com/skill/?id=f6e3207310d09a950a144df5) | Automate Habitica tasks via Rube MCP &#40;Composio&#41;&#46; Always search tools first for current schemas&#46; | phamlongh230&#45;lgtm | English |
+| [Habitos](https://agentskillsatlas.com/skill/?id=dd95a24e7c61378268f5ef1f) | Criação e manutenção de hábitos com Atomic Habits e habit stacking&#58; como projetar ambiente para facilitar bons hábitos&#44; estratégias de consistência&#44; recuperação de falhas e como quebrar hábitos ruins&#46; | ricardonevesbraga | Portuguese |
+| [Habit Stacker](https://agentskillsatlas.com/skill/?id=6eaded0993a363c73ae9acef) | Stack new habits onto existing routines using cue&#47;reward design&#44; accountability tricks&#44; and an 8&#45;week ramp&#46; Outputs a stack diagram&#44; tracker spec&#44; and failure&#45;mode plan&#46; | anthril | English |
+| [Habit Stacking Plan](https://agentskillsatlas.com/skill/?id=dcf982098154e26bcfa8ceb6) | Design habit stacking plans&#46; | lionelsimai | English |
+| [Habit Tracker](https://agentskillsatlas.com/skill/?id=ed0f5ae015cfa6fe2c52e6f9) | Aide à mettre en place et suivre des habitudes avec un système structuré&#46; À utiliser quand l&#39;utilisateur veut créer&#44; suivre ou améliorer des habitudes&#46; Se déclenche aussi | alter123&#45;zz | French |
+| [Ha Blueprints](https://agentskillsatlas.com/skill/?id=e8f24d5feb2d8be3e40841a6) | Home Assistant YAML blueprints — reusable automation templates with configurable inputs&#46; | L3DigitalNet | English |
+| [Ha Boot](https://agentskillsatlas.com/skill/?id=822bed7d0df84788c96e7855) | Check Home Assistant connectivity&#44; context freshness&#44; and locale&#46; Auto&#45;refresh context if stale&#46; Use at session start or when HA status is unclear&#46; | gtapps | English |
+| [Ha Build Automation](https://agentskillsatlas.com/skill/?id=11bdce68b22d8af811bb5ac1) | Draft a Home Assistant automation or script YAML from a description&#46; Validates against the entity inventory and safety policy&#46; | gtapps | English |
+| [Ha Button Cards](https://agentskillsatlas.com/skill/?id=ea282310a94534ce3d522bca) | Creates and configures Home Assistant button cards with actions &#40;tap&#44; hold&#44; double&#45;tap&#41;&#44; service calls&#44; navigation&#44; and custom button&#45;card &#40;HACS&#41; with templating and state&#45;based styling&#46; | custom&#45;cards | English |
+
+[← Back](titles-ha.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

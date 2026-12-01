@@ -1,0 +1,22 @@
+# General · Face
+
+[← Back](titles-fac.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Facebook](https://agentskillsatlas.com/skill/?id=dc4a49f0f0686625e3b98374) | OpenClaw skill for Facebook Graph API workflows focused on Pages posting&#44; comments&#44; and Page management using direct HTTPS requests&#46; | dvcrn | English |
+| [Facebook Automation](https://agentskillsatlas.com/skill/?id=4f7cb8c7375d21bb8a6f74b4) | Automate Facebook Page management including post creation&#44; scheduling&#44; video uploads&#44; Messenger conversations&#44; and audience engagement via Composio | phamlongh230&#45;lgtm | English |
+| [Facebook Groups Scrape Posts](https://agentskillsatlas.com/skill/?id=c75e28becdec96157ff53c65) | Scrapes posts from a Facebook group given a group URL&#44; sort order&#44; and desired count — returns structured post metadata including postid&#44; permalink&#44; author&#44; timestamp&#44; body text&#44; images&#47;videos&#44; reaction counts&#44; reaction type breakdown… | browser&#45;act | English |
+| [Facebook Page Posts](https://agentskillsatlas.com/skill/?id=038aa00b40a6028ef410dbe1) | Scrapes posts from any public Facebook Page timeline&#44; returning structured data including post text&#44; author info&#44; engagement metrics &#40;likes&#47;comments&#47;shares&#41;&#44; reaction breakdowns &#40;like&#47;love&#47;haha&#47;wow&#47;sad&#47;angry&#47;care&#41;&#44; hashtags and external… | browser&#45;act | English |
+| [Facebook Page Profile Posts](https://agentskillsatlas.com/skill/?id=15a4fcfa2a4b5f3fe1548381) | Scrapes posts from any public Facebook Page or personal Profile timeline&#44; returning structured data including post text&#44; author info with profile picture&#44; engagement metrics &#40;likes&#47;comments&#47;shares&#41;&#44; full reaction breakdown… | browser&#45;act | English |
+| [Facebook Post](https://agentskillsatlas.com/skill/?id=7ea397410a4e1babd15355b2) | Write and polish Facebook posts on any topic&#46; Trigger on requests to draft&#44; rewrite&#44; polish&#44; improve a Facebook post&#44; or create cross&#45;platform Facebook&#44; X&#44; and LinkedIn bundles&#44; especially when the user starts with fbp&#46; | mickpletcher | English |
+| [Facebook Poster](https://agentskillsatlas.com/skill/?id=37490d8064e938f53e5713cf) | Generate and queue Facebook posts for the AI Employee&#46; | muhammadwaheedairi | English |
+| [Facebook Reply](https://agentskillsatlas.com/skill/?id=5aa37df0662dccc997befc43) | Write replies to Facebook comments on Mick&#39;s posts&#46; Trigger on requests to reply to a Facebook comment&#44; especially when the user starts with fbr&#46; | mickpletcher | English |
+| [Faceless Video](https://agentskillsatlas.com/skill/?id=f291332a6f7570e17eb8717b) | Scenario&#45;focused Sparki skill for faceless or no&#45;camera&#45;presence outputs while using the latest official Sparki setup&#44; API&#45;key&#44; and upload workflow guidance&#46; | Lord1Egypt | English |
+| [Faceless Youtube](https://agentskillsatlas.com/skill/?id=c75296d85107bdcca086018f) | Build automated faceless YouTube channels with AI&#46; Create engaging videos without showing your face and monetize through ads&#44; sponsorships&#44; and affiliates&#46; | oyi77 | English |
+| [Faces](https://agentskillsatlas.com/skill/?id=2d3e9b5aae6de65309422bcb) | Use this skill to interact with the Faces Platform — a compiler for the human mind&#46; The Faces Platform takes any source material &#40;documents&#44; conversations&#44; essays&#41; and extracts the minimal cognitive primitives that define a persona… | dvcrn | English |
+| [Face Transform](https://agentskillsatlas.com/skill/?id=5bb3b18dc5e94e4570e52215) | Analyze and transform faces via AceDataCloud API&#46; | AceDataCloud | English |
+| [Face Transform](https://agentskillsatlas.com/skill/?id=cd5e86fadd76d5bf8db605ee) | Analyze and transform faces via AceDataCloud API&#46; | majiayu000 | English |
+| [Faceup Automation](https://agentskillsatlas.com/skill/?id=d64675a3b1aaae6fea1ed814) | Automate Faceup tasks via Rube MCP &#40;Composio&#41;&#46; Always search tools first for current schemas&#46; | phamlongh230&#45;lgtm | English |
+
+[← Back](titles-fac.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

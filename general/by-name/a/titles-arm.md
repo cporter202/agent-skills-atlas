@@ -1,0 +1,16 @@
+# General · Arm
+
+[← Back](titles-ar.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Ar Master](https://agentskillsatlas.com/skill/?id=ef0ee2fbd4283988c660741f) | 应收账款主流程 — 整合账龄分析 &#43; 催款执行 &#43; 收款核销 &#43; 坏账管理的完整 AR 周期。 适用情形&#58;每周固定时间&#40;如周一&#41;执行&#44;整合到期应收管理、 逾期催收、收款核销和坏账处理全流程&#44;输出本周 AR 管理工作清单。 核心&#58;到期管理 → 逾期催款 → 到账核销 → 坏账处理。 | williamcorrea23 | Chinese |
+| [Armature](https://agentskillsatlas.com/skill/?id=bb7df651a3a4fbb9220ef441) | Quick reference for arm command syntax — use when working in an armature&#45;managed repo to find actionable work&#44; run orchestrated execution&#44; and manage issue state&#46; | scullxbones | English |
+| [Armature Coordinator](https://agentskillsatlas.com/skill/?id=33a846f88ecd8e455eadc166) | Use when operating orchestration in an armature&#45;managed repository — runs the pull loop &#40;arm ready &#43; arm orchestrate&#41;&#44; scales concurrent orchestrators&#44; integrates outcomes&#44; validates citation coverage&#44; and closes stories with a pull… | scullxbones | English |
+| [Armature Orchestrator](https://agentskillsatlas.com/skill/?id=d2720d94893d004754c100e1) | Use when running Armature&#39;s default pull&#45;model execution loop&#46; Polls ready work&#44; runs arm orchestrate&#44; handles retries&#47;escalations&#44; and scales out via concurrent orchestrator processes&#46; Requires arm on PATH&#46; | scullxbones | English |
+| [Armature Planner](https://agentskillsatlas.com/skill/?id=79c8154cf388cdf294994ec2) | Use when creating a new story or epic — translates objectives into a well&#45;structured DAG of actionable work&#46; Covers decompose&#45;apply &#40;with dry&#45;run&#41;&#44; dag&#45;transition&#44; source registration&#44; dependency linking&#44; and validation before releasing… | scullxbones | English |
+| [Arming Thought](https://agentskillsatlas.com/skill/?id=4f849b87c3f2a37bd99720f0) | 触发&#58;在每次新的顶层对话开始时自动调用&#44;用于建立“实事求是”的总原则&#44;并在明确适用时为后续任务选择下游 skill&#59;如果你是被派遣执行单一具体任务的子 agent&#44;则跳过此 skill。 English&#58; Trigger at the start of each new top&#45;level conversation to establish the core methodology and select downstream skills only when… | tiankong0101&#45;byte | Chinese |
+| [Ar Monotributo](https://agentskillsatlas.com/skill/?id=330897b1fb65863a1d9bb144) | &#62; Use this skill whenever asked about the Argentine Monotributo simplified tax regime&#46; Trigger on phrases like &#92;&#34;monotributo&#92;&#34;&#44; &#92;&#34;regimen simplificado&#92;&#34;&#44; &#92;&#34;AFIP&#92;&#34;&#44; &#92;&#34;DAS monotributo&#92;&#34;&#44; &#92;&#34;categorias monotributo&#92;&#34;&#44; &#92;&#34;impuesto integrado&#92;&#34;… | openaccountants | English |
+| [Armored Cart Design Agent](https://agentskillsatlas.com/skill/?id=47503769576d052a165f7084) | AI&#45;powered design of armored CAR&#45;T cells with cytokine&#47;chemokine expression for enhanced solid tumor efficacy&#44; including IL&#45;12&#44; IL&#45;15&#44; IL&#45;18&#44; and IL&#45;7 armoring strategies&#46; | diegosouzapw | English |
+
+[← Back](titles-ar.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

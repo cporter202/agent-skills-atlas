@@ -1,0 +1,21 @@
+# Engineering · Testp
+
+[← Back](titles-test.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Test Pattern](https://agentskillsatlas.com/skill/?id=6cd509af0781f255f1714bde) | Tests whether patterns actually work — trigger&#44; emerge&#44; and produce value&#46; | bogheorghiu | English |
+| [Test Patterns](https://agentskillsatlas.com/skill/?id=d3df6542c2f11b6fb069d321) | Write and run tests across languages and frameworks&#46; | rohitg00 | English |
+| [Test Perf](https://agentskillsatlas.com/skill/?id=ca7df26a4ae6fa116a13524b) | &#91;Tier 3 — Non&#45;Functional&#58; Performance Efficiency · ISO 25010&#93; Performance test orchestrator — choose a sub&#45;type or run the full pipeline&#46; Requires a running environment&#46; Delegates to&#58; load&#44; stress&#44; soak&#44; db&#44; frontend&#44; profile&#46; | az9713 | English |
+| [Test Pipeline](https://agentskillsatlas.com/skill/?id=054dc0b980937ab2b7d0758d) | Full test suite improvement composite — audit health&#44; prune dead tests&#44; validate with mutation testing&#44; capture rationale in ADR&#46; Use after a major feature ship&#44; before tightening coverage gates&#44; or when the suite shows bloat&#44; excessive… | LucasSantana&#45;Dev | English |
+| [Test Plan](https://agentskillsatlas.com/skill/?id=1245f7766b30d499424cf263) | Generate a user&#45;facing test checklist from git diff&#44; or execute an existing test plan via Playwright&#46; Two modes&#58; generate &#40;default&#41; creates the plan&#44; execute runs it in the browser&#46; | stuartshields | English |
+| [Test Playwright](https://agentskillsatlas.com/skill/?id=83840ce4b1ddc61a5a1fe763) | Close the PDCA loop on the work you just did&#46; After implementing changes&#44; drive the LIVE app on localhost through the Playwright browser MCP like a real end user — manually&#44; not programmatically — exercising every page&#44; component&#44; and… | kensaurus | English |
+| [Test Plugins Build Commands](https://agentskillsatlas.com/skill/?id=e89f714a211516c77f7d7caa) | This skill covers testing plugins for various repository types&#46; | JNZader | English |
+| [Test Plugin Skills](https://agentskillsatlas.com/skill/?id=195acf07313d5e08bc3b4bc2) | Run the plugin&#39;s behavioral test scenarios &#40;plugin&#45;tests&#47;scenarios&#47;&#41; against fresh subagents on hermetic throwaway boards&#44; assert on resulting board state&#44; and report a pass&#47;fail table&#46; Dev&#45;only&#59; use when asked to test&#44; verify&#44; or… | LioraLabs | English |
+| [Test Presence for Changed Code](https://agentskillsatlas.com/skill/?id=bce8258263b723b902692e09) | Check whether changed code paths have corresponding tests and suggest minimal coverage&#46; | s977043 | English |
+| [Test Preserving Refactor](https://agentskillsatlas.com/skill/?id=a264845c079e4393b196e2f3) | Use to restructure code while guaranteeing that all existing tests continue to pass&#46; | yeaight7 | English |
+| [Test Prompt](https://agentskillsatlas.com/skill/?id=42eac43800281a0c810798f3) | Use when creating or editing any prompt &#40;commands&#44; hooks&#44; skills&#44; subagent instructions&#41; to verify it produces desired behavior &#45; applies RED&#45;GREEN&#45;REFACTOR cycle to prompt engineering using subagents for isolated testing | NeoLabHQ | English |
+| [Test Prune](https://agentskillsatlas.com/skill/?id=0ef0c04e01caac1b96fef5ff) | Audit a project&#39;s test suite for redundant&#44; trivial&#44; or mock&#45;theater tests&#59; relocate the ones that are the only coverage for a behavior&#59; delete the rest&#46; Use after a project has accumulated drift from many build phases&#44; or when tests… | aberson | English |
+| [Test Pyramid Audit](https://agentskillsatlas.com/skill/?id=997dc2a53b9b1d377045cbb7) | Rebalance a top&#45;heavy test suite toward fast unit tests without dropping the coverage the slow tests provide&#46; | Amey&#45;Thakur | English |
+
+[← Back](titles-test.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

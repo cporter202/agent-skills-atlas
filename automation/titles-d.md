@@ -1,0 +1,19 @@
+# Automation & workflows · D
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=automation&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Dartai Task Execution](https://agentskillsatlas.com/skill/?id=7fcd5e7aad07daa85b556d7a) | Task execution workflow and quality pipeline for Dart task automation&#46; Dart任務執行工作流與品質管道。 Use when&#58; execute dart task&#44; run quality pipeline&#44; implement task&#44; code review workflow&#44; task automation | hidariutiwa | English |
+| [Dataapp Dev](https://agentskillsatlas.com/skill/?id=23687c9bb0b35c2d8a9eba95) | Expert for developing Streamlit data apps for Keboola deployment&#46; Activates when building&#44; modifying&#44; or debugging Keboola data apps&#44; Streamlit dashboards&#44; adding filters&#44; creating pages&#44; or fixing data app issues&#46; Validates data… | keboola | English |
+| [Data Table Manager](https://agentskillsatlas.com/skill/?id=47bad665e1de475f93bee022) | Designs and manages n8n Data Tables directly with the data&#45;tables and parse&#45;file tools&#46; | n8n&#45;io | English |
+| [Debug Browser](https://agentskillsatlas.com/skill/?id=f5bd7e5318b2d5d8d2a83c30) | Debug frontend&#44; browser&#44; runtime&#44; build&#44; hydration&#44; routing&#44; network&#44; console&#44; Playwright&#44; visual regression&#44; responsive layout&#44; accessibility&#44; and user interaction issues in React&#47;Next&#46;js apps&#46; Use for broken UI&#44; blank pages&#44; failing… | siddharthyarde | English |
+| [Deep Research](https://agentskillsatlas.com/skill/?id=4922b07de64e6fd1927f3057) | Conduct exhaustive&#44; citation&#45;rich research on any topic using all available tools&#58; web search&#44; browser automation&#44; documentation APIs&#44; and codebase exploration&#46; | majiayu000 | English |
+| [Deep Research API Landscape](https://agentskillsatlas.com/skill/?id=ca978f4acde560e54910ca18) | Use when building automated research systems&#46; Official Deep Research APIs &#40;OpenAI&#44; Gemini&#44; Perplexity&#41; over browser automation&#46; | majiayu000 | English |
+| [Design Loop](https://agentskillsatlas.com/skill/?id=586c95ae30615dbb0c60d8ef) | Autonomous multi&#45;page site builder using a baton&#45;passing loop pattern&#46; Each iteration reads a task from &#46;design&#47;next&#45;prompt&#46;md&#44; generates a page with Claude&#39;s HTML&#47;CSS&#47;Tailwind&#44; integrates it into the site&#44; verifies visually via browser… | jezweb | English |
+| [Dev Browser](https://agentskillsatlas.com/skill/?id=86d90dd15b92a9aed91c530e) | Browser automation with persistent page state&#46; | SawyerHood | English |
+| [Developer Experience Enabler](https://agentskillsatlas.com/skill/?id=ca6f71b1063bf932f111160b) | This skill implements tools&#44; templates&#44; and automations that improve the developer experience&#46; | mittuled | English |
+| [Dex Screener Scanner](https://agentskillsatlas.com/skill/?id=b3573bd12ed02eb90417b08d) | Automate DexScreener Solana token discovery and screening via browser automation&#46; Navigate dexscreener&#46;com&#47;solana&#44; scrape real&#45;time token listings&#44; filter by volume&#47;liquidity&#47;age&#47;holders&#44; and identify the best opportunities&#46; | x402agent | English |
+| [Docker Selenium Grid for Scalable Browser Automation](https://agentskillsatlas.com/skill/?id=5a6f7d54cb170455e6cc7b28) | Docker&#45;selenium packages Selenium Grid into ready&#45;to&#45;run container images for Chrome&#44; Firefox&#44; Edge&#44; and distributed browser execution&#46; It is useful when an agent needs reproducible browser automation infrastructure for testing… | Community author | English |
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=automation&lang=all)

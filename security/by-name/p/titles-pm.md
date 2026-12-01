@@ -1,0 +1,17 @@
+# Security · Pm
+
+[← Back](../../titles-p.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Pm Audit](https://agentskillsatlas.com/skill/?id=daf6aeff26999bed93bd7acc) | Proactive codebase audit that discovers code quality issues&#44; security vulnerabilities&#44; performance problems&#44; and architectural debt using parallel analysis agents&#44; then creates well&#45;structured issues in PinkRooster from confirmed findings&#46; | pinkroosterai | English |
+| [Pmd Apex Rules](https://agentskillsatlas.com/skill/?id=7dc10e93006247e9f3485974) | Runs PMD&#39;s built&#45;in Apex security ruleset &#40;category&#47;apex&#47;security&#46;xml&#41; against Salesforce Apex source to detect injection&#44; privilege&#45;escalation&#44; cryptographic&#44; and XSS vulnerabilities&#59; configures custom rulesets for regulated&#45;industry… | testland | English |
+| [Pm Design Critic](https://agentskillsatlas.com/skill/?id=b99af373068b13235ee8aba6) | Critically review the user&#45;facing surface of a PRD&#44; design spec&#44; or feature proposal against behavioral and UX principles&#46; | kalyvask | English |
+| [Pm Dmg Calculator](https://agentskillsatlas.com/skill/?id=14ecf6e7789f4495a679a931) | Pokemon damage calculator for Level 50 battles&#46; Calculates damage range given Attack&#44; Power&#44; and Defense values&#46; | tommytang0122 | English |
+| [Pm Grill](https://agentskillsatlas.com/skill/?id=230e88b3d01cc984d8414982) | 对 PMContext 做 relentless 质询压力测试——红队攻击承重假设&#40;steelman&#45;then&#45;attack 三段式&#58;先述最强版本再攻击&#41;&#43; 八维置信度盘问 &#43; 用户&#47;市场&#47;可行性&#47;度量四面逼问&#44;产出致命缺口清单与最便宜证伪测试。Use when the user asks to stress&#45;test or pressure&#45;test PMContext&#44; mentions 质询、压力测试、红队、red team、grill、盘问、挑刺、stress… | Wcof | Chinese |
+| [Pm Gtm Plan](https://agentskillsatlas.com/skill/?id=535d100eacf9a477a787f56a) | Build a go&#45;to&#45;market plan that&#39;s a stage&#45;appropriate system — customers&#44; channels&#44; pricing&#44; timing&#44; and partnerships that fit the company&#39;s maturity — not a generic launch checklist&#46; Gates on GTM readiness &#40;validated demand&#41; and company… | Uxcel&#45;Lab | English |
+| [Pm Red Team](https://agentskillsatlas.com/skill/?id=2bbc071726cf9e2814e37359) | Adversarially re&#45;review a PM artifact&#44; recommendation&#44; or AI&#45;generated critique that already exists&#46; Use as a second pass after another skill &#40;pm&#45;evaluator&#44; pm&#45;prd&#45;drafter&#44; pm&#45;decision&#45;coach&#44; pm&#45;value&#45;hypothesis&#45;tester&#41; has produced… | kalyvask | English |
+| [Pm Seed](https://agentskillsatlas.com/skill/?id=da10f95ef35f1b1d86f2fc88) | Populate the PM knowledge system from existing project documentation — STATUS&#46;md&#44; KNOWNISSUES&#46;md&#44; PROJECTSTATEREVIEW&#44; security audit reports&#46; The first&#45;sprint bootstrap&#46; Use once when the vault is new and existing project knowledge… | majiayu000 | English |
+| [Pmstudio Dr](https://agentskillsatlas.com/skill/?id=b8a60ce2bb46872cdd62e2f1) | Generate a Disaster Recovery plan with RTO&#47;RPO targets&#46; | coco&#45;research | English |
+
+[← Back](../../titles-p.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)

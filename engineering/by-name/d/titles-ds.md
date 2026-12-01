@@ -1,0 +1,25 @@
+# Engineering · Ds
+
+[← Back](../../titles-d.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Ds Backend](https://agentskillsatlas.com/skill/?id=694170e66a9b536371f7e892) | Backend architecture — API design&#44; database schema&#44; authentication&#46; | sungurerdim | English |
+| [Ds Deploy](https://agentskillsatlas.com/skill/?id=de0b17cb7ce14ad8eaa85df2) | Deployment and infrastructure — containerization&#44; deployment&#44; monitoring&#44; incident response&#46; | sungurerdim | English |
+| [Ds Devops](https://agentskillsatlas.com/skill/?id=73f3a585e69df00d4ee22713) | DevOps audit — CI&#47;CD pipelines&#44; code signing&#44; dependency management&#44; deployment config for any stack&#46; | sungurerdim | English |
+| [Dse Loop](https://agentskillsatlas.com/skill/?id=86ca4a6647953b10c72da863) | Autonomous design space exploration loop for computer architecture and EDA&#46; Runs a program&#44; analyzes results&#44; tunes parameters&#44; and iterates until objective is met or tim | majiayu000 | English |
+| [Dse Loop](https://agentskillsatlas.com/skill/?id=cae6cba01ae46ec4138422f1) | Autonomous design space exploration loop for computer architecture and EDA&#46; Runs a program&#44; analyzes results&#44; tunes parameters&#44; and iterates until objective is met or tim | Yulivu | English |
+| [Dsl Vm Reverse](https://agentskillsatlas.com/skill/?id=0b9362d60bac22abe2029ed3) | Reverse JavaScript&#45;based custom DSL&#47;VM interpreters&#44; non&#45;standard WASM&#45;like runtimes&#44; and risk&#45;control engines&#46; | zhaoxuya520 | English |
+| [Ds Mobile](https://agentskillsatlas.com/skill/?id=f9a6edf6d3f365ffedb427f6) | Mobile app quality audit — 145&#43; rules across 13 domains with release&#45;readiness scoring &#40;Flutter&#44; SwiftUI&#44; Kotlin&#47;Compose&#44; React Native&#41;&#46; | sungurerdim | English |
+| [Dspy](https://agentskillsatlas.com/skill/?id=0c823c81cbdf2a12bef9f025) | Build complex AI systems with declarative programming&#44; optimize prompts automatically&#44; create modular RAG systems and agents with DSPy &#45; Stanford NLP&#39;s framework for syst | Orchestra Research | English |
+| [Dspy Adapters](https://agentskillsatlas.com/skill/?id=fedfff030ef5fd45a0151ab6) | Helps you customize how DSPy formats prompts for a specific provider — switching from chat to completion format&#44; forcing JSON output&#44; or debugging prompt rendering issues&#46; Common scenarios &#45; debugging why your prompt looks wrong when… | lebsral | English |
+| [Dspy Evaluation Harness](https://agentskillsatlas.com/skill/?id=0ae5299cf4c1db4964605063) | Build DSPy evaluation harnesses with rich&#45;feedback metrics that are essential for GEPA optimization&#46; | intertwine | English |
+| [Dspy Langtrace](https://agentskillsatlas.com/skill/?id=3e8f82d86dfbf321a156ae70) | Use Langtrace for DSPy observability and tracing&#46; | lebsral | English |
+| [Dspy React Agent Builder](https://agentskillsatlas.com/skill/?id=fb88683975b8bbde83c0a1ba) | Use when the user asks to &#34;create a ReAct agent&#34;&#44; &#34;build an agent with tools&#34;&#44; &#34;implement tool&#45;calling agent&#34;&#44; &#34;use dspy&#46;ReAct&#34;&#44; mentions &#34;agent wit | majiayu000 | English |
+| [Dspy Rlm Module](https://agentskillsatlas.com/skill/?id=8bd34950333bd1226a8245e1) | Use dspy&#46;RLM &#40;Recursive Language Model&#41; for reasoning over contexts too large to fit in an LLM&#39;s working window — entire codebases&#44; long logs&#44; massive documents&#44; or multi&#45;step data exploration that needs a sandboxed Python REPL&#46; | intertwine | English |
+| [Dspy Ruby](https://agentskillsatlas.com/skill/?id=ad46667fb479f49c4a50da76) | Build type&#45;safe LLM applications with DSPy&#46;rb — Ruby&#39;s programmatic prompt framework with signatures&#44; modules&#44; agents&#44; and optimization&#46; | marcusrbrown | English |
+| [Dsql](https://agentskillsatlas.com/skill/?id=eabbd5f23d287af0db1bbf6b) | Build with Aurora DSQL — manage schemas&#44; execute queries&#44; handle migrations&#44; diagnose query plans&#44; and develop applications with a serverless&#44; distributed SQL database&#46; Covers IAM auth&#44; multi&#45;tenant patterns&#44; MySQL&#45;to&#45;DSQL migration… | awslabs | English |
+| [Ds Review](https://agentskillsatlas.com/skill/?id=a338d930493448d8b7760c2a) | Code improvement — tactical fixes plus strategic architecture alignment&#46; | sungurerdim | English |
+| [Dss Framework](https://agentskillsatlas.com/skill/?id=45d8839301052eb54943fa4e) | EU DSS 5&#46;12&#46;1 framework reference&#58; signature formats&#44; validation&#44; trusted lists&#44; constraint policy&#44; algorithms&#44; and project integration architecture for PADigitale&#46; | esig | English |
+
+[← Back](../../titles-d.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

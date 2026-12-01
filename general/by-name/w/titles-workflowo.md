@@ -1,0 +1,17 @@
+# General · Workflowo
+
+[← Back](titles-workflow.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Workflow Onboard](https://agentskillsatlas.com/skill/?id=6230b3746d18e2d1b557b7f3) | First&#45;contact orientation for an unfamiliar codebase&#46; Reads package manifests&#44; entry points&#44; routing&#44; data layer&#44; auth&#44; environment variables&#44; and recent git history&#46; Produces a concise briefing&#58; what the app does&#44; how it&#39;s structured… | kensaurus | English |
+| [Workflow One Shot Verbraucherpruefung](https://agentskillsatlas.com/skill/?id=03c6f93fa0cddb1603bc24c7) | One&#45;Shot&#45;Workflow für die verbraucherseitige Prüfung eines deutschen Bauträgervertrags&#58; startet aus Vertrag oder Aktenordner&#44; bildet Fall&#45;Fingerabdruck&#44; prüft MaBV&#44; § 650u&#47;§ 650v BGB&#44; § 650m Abs&#46; 2 BGB&#44; AGB&#44; Bausoll&#44; Abnahme&#44; WEG… | Klotzkette | German |
+| [Workflow Optimization](https://agentskillsatlas.com/skill/?id=84e04224a3acbc0fa69ced33) | Adds Anthropic&#45;inspired workflow optimization to existing projects &#45; mistakes tracking&#44; verification checklists&#44; context pruning&#44; code quality hooks&#44; pattern learning&#44; and build error resolution | petrogurcak | English |
+| [Workflow Optimizer](https://agentskillsatlas.com/skill/?id=d042aa22d445fcb1d3b69106) | Analyze workflow patterns using the Agent Monitor&#39;s workflow intelligence API — orchestration DAGs&#44; tool flow transitions&#44; subagent effectiveness&#44; model delegation patterns&#44; error propagation by depth&#44; concurrency lanes&#44; compaction… | lukeeterna | English |
+| [Workflow Orchestrator](https://agentskillsatlas.com/skill/?id=24baf801e1e4de8e81cc25c7) | Use this agent when you need to design&#44; implement&#44; or optimize complex business process workflows with multiple states&#44; error handling&#44; and transaction management&#46; Specifically&#58;&#92;&#92;n&#92;&#92;n &#92;&#92;nContext&#58; You&#39;re building an e&#45;commerce order… | Muath2000 | English |
+| [Workflow Orchestrierung](https://agentskillsatlas.com/skill/?id=b2b91d70c9337616ad2ea4fe) | Steuert den Gesamtablauf einer Forderungsakte vom Eingang bis zur Vollstreckung oder Abschreibung&#46; Definiert Workflow&#45;Stufen Eingang Prüfung Mahnung Mahnbescheid Klage Titel Vollstreckung Erloesverwertung&#46; Pinpoints ZPO 91 Kostenfolge… | Klotzkette | German |
+| [Workflow Output Gutachten Klage Brief](https://agentskillsatlas.com/skill/?id=515617f086cec205babb0663) | Erstellt aus der Prüfung Gutachten&#44; Klageskizze&#44; Mandantenbrief&#44; Vergleichsvorschlag&#44; Anspruchstabelle oder Beweisplan&#46; | Klotzkette | German |
+| [Workflow Output Register Gutachten Klage](https://agentskillsatlas.com/skill/?id=9bd2bff4fa4d8d6b2b781ada) | Erstellt Registeranmeldungsskizze&#44; Gutachten&#44; Klagebaustein&#44; Rügebrief&#44; Protokoll oder Mandantenbrief&#46; | Klotzkette | German |
+| [Workflow Output Waehlen](https://agentskillsatlas.com/skill/?id=da5f4daf7e17d4d05fb44dc9) | Output wählen im Plugin aktenaufbereiter&#45;strafrecht&#58; entscheidet zwischen Memo&#44; Schriftsatz&#44; Tabelle&#44; Brief&#44; Checkliste&#44; Vermerk&#44; Redline oder Mandantenübersetzung&#46; | Klotzkette | German |
+
+[← Back](titles-workflow.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

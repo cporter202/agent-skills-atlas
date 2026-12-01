@@ -1,0 +1,37 @@
+# General · Managingi
+
+[← Back](titles-managing.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Managing Immunization Protocols](https://agentskillsatlas.com/skill/?id=17c38cee0885200247e6d609) | Guides immunization administration with screening&#44; scheduling&#44; and documentation requirements&#46; | CaseMark | English |
+| [Managing Immunization Schedules](https://agentskillsatlas.com/skill/?id=bc264efe77af01e089fd8437) | Applies CDC pediatric immunization schedule with catch&#45;up protocols and contraindication screening&#46; | CaseMark | English |
+| [Managing Immunotherapy Protocols](https://agentskillsatlas.com/skill/?id=5e622e0604a7994205868381) | Guides immune checkpoint inhibitor management with irAE recognition and grading&#46; | CaseMark | English |
+| [Managing Impact Fund Reporting](https://agentskillsatlas.com/skill/?id=551b273bd2fcc4b4fe07a92a) | Structures impact fund reporting with IRIS&#43; metrics&#44; theory of change alignment&#44; and additionality assessment&#46; | CaseMark | English |
+| [Managing Income Tax Provisions](https://agentskillsatlas.com/skill/?id=be0fc65662e776d074b93d73) | Structures income tax provision calculation with current&#47;deferred components and rate reconciliation&#46; | CaseMark | English |
+| [Managing Indirect Tax Analysis](https://agentskillsatlas.com/skill/?id=7d23154a70a20b8703475a69) | Structures value&#45;added tax and customs duty analysis with cross&#45;border transaction considerations&#46; | CaseMark | English |
+| [Managing Infection Control](https://agentskillsatlas.com/skill/?id=3d6e5ba23f0eb31a6a98fd5d) | Implements infection prevention protocols with isolation precautions and surveillance documentation&#46; | CaseMark | English |
+| [Managing Informed Consent Compliance](https://agentskillsatlas.com/skill/?id=155e17acaf648f1377eadb21) | Evaluates informed consent practices against state law requirements and institutional policies&#46; | CaseMark | English |
+| [Managing Inpatient Consultations](https://agentskillsatlas.com/skill/?id=12b60726d707ae70f53cf75a) | Structures consultation requests and responses with specific clinical questions and recommendations&#46; | CaseMark | English |
+| [Managing Insurance Capital Modeling](https://agentskillsatlas.com/skill/?id=93340477bc3795f19255baed) | Structures insurance capital model analysis with economic capital&#44; regulatory capital&#44; and rating agency capital comparison&#46; | CaseMark | English |
+| [Managing Insurance Distribution](https://agentskillsatlas.com/skill/?id=48b4c8d3ccced4457da0fc2e) | Structures insurance distribution analysis with channel economics&#44; producer management&#44; and compensation modeling&#46; | CaseMark | English |
+| [Managing Insurance Fraud Detection](https://agentskillsatlas.com/skill/?id=cf138492ac61255cb5d03b8d) | Structures insurance fraud detection with red flag identification&#44; investigation protocols&#44; and SIU referral documentation&#46; | CaseMark | English |
+| [Managing Insurance Planning](https://agentskillsatlas.com/skill/?id=6cf7f9f26f9380bc40a0e617) | Evaluates insurance needs with gap analysis&#44; product comparison&#44; and coverage adequacy assessment&#46; | CaseMark | English |
+| [Managing Insurance Programs](https://agentskillsatlas.com/skill/?id=e25e383dd023f902216a5bdd) | Structures corporate insurance program analysis with coverage adequacy and renewal documentation&#46; | CaseMark | English |
+| [Managing Insurance Regulatory Filings](https://agentskillsatlas.com/skill/?id=cbb4eba56671d7443a6491f4) | Structures statutory filing preparation with SAP differences&#44; risk&#45;based capital&#44; and annual statement schedules&#46; | CaseMark | English |
+| [Managing Insurtech Evaluations](https://agentskillsatlas.com/skill/?id=fc3a8ce7dc472c71cd2ee000) | Evaluates insurance technology solutions with business case analysis and implementation assessment&#46; | CaseMark | English |
+| [Managing Intercompany Transactions](https://agentskillsatlas.com/skill/?id=017fb16b2e57d89eafc8ba10) | Structures intercompany pricing with transfer pricing documentation and arm&#39;s&#45;length analysis&#46; | CaseMark | English |
+| [Managing International Withholding Tax](https://agentskillsatlas.com/skill/?id=ad100d2f5f5e2c1ca7278eb0) | Structures withholding tax analysis with treaty benefit claims and QI&#47;QDD compliance&#46; | CaseMark | English |
+| [Managing Interoperability Standards](https://agentskillsatlas.com/skill/?id=8bc308bb91a95c27c65ca553) | Tracks and implements healthcare interoperability standards &#40;ONC&#44; TEFCA&#44; Information Blocking&#41;&#46; | CaseMark | English |
+| [Managing Investment Adviser Compliance](https://agentskillsatlas.com/skill/?id=53c5dc5031192dd995f656d2) | Structures IA compliance with Form ADV&#44; custody rule&#44; and Code of Ethics requirements&#46; | CaseMark | English |
+| [Managing Investment Policy Statements](https://agentskillsatlas.com/skill/?id=3cd086ad2f22de602509e6b8) | Creates and maintains IPS documents with objectives&#44; constraints&#44; and governance requirements&#46; | CaseMark | English |
+| [Managing Investor Compliance Requests](https://agentskillsatlas.com/skill/?id=af65f2f161350cc0cfcf83b6) | Coordinates regulatory and compliance information requests from institutional LPs including FOIA&#44; regulatory filings&#44; and audit support&#46; | CaseMark | English |
+| [Managing Investor Onboarding](https://agentskillsatlas.com/skill/?id=d26ded154f310426cd326ad5) | Structures investor onboarding with subscription documentation&#44; AML&#47;KYC&#44; and suitability verification&#46; | CaseMark | English |
+| [Managing Investor Portal Content](https://agentskillsatlas.com/skill/?id=2cb7ae7625b97a098862a583) | Structures investor portal organization with document hierarchy&#44; access permissions&#44; and communication archive management&#46; | CaseMark | English |
+| [Managing Investor Reporting](https://agentskillsatlas.com/skill/?id=fda74f96a5c117ae57126a9c) | Structures investor communications with performance reporting&#44; capital account statements&#44; and distribution notices&#46; | CaseMark | English |
+| [Managing Investor Roadshow Logistics](https://agentskillsatlas.com/skill/?id=42c41d040e2e54de088ae83e) | Coordinates roadshow scheduling with institutional investor targeting&#44; presentation materials&#44; and feedback tracking&#46; | CaseMark | English |
+| [Managing Involuntary Commitments](https://agentskillsatlas.com/skill/?id=34c66e933c7e17eb174f9d2c) | Guides involuntary hold documentation with dangerousness criteria and patient rights requirements&#46; | CaseMark | English |
+| [Managing Ipo Execution Processes](https://agentskillsatlas.com/skill/?id=a764677cf36f3b97e7e25629) | Structures IPO execution from organizational meeting through pricing with workstream coordination and timeline management&#46; | CaseMark | English |
+| [Managing Iv Therapy](https://agentskillsatlas.com/skill/?id=549df8dc02d0b8a20131b9e6) | Guides IV access assessment&#44; site management&#44; and complication monitoring with documentation&#46; | CaseMark | English |
+
+[← Back](titles-managing.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

@@ -1,0 +1,26 @@
+# Science & research · Red
+
+[← Back](titles-re.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=science&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Redash Analytics Guide](https://agentskillsatlas.com/skill/?id=a72603bfa29a18f34a9d056c) | Guide to Redash for SQL&#45;driven research data dashboards and sharing | brycewang&#45;stanford | English |
+| [Reddit Competitor Analysis API Skill](https://agentskillsatlas.com/skill/?id=1cb754b48e756fea03455027) | This skill helps users extract structured data from Reddit posts and comments via BrowserAct API&#46; Agent should proactively apply this skill when users express needs like | majiayu000 | English |
+| [Reddit Competitor Analysis API Skill](https://agentskillsatlas.com/skill/?id=ec1bdd5edead3792c9783b6b) | This skill helps users extract structured data from Reddit posts and comments via BrowserAct API&#46; Agent should proactively apply this skill when users express needs like | aiskillstore | English |
+| [Reddit Fetch](https://agentskillsatlas.com/skill/?id=d68853b36612d5db2059eeed) | Fetch content from Reddit using Gemini CLI or curl JSON API fallback&#46; | ykdojo | English |
+| [Reddit Hn](https://agentskillsatlas.com/skill/?id=51d74c917dd754ef84b58520) | Search Reddit and Hacker News for technology opinions&#44; trends&#44; and discussions&#46; Use for social research on tech topics&#46; | JHamidun | English |
+| [Reddit Insights](https://agentskillsatlas.com/skill/?id=2fa993cd51b9a0b14aae7bfc) | Search and analyze Reddit content using semantic AI search via reddit&#45;insights&#46;com MCP server&#46; | ever&#45;just | English |
+| [Reddit Insights](https://agentskillsatlas.com/skill/?id=d66d873c34a5bb7da65ea8a7) | Extract insights from Reddit discussions&#46; Track communities&#44; sentiment&#44; and trends&#46; | majiayu000 | English |
+| [Reddit Post](https://agentskillsatlas.com/skill/?id=53082bbb4a66e0d6d29a9223) | Research a subreddit topic&#44; draft a post in authentic Reddit tone&#44; and submit via real Chrome browser&#46; | komunite | English |
+| [Reddit Research](https://agentskillsatlas.com/skill/?id=56f8a5fb151a8eaa699e8ed3) | Reddit&#45;Recherche und Engagement für B2B&#47;Manufacturing&#46; Scannt Subreddits&#44; formuliert Antworten vor&#44; extrahiert Insights&#46; | majiayu000 | English |
+| [Reddit Research](https://agentskillsatlas.com/skill/?id=7ba926440685536bbf7b6803) | Reddit&#45;Recherche und Engagement für B2B&#47;Manufacturing&#46; Scannt Subreddits&#44; formuliert Antworten vor&#44; extrahiert Insights&#46; | tools&#45;only | English |
+| [Reddit Research](https://agentskillsatlas.com/skill/?id=955dc38c0a3bf16e1e9a1ef4) | Search and analyze Reddit discussions for market research&#44; product feedback&#44; and community insights using Xpoz&#46; | majiayu000 | English |
+| [Reddit Research](https://agentskillsatlas.com/skill/?id=9c9b0ab3d6efc3f8e1812154) | Reddit&#45;Recherche und Engagement für B2B&#47;Manufacturing&#46; Scannt Subreddits&#44; formuliert Antworten vor&#44; extrahiert Insights&#46; | majiayu000 | English |
+| [Reddit Research](https://agentskillsatlas.com/skill/?id=b3b05f3c92b3f95759f39fc9) | Reddit&#45;Recherche und Engagement für B2B&#47;Manufacturing&#46; Scannt Subreddits&#44; formuliert Antworten vor&#44; extrahiert Insights&#46; | radustefandumitru | English |
+| [Reddit Research Paid](https://agentskillsatlas.com/skill/?id=d8a4b6ab75514fbe2dcace1a) | Reddit调研专业版是一套面向市场研究团队与内容机构的企业级社区调研解决方案&#44;在免费版基础上扩展出多 Subreddit 并行扫描、自动化定时调研、跨平台舆情对比、情感分析与热度预测、团队协作与报告分发等能力。核心能力&#58;提供多社区并行扫描与聚合分析、定时调研任务调度与趋势追踪、Reddit 与其他平台舆情对比、基于 NLP 的情感分析与 | thcjp | Chinese |
+| [Reddit Research Tool Pro](https://agentskillsatlas.com/skill/?id=e4d3f9fb88c97a2d5807614a) | Reddit调研专业版是一套面向市场研究团队与内容机构的企业级社区调研解决方案&#44;在免费版基础上扩展出多 Subreddit 并行扫描、自动化定时调研、跨平台舆情对比、情感分析与热度预测、团队协作与报告分发等能力。核心能力&#58;提供多社区并行扫描与聚合分析、定时调研任务调度与趋势追踪、Reddit 与其他平台舆情对比、基于 NLP 的情感分析与 | thcjp | Chinese |
+| [Redfin](https://agentskillsatlas.com/skill/?id=ab64da39a4fdc111cee658c3) | Pulls active listings&#44; comparable sales&#44; market statistics&#44; and property estimates from Redfin via web research&#46; Used by real&#45;estate&#45;agent for market analysis&#44; affordability calculations&#44; and listing tracking&#46; Configure target search… | fru&#45;dev3 | English |
+| [Red Tables Figures](https://agentskillsatlas.com/skill/?id=6ce6fd74995eb57840fc2ed3) | Use when designing the exhibits of a Review of Economic Dynamics &#40;RED&#41; manuscript — impulse&#45;response functions&#44; calibration tables&#44; moment&#45;matching &#40;model&#45;vs&#45;data&#41; tables&#44; policy&#45;experiment figures&#44; and accuracy diagnostics — so a… | brycewang&#45;stanford | English |
+| [Red Topic Selection](https://agentskillsatlas.com/skill/?id=1c2e2f463cf459df6e4fb9a7) | Use when testing whether a research question fits the Review of Economic Dynamics &#40;RED&#41; — a journal whose scope is defined by method and lens &#40;dynamic&#44; quantitative economics&#41; rather than subfield&#46; Helps decide if the paper studies a… | brycewang&#45;stanford | English |
+
+[← Back](titles-re.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=science&lang=all)

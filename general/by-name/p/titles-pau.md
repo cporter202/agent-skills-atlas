@@ -1,0 +1,16 @@
+# General · Pau
+
+[← Back](titles-pa.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Paulg Perspective](https://agentskillsatlas.com/skill/?id=38da82b55b7a4243ddbba788) | Paul Graham &#40;co&#45;founder of Y Combinator&#59; essayist&#41; — &#34;make something people want&#34;&#44; &#34;do things that don&#39;t scale&#34;&#44; problems&#45;over&#45;ideas&#44; talk&#45;to&#45;users startup lens&#46; Based on his public essays and YC&#39;s startup library&#46; | zhanglunet | English |
+| [Paul Graham Perspective](https://agentskillsatlas.com/skill/?id=2b2ccfeffed21f936c8da73f) | Paul Graham的思维框架与表达方式。基于200&#43;篇essays、12个播客&#47;访谈、 Twitter&#47;X分析、7位核心批评者视角和完整人生时间线的深度调研&#44; 提炼5个核心心智模型、8条决策启发式和完整的表达DNA。 用途&#58;作为思维顾问&#44;用PG的视角分析创业、写作、产品和人生选择。 当用户提到「用PG的视角」「Paul Graham会怎么看」「PG模式」「paul graham perspective」时使用。… | alchaincyf | Chinese |
+| [Paul Graham Wisdom](https://agentskillsatlas.com/skill/?id=a01870a7dbc4c4fc9806de26) | Apply Paul Graham&#39;s principles when exploring ideas&#44; evaluating opportunities&#44; building products&#44; or making important decisions&#46; | NaetheraS | English |
+| [Paulianische Anfechtung Fortwirkung](https://agentskillsatlas.com/skill/?id=f77c09de4711cb4744524369) | Fortwirkung der paulianischen Anfechtung in AnfG und InsO&#46; Skill behandelt die dogmengeschichtliche Linie von der actio Pauliana ueber das BGB&#45;AnfG &#40;1879&#47;1994&#41; bis zu den | Klotzkette | German |
+| [Paulianische Anfechtung Fortwirkung Anfg Inso](https://agentskillsatlas.com/skill/?id=626ec2797742456031471eb9) | Fortwirkung der paulianischen Anfechtung in AnfG und InsO&#46; Skill behandelt die dogmengeschichtliche Linie von der actio Pauliana ueber das BGB&#45;AnfG &#40;1879&#47;1994&#41; bis zu den | Klotzkette | German |
+| [Pauschalpreis Risiko Personalakte Kleinstart](https://agentskillsatlas.com/skill/?id=67b3c02364b52a3b2c9f03ba) | Solo&#45;Selbstständige&#58; prüft Pauschalpreise gegen Scope Creep und Nachtragsbedarf&#59; mit Abfrage von Tätigkeit&#44; Status&#44; Belegen&#44; Fristen&#44; Geldfolge und konkretem nächstem Arbeitsergebnis im Solo Selbststaendige Praxis&#46; | Klotzkette | German |
+| [Pauschalreise Statt Flug Pruefen](https://agentskillsatlas.com/skill/?id=f77906a397faeafd763c2651) | Pauschalreise gegen Flug&#45;Einzelbuchung&#58; Reiseveranstalterhaftung nach §§ 651a ff&#46; BGB&#44; Pauschalreise&#45;RL EU 2015 2302&#46; Minderung&#44; Schadensersatz&#44; Ruecktritt&#46; Verhaeltnis zur VO 261 &#40;kumulativ moeglich&#44; Anrechnung nach BGH&#41;&#46; Pruefraster… | Klotzkette | German |
+| [Pause Session](https://agentskillsatlas.com/skill/?id=bbbd9bc3385ee48ea1d975f0) | PRVS Dashboard session checkpoint&#47;pause&#46; Triggers when Roland says &#39;Pause Session&#39;&#44; &#39;Checkpoint&#39;&#44; &#39;save progress&#39;&#44; &#39;pause&#39;&#44; or any variation of saving mid&#45;session progress&#46; MUST trigger on these phrases — this is the session checkpoint… | PatriotsRV | English |
+
+[← Back](titles-pa.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

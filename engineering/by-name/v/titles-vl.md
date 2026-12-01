@@ -1,0 +1,16 @@
+# Engineering · Vl
+
+[← Back](../../titles-v.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Vllm Deployment](https://agentskillsatlas.com/skill/?id=d41d2a9cb5921aa168441515) | Use when authoring&#44; reviewing&#44; or fixing a vLLM Kubernetes manifest&#44; Docker&#47;Podman pod&#44; or OpenShift ServingRuntime — even when the user does not say &#34;vllm&#34;&#46; | air&#45;gapped | English |
+| [Vllm Omni CI&#47;CD](https://agentskillsatlas.com/skill/?id=d4ea55434255d0cef9a621d4) | Set up CI&#47;CD pipelines for vLLM&#45;Omni model deployments including Docker builds&#44; automated testing&#44; rolling updates&#44; and deployment validation&#46; | hsliuustc0106 | English |
+| [Vllm Omni Nightly Local](https://agentskillsatlas.com/skill/?id=06d1ff5fcbeae4a82ea85fe8) | On HK &#45; SSH&#44; Slurm&#44; non&#45;interactive docker exec &#40;bash &#45;lc&#41;&#58; source &#47;rebase&#47;&#46;venv&#47;bin&#47;activate inside the container before repo commands&#44; then run tools&#47;nightly&#47;runnightlyjobs&#46;sh and write logs under logs&#47;nightlyjobs&#46; Sync logs and… | hsliuustc0106 | English |
+| [Vllm Omni Quantization](https://agentskillsatlas.com/skill/?id=ee1b06a55dc270a6bb240029) | Use when working on vLLM&#45;Omni quantization for autoregressive&#44; diffusion&#44; or multi&#45;stage omni models&#44; choosing methods such as awq&#44; gptq&#44; fp8&#44; int8&#44; gguf&#44; or ModelOpt checkpoints&#44; adding quantized model support&#44; or debugging memory… | hsliuustc0106 | English |
+| [Vllm Omni Recipe](https://agentskillsatlas.com/skill/?id=7eefaeb718ddfea26333dd50) | Use when adding a recipe for omnimodal models &#40;text&#45;to&#45;image&#44; text&#45;to&#45;video&#44; text&#45;to&#45;audio&#44; image&#45;to&#45;video&#44; any&#45;to&#45;any&#44; diffusion transformers&#41; to the vLLM recipes repository&#44; or documenting vLLM&#45;Omni deployment | hsliuustc0106 | English |
+| [Vllm Omni Test Report](https://agentskillsatlas.com/skill/?id=0f75eba75c816ee480e273e0) | Two report kinds&#59; default output is always HTML unless the user explicitly asks for Markdown &#40;&#46;md&#41;&#46; Release — scripts&#47;composefullreport&#46;py &#40;测试结论&#44; Buildkite metrics&#44; Test Result &#61; Common stack &#43; optional &#45;&#45;log&#45;dir&#45;h nightly&#45;style… | hsliuustc0106 | English |
+| [Vllm Rocm Deploy](https://agentskillsatlas.com/skill/?id=483260d3bd0c6641e2a8d54e) | Despliegue de vLLM para inferencia LLM&#47;VLM en GPUs AMD ROCm o NVIDIA CUDA con detección automática de backend&#46; Cubre instalación&#44; configuración Docker&#44; selección de modelos multimodales &#40;InternVL2&#44; Qwen2&#45;VL&#44; LLaVA&#41;&#44; optimización de… | yechua&#45;silva | Spanish |
+| [Vlmbench](https://agentskillsatlas.com/skill/?id=b9e30d8e5ade241b218f8250) | VLM benchmark CLI — run&#44; compare&#44; and reproduce VLM inference benchmarks&#46; | vlm&#45;run | English |
+
+[← Back](../../titles-v.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

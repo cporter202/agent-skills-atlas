@@ -1,0 +1,18 @@
+# Sales · So
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Soc2 Programme Manager](https://agentskillsatlas.com/skill/?id=803d91b8ee6b43a60c1bff78) | This skill manages the SOC 2 certification programme including control design&#44; evidence collection&#44; and auditor coordination&#46; | mittuled | English |
+| [Social Graph Ranker](https://agentskillsatlas.com/skill/?id=0efbbdf2b7b70eb0d1ab1d71) | 中文优先&#58;用于社交图谱排序相关任务&#44;帮助识别、设计、实现或验证对应工作流。English keywords&#58; Weighted social&#45;graph ranking for warm intro discovery&#44; bridge scoring&#44; and network gap analysis across X and LinkedIn&#46; | TeamWiseFlow | English |
+| [Social Intelligence](https://agentskillsatlas.com/skill/?id=738145a26af219ba445671ac) | Autonomous social engagement &#43; knowledge extraction loop for Moltbook and X&#47;Twitter&#46; Runs the engagement loop &#40;post substantive comments&#44; solve verification challenges&#44; reply to mentions&#44; quote&#45;tweet&#41;&#44; extracts knowledge from all… | broomva | English |
+| [Solar Sales Assessor](https://agentskillsatlas.com/skill/?id=65107c3aaf1ad17f85d4a77f) | Use when a task needs the judgment of a residential&#47;commercial Solar Sales Representative and Assessor — sizing a PV&#43;storage system against a specific utility tariff&#44; building a cash&#45;price&#45;equivalent financing comparison&#44; running a… | wonsukchoi | English |
+| [Solo Crm Fuer Kleine](https://agentskillsatlas.com/skill/?id=898887a51f6e7964ce16bc8f) | Solo&#45;Selbstständige&#58; ordnet Leads&#44; Kundenstatus&#44; Folgeaktionen und Datenschutz im Mini&#45;CRM&#59; mit Abfrage von Tätigkeit&#44; Status&#44; Belegen&#44; Fristen&#44; Geldfolge und konkretem n | Klotzkette | German |
+| [Solving Specific Use Cases](https://agentskillsatlas.com/skill/?id=d6dc03d5191738fd3b5d4058) | Always use this skill when building or extending models for specific planning domains — FP&#38;A&#44; Workforce Planning&#44; Sales Performance Management&#44; Supply Chain Planning&#44; or Financial Consolidation&#46; Covers proven modeling patterns and… | gopigment | English |
+| [Source Authority and Routing](https://agentskillsatlas.com/skill/?id=e51489b924153e6bf480e3c1) | Decide which configured Mycroft GAZ subagent or direct tool should answer a sales request&#46; Use for recommendations&#44; comparisons&#44; exact vehicle facts&#44; internal sales arguments&#44; programs&#47;financing&#44; TCO&#44; service&#47;operation questions… | gbvolkov | English |
+| [Sourcing Conversation Tracker](https://agentskillsatlas.com/skill/?id=9ed924a6e438dfdcde89edb3) | Tracks every outbound sourcing conversation from email — who has been reached out to&#44; who has responded&#44; who is warm&#44; who has gone quiet&#44; and which prospects are actively considering a role&#46; | igptai | English |
+| [Sourcing Outreach](https://agentskillsatlas.com/skill/?id=44d358cee7a22b10f5328025) | When the user needs to write recruiting outreach messages to attract passive candidates or request referrals&#46; | mkurman | English |
+| [Sourcing Outreach](https://agentskillsatlas.com/skill/?id=8f4cc94488e6d61644e444f8) | When the user needs to write recruiting outreach messages to attract passive candidates or request referrals&#46; | phamlongh230&#45;lgtm | English |
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)

@@ -1,0 +1,17 @@
+# General · Sep
+
+[← Back](titles-se.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Sep41 Token Safety](https://agentskillsatlas.com/skill/?id=65a242258f9bab967385fc21) | Trigger Pattern SEP&#45;41 token patterns detected &#40;approve&#47;transfer&#47;transferfrom&#47;allowance&#47;balance&#41; &#45; Inject Into Breadth agents&#44; depth&#45;token&#45;flow&#44; depth&#45;edge&#45;case | PlamenTSV | English |
+| [Sepa Direct Debit Return Disputes](https://agentskillsatlas.com/skill/?id=25db507cdda9b40a36a655f0) | SEPA&#45;Lastschrift&#45;Rückgaben und Mandatsstreit prüfen&#58; Core&#47;B2B&#44; Mandat&#44; Rückgabefristen&#44; Erstattungsanspruch&#44; Firmenkundenrisiko&#44; Händlerkommunikation und Prozessbelege&#46; | Klotzkette | German |
+| [Separateweb Capture](https://agentskillsatlas.com/skill/?id=7c981186c734b96554d1a512) | Capture a URL into a full&#45;page screenshot&#44; cropped UI item PNGs&#44; and a JSON manifest&#46; | Alex0nder | English |
+| [Separation Agreement](https://agentskillsatlas.com/skill/?id=e47970293c32568562d25e61) | Drafts employer&#45;side Employee Separation and Release Agreements with severance terms&#44; general releases&#44; ADEA&#47;OWBPA compliance&#44; restrictive covenants&#44; and cooperation clauses&#46; | CaseMark | English |
+| [Separation Metric Normalization](https://agentskillsatlas.com/skill/?id=b30a95fd09a649bc8c9bc886) | Use when you have extracted retention times from top MS1 features across an LC&#45;MS run and need a single&#44; comparable metric to evaluate how effectively a gradient spreads compounds across the chromatographic window&#46; | HolobiomicsLab | English |
+| [Separation Still Machine Operator](https://agentskillsatlas.com/skill/?id=1d9d41542f28dd4deab05523) | Use when a task needs the judgment of a Separating&#47;Filtering&#47;Still Machine Operator — calculating effective theoretical stages from tray count and tray efficiency rather than nameplate tray count alone&#44; setting reflux ratio at the… | wonsukchoi | English |
+| [Sep Frand Kartellrecht](https://agentskillsatlas.com/skill/?id=ae2c2e247b5a3507bf63cf40) | SEP FRAND Kartellrecht&#58; prüft die einschlägigen Voraussetzungen&#44; Dokumente&#44; Risiken und Ausnahmen&#46; Norm&#45;&#47;Quellenanker&#58; Art&#46; 101&#47;102 AEUV&#44; GWB §§ 1 und 18&#45;20 und 19a und 32 ff&#46;&#44; 33 ff&#46;&#44; 35 ff&#46;&#44; FKVO&#44; Vertikal&#45;GVO 2022&#47;720… | Klotzkette | German |
+| [Sepsis Diagnoseverzug](https://agentskillsatlas.com/skill/?id=3bc66dcf544d4f5daa1046ea) | Sepsis&#45;Diagnoseverzug&#58; moderner Medizinrechts&#45;Skill für Infektzeichen&#44; Labor&#44; Eskalation&#44; Antibiotikagabe&#44; SOP und Kausalitätsstreit&#58; Sepsis&#45;Diagnoseverzug&#58; moderner Medizinrechts&#45;Skill für Infektzeichen&#44; Labor&#44; Eskalation… | Klotzkette | German |
+| [Septic Sewer Technician](https://agentskillsatlas.com/skill/?id=2bc993efbc846db3c97fe5ea) | Use when a task needs the judgment of a Septic and Sewer Service Technician — deciding whether a septic tank needs pumping now from sludge&#47;scum measurements&#44; diagnosing a recurring sewer&#45;line backup with a camera before re&#45;snaking it… | wonsukchoi | English |
+
+[← Back](titles-se.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

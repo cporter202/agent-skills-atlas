@@ -1,0 +1,17 @@
+# General · Cof
+
+[← Back](titles-co.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Co Fact Check](https://agentskillsatlas.com/skill/?id=1049a7d9caf39f4b9266b01d) | This skill should be used to fact&#45;check a Colorado court filing before it is filed&#46; Triggers include &#34;fact&#45;check this Colorado filing&#34;&#44; &#34;verify citations in my motion&#34;&#44; &#34;check the rule citations in this brief&#34;&#44; &#34;check Colorado statute… | codearranger | English |
+| [Co Family Law](https://agentskillsatlas.com/skill/?id=4c3b243290cbd153c2148d02) | Use for Colorado family&#45;law matters — dissolution&#47;annulment&#47;legal separation&#44; parental responsibilities&#44; parenting time&#44; child support&#44; maintenance&#46; Covers Uniform Dissolution of Marriage Act &#40;UDMA — C&#46;R&#46;S&#46; art&#46; 10 of title 14&#41;… | codearranger | English |
+| [Coffea](https://agentskillsatlas.com/skill/?id=4ca4c2d769122ac4390b0bab) | Use when writing a columnar ATLAS analysis with coffea&#58; defining a NanoEvents or custom processor&#44; running over ROOT files&#44; accumulating histograms with hist&#44; applying scale factors and systematic weights&#44; or migrating a for&#45;loop event… | usatlas | English |
+| [Coffee](https://agentskillsatlas.com/skill/?id=e31df254e8e88e51339cbc3a) | Grace&#45;Mar operator cadence and tempo&#46; Primary trigger&#58; coffee&#46; Step 2 &#61; hub A–E only &#40;Steward &#47; Engineer &#47; Historian &#47; Capitalist &#47; Conductor&#41;&#46; Standalone Conductor &#40;master name or conductor skill&#41; remains separate from the hub list&#46;… | rbtkhn | English |
+| [Coffee Chat](https://agentskillsatlas.com/skill/?id=b79b4de1896d0059e0c02dd8) | Generate a personalized coffee chat playbook for networking conversations&#46; | ndesv21 | English |
+| [Coffeechat](https://agentskillsatlas.com/skill/?id=1328190cd71e616fe9dd79ef) | Use for a periodic check&#45;in on project health&#44; loose ends&#44; and workflow improvements&#46; Best every 1&#45;2 weeks or when starting a new focus area&#46; | eddyplolz | English |
+| [Co First 30 Days](https://agentskillsatlas.com/skill/?id=5526fa599238546bf395ab93) | Use when a Colorado defendant has just been served with a civil complaint or petition&#46; Triggers include &#34;answer Colorado complaint&#34;&#44; &#34;I was sued in Colorado&#34;&#44; &#34;served with a summons in Colorado&#34;&#44; &#34;21 days to answer Colorado&#34;&#44; &#34;motion to… | codearranger | English |
+| [Cofniecie Pozwu Ze Zrzeczeniem Roszczenia](https://agentskillsatlas.com/skill/?id=ed3d37c5b414cbb63c04528a) | Generowanie poprawnego procesowo pisma o cofnięcie pozwu wraz ze zrzeczeniem się roszczenia&#44; przeznaczonego do złożenia w sądzie cywilnym w formacie &#46;docx zgodnie ze standardami polskiej praktyki procesowej&#46; | iura&#45;ai | Polish |
+| [Cofold Qc](https://agentskillsatlas.com/skill/?id=cf766862d62ee9f10d3868d4) | Deterministic physical&#45;validity gate for co&#45;folding model output &#40;protein &#43; ligand predicted in one frame&#44; e&#46;g&#46; Boltz&#45;2&#44; AlphaFold&#45;3&#44; Chai&#45;1&#41; with karyon&#46; Use AFTER predicting a protein&#45;ligand complex and BEFORE trusting the pose — it… | Curtisflo | English |
+
+[← Back](titles-co.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

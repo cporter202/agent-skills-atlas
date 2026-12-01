@@ -1,0 +1,22 @@
+# General · Kim
+
+[← Back](titles-ki.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Kimchi&#58;halmoni](https://agentskillsatlas.com/skill/?id=e69b69941552e080ff21510e) | This command should be used to run the Kimchi self&#45;improvement system&#46; Observes execution outcomes&#44; proposes incremental improvements to skills&#47;validators&#47;personas&#44; validates against history&#44; and applies with versioning&#46; | Tromml | English |
+| [Kimchi&#58;simplicity Enforcement](https://agentskillsatlas.com/skill/?id=345d85bc12e5c2b7fd01d40f) | Use when designing solutions&#44; implementing features&#44; or considering abstractions&#46; Enforces YAGNI&#44; minimal code&#44; and preferring duplication over wrong abstraction&#46; | Tromml | English |
+| [Ki Medizinprodukt Highrisk](https://agentskillsatlas.com/skill/?id=a4c42bc19f3b4c59adf95e91) | KI&#45;Medizinprodukt High&#45;Risk&#58; moderner Medizinrechts&#45;Skill für KI&#45;gestützte Diagnose&#47;Prognose&#47;Triage&#44; MDR plus AI Act und ärztliche Letztverantwortung&#58; KI&#45;Medizinprodukt High&#45;Risk&#58; moderner Medizinrechts&#45;Skill für KI&#45;gestützte… | Klotzkette | German |
+| [Kimi Ask](https://agentskillsatlas.com/skill/?id=cf7cac579a588926c39a3b1c) | Ask Kimi a read&#45;only free&#45;form question about the current repository&#46; Use for prose explanations&#44; flow tracing&#44; module comparisons&#44; or conceptual reasoning where Codex should delegate the answer to local kimi&#45;code rather than perform… | linxule | English |
+| [Kimi Cancel](https://agentskillsatlas.com/skill/?id=7c8424f3179deacc4b9ce83a) | Cancel an active plugin&#45;managed Kimi job for the current repository&#46; Use only when the user explicitly asks to cancel a Kimi run&#46; | Community author | English |
+| [Kimi Datasource](https://agentskillsatlas.com/skill/?id=cc0b6844a2acf030e43898fc) | Universal data&#45;source assistant&#46; | wangyuahn | English |
+| [Kimi Delegation](https://agentskillsatlas.com/skill/?id=68efed706f1576618e7832a9) | Use when delegating review&#44; adversarial review&#44; rescue&#44; and setup to Kimi Code CLI&#46; | seungpyoson | Uncertain |
+| [Kimi Docx](https://agentskillsatlas.com/skill/?id=809d4be5f4019b50b608b25b) | Generate and edit Word documents &#40;&#46;docx&#41;&#46; Supports professional documents including covers&#44; charts&#44; track&#45;changes editing&#44; and more&#46; Suitable for any &#46;docx creation or mo | thvroyal | English |
+| [Kimi Final Apex Contrast](https://agentskillsatlas.com/skill/?id=489d0a6d4d8aa0132005a0c5) | Final APEX contrast for Kimi Code — before emitting verdict&#44; ask &#34;If I had to defend this verdict in front of a hostile technical audit 6 months from now&#44; would I still be right&#63; | ariffazil | English |
+| [Kimi Integration](https://agentskillsatlas.com/skill/?id=827ae7aa17cc1dc541b23c78) | Step&#45;by&#45;step guide for integrating Moonshot AI &#40;Kimi&#41; and Kimi Code models into Clawdbot&#46; | ndesv21 | English |
+| [Kimi K2&#46;5](https://agentskillsatlas.com/skill/?id=f8b08bce9e9bd3364579ee86) | Kimi K2&#46;5 setup and usage patterns&#46; Most capable subagent with 256K context and built&#45;in vision&#46; Use for complex reasoning and batch image analysis&#46; | majiayu000 | English |
+| [Kimi Rescue](https://agentskillsatlas.com/skill/?id=d4808fd14fd9e72c20688b51) | Delegate a bounded write&#45;capable investigation or implementation task to Kimi through the companion runtime&#46; Use only when explicitly invoked or when the user clearly asks to hand off a substantial fix to Kimi&#46; | linxule | English |
+| [Kimi Status](https://agentskillsatlas.com/skill/?id=8020a220e9abc97c05856499) | Show the latest or selected plugin&#45;managed Kimi job for the current repository&#46; | linxule | English |
+| [Kimi Webbridge](https://agentskillsatlas.com/skill/?id=a745f630191c84cefc1ae2a1) | Kimi WebBridge lets AI control the user&#39;s real browser — navigate&#44; click&#44; type&#44; read&#44; screenshot&#44; and interact with any website using the user&#39;s actual login sessions&#46; | mxyhi | English |
+
+[← Back](titles-ki.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

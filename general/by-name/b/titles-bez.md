@@ -1,0 +1,16 @@
+# General · Bez
+
+[← Back](titles-be.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Beziehungsmatrix Personen Taten](https://agentskillsatlas.com/skill/?id=8ac1e588127a3361c2c22288) | Beziehungen zwischen Personen und Tatkomplexen sichtbar machen&#58; Wer hat wem etwas getan&#44; wer war wann wo&#44; wer sagt was zu welchem Tatkomplex&#46; Matrix&#45;Tabelle mit Tatkomplexen als Spalten und Personen als Zeilen&#46; Markiert Beziehungstyp… | Klotzkette | German |
+| [Bezirksprovision Bezirksvertreter Bonus](https://agentskillsatlas.com/skill/?id=193dd0a8187bd6f795dd90c3) | Prüft den Anspruch auf Bezirksprovision nach § 87 Abs&#46; 2 HGB&#58; Voraussetzungen des Bezirksvertreterschutzes&#44; Provisionspflicht bei Direktabschlüssen des Unternehmers im Bezirk&#44; Abgrenzung von Stammkunden&#45; und Neukunden&#45;Provision sowie… | Klotzkette | German |
+| [Bezirksvertreter](https://agentskillsatlas.com/skill/?id=b474dc9061ee65b7c148e0e4) | Prüft Rechte und Pflichten des Bezirksvertreters nach § 87 Abs&#46; 2 HGB&#58; Gebietsschutz&#44; Provisionspflicht für alle Geschäfte im Bezirk unabhängig von der Mitwirkung&#44; Abgrenzung des Gebiets&#44; Beziehung zu Direktkunden und Key Accounts sowie… | Klotzkette | German |
+| [Bezuege Behoerden Gericht Und Registerweg](https://agentskillsatlas.com/skill/?id=d1ac0360f296fc2c8f270fa5) | Bezuege&#58; Behörden&#45;&#44; Gerichts&#45; oder Registerweg&#58; Bezuege&#58; Behörden&#45;&#44; Gerichts&#45; oder Registerweg&#46; | Klotzkette | German |
+| [Bezuege Zahlen Schwellen Und Berechnung](https://agentskillsatlas.com/skill/?id=301ce46c10df9022f5590a57) | Streitwerte&#44; Gebühren&#44; Schwellenwerte und Berechnungen im gewerblichen Rechtsschutz&#58; Streitwertrahmen Marke&#47;Patent&#47;Design&#47;UWG&#44; RVG&#45;Gebühren&#44; Gerichtskosten GKG&#44; Schadensersatzberechnung &#40;drei Methoden&#41;&#44; DPMA&#47;EUIPO&#45;Gebührentabellen… | Klotzkette | German |
+| [Bezugsbindung Lieferanten Und Kartellrecht](https://agentskillsatlas.com/skill/?id=feeb38f1a09b006da96ad201) | Bezugsbindungen im Franchisesystem kartellrechtlich prüfen&#58; Freistellungsvoraussetzungen nach Vertikal&#45;GVO EU 2022&#47;720 und § 2 GWB&#44; Marktanteilsschwellen&#44; Ausnahmen für Qualitätsstandards&#44; Risiken bei Bezugsverpflichtung über die… | Klotzkette | German |
+| [Bezugsrechtsausschluss](https://agentskillsatlas.com/skill/?id=39b343998008ee987af5a4eb) | Gesellschaftsrechtliche Treuepflicht&#58; Bezugsrechtsausschluss&#59; konkretisierter Spezialmodul mit Prüfachsen&#44; Red Flags&#44; Varianten&#44; Quellenhygiene und verwertbarem Output im Gesellschaftsrechtliche Treuepflicht&#46; | Klotzkette | German |
+| [Bezugsrecht Und Verwaesserung](https://agentskillsatlas.com/skill/?id=320e1514e3d2650b1bcb37a7) | Gesellschaftsrechtliche Treuepflicht&#58; Bezugsrecht Und Verwaesserung&#59; konkretisierter Spezialmodul mit Prüfachsen&#44; Red Flags&#44; Varianten&#44; Quellenhygiene und verwertbarem Output im Gesellschaftsrechtliche Treuepflicht&#46; | Klotzkette | German |
+
+[← Back](titles-be.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

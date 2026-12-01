@@ -1,0 +1,15 @@
+# General · Ark
+
+[← Back](titles-ar.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Arkade](https://agentskillsatlas.com/skill/?id=5ebdd910957ba16aca66e1bb) | Send and receive Bitcoin over Arkade &#40;offchain&#41;&#44; onchain &#40;via onboard&#47;offboard&#41;&#44; and Lightning&#46; Swap USDC&#47;USDT stablecoins&#46; | dvcrn | English |
+| [Arkas Dbops](https://agentskillsatlas.com/skill/?id=fc346c2137f0f77e5ae474de) | Use when connecting to ARKAS SQLCipher database for eksplorasi tabel&#44; query kustom&#44; export ke Excel&#44; cek schema&#44; atau analisis data ARKAS &#40;Aplikasi Rencana Kegiatan dan Anggaran Sekolah&#41; | susantosanto | Indonesian |
+| [Arkit Face Body Tracking Workflow](https://agentskillsatlas.com/skill/?id=ce0253abcaeacec358a8ed80) | Guide ARKit TrueDepth face tracking&#44; face anchors&#44; geometry&#44; topology&#44; transforms&#44; eye transforms&#44; blend shapes&#44; face&#45;driven animation&#44; world&#45;plus&#45;face tracking&#44; body anchors&#44; skeletons&#44; joint transforms&#44; scale estimation&#44; privacy&#44; and… | gaelic&#45;ghost | English |
+| [Arkit Spatial Sensing Workflow](https://agentskillsatlas.com/skill/?id=3a23a9e4213003bc2110fb7e) | Guide ARKit world tracking&#44; anchors&#44; planes&#44; ray casting&#44; feature points&#44; scene depth&#44; smoothed depth&#44; LiDAR scene reconstruction&#44; meshes&#44; classification&#44; environment texturing&#44; world maps&#44; relocalization&#44; reference images and objects… | gaelic&#45;ghost | English |
+| [Ar Konkurrenzklausel Spezial](https://agentskillsatlas.com/skill/?id=2a2644dd4f479bad5f4fed32) | Spezialfall nachvertragliches Wettbewerbsverbot §§ 74 ff&#46; HGB&#58; Schriftform&#44; Karenzentschaedigung mindestens 50 Prozent letzte Bezuege&#44; Dauer max&#46; 2 Jahre&#44; Nichtigkeit bei Mangel&#44; Verzicht des Arbeitgebers&#46; Pruefraster und Mustertexte&#46; | Klotzkette | German |
+| [Ar Kuendigungspruefung Workflow](https://agentskillsatlas.com/skill/?id=76fe0c1bd6611d893b319946) | Workflow fuer Kuendigungspruefung in 4 Schritten&#58; Formelles &#40;Schriftform § 623 BGB&#44; Vollmacht&#44; Zugang&#41;&#44; Frist &#40;3&#45;Wochen&#45;Frist § 4 KSchG&#41;&#44; Gruende &#40;verhaltensbedingt&#44; personenbedingt&#44; betriebsbedingt&#41;&#44; Sozialauswahl&#46; Pruefliste mit Befund&#46; | Klotzkette | German |
+| [Ark UI V5](https://agentskillsatlas.com/skill/?id=4f1fb9a140ade4542de13ecf) | Ark UI v5 headless component library reference for React&#46; Auto&#45;loads when working with &#64;ark&#45;ui&#47;react&#44; Dialog&#44; Toast&#44; Tooltip&#44; Menu&#44; Tabs&#44; Select&#44; Popover&#44; Checkbox&#44; Switch&#44; RadioGroup&#44; Collapsible&#44; Accordion&#44; Combobox&#44; Field&#44; Progress… | sncollective | English |
+
+[← Back](titles-ar.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

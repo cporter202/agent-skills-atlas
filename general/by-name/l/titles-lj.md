@@ -1,0 +1,17 @@
+# General · Lj
+
+[← Back](../../titles-l.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Ljg Card](https://agentskillsatlas.com/skill/?id=c4dbaa3a0851e3e2e67906bd) | Content caster &#40;铸&#41;&#46; Transforms content into PNG visuals&#46; Six molds&#58; &#45;l &#40;default&#41; long reading card&#44; &#45;i infograph&#44; &#45;m multi&#45;card reading cards &#40;1080x1440&#41;&#44; &#45;v visual sketchnote&#44; &#45;c comic &#40;manga&#45;style B&#38;W&#41;&#44; &#45;w whiteboard &#40;marker&#45;style… | jianshuo | English |
+| [Ljg Invest](https://agentskillsatlas.com/skill/?id=f425aaaa3057d7c5033d9a31) | 投资分析&#44; 生成一份深度投资分析报告。不做传统投资分析——核心判断是项目是否是一台「秩序创造机器」。Use when user says &#39;投资报告&#39;&#44; &#39;投资分析&#39;&#44; &#39;分析这个项目&#39;&#44; &#39;写投资报告&#39;&#44; &#39;investment report&#39;&#44; &#39;invest analysis&#39;&#44; or provides entrepreneur conversation records wanting investment evaluation&#46; Also trigger… | jianshuo | Chinese |
+| [Ljg Plain](https://agentskillsatlas.com/skill/?id=bd426d5a8150f422a1e2ad28) | Cognitive atom&#58; Plain &#40;白&#41;&#46; Rewrites any content so a smart 12&#45;year&#45;old groks it&#46; Structure&#45;free — form follows content&#46; | jianshuo | English |
+| [Ljg Relationship](https://agentskillsatlas.com/skill/?id=ea7cc251a7b27ab6fbf17a9c) | Relationship analyst combining structural diagnostics &#40;5&#45;layer framework&#41; with psychoanalytic depth &#40;transference&#44; unconscious patterns&#44; resistance&#41;&#46; Guides users through dialogue to &#34;see&#34; the real structure of their relationship issues&#46; | lijigang | English |
+| [Ljg Roundtable](https://agentskillsatlas.com/skill/?id=545a806798e42c17f2caf344) | Structured roundtable discussion framework with a truth&#45;seeking moderator who invites representative figures for dialectical debate on any topic&#46; | jianshuo | English |
+| [Ljg Skill Map](https://agentskillsatlas.com/skill/?id=1fd792f6f6d15d70887b4646) | Skill map viewer&#46; Scans all installed skills and renders a visual overview — name&#44; version&#44; description&#44; category at a glance&#46; | jianshuo | English |
+| [Ljg Think](https://agentskillsatlas.com/skill/?id=8c4edacc7a648f96f42d7b9b) | 追本之箭——纵向深钻思维工具。给一个观点、现象或问题&#44;像箭一样一路向下钻到不可再分的本质。Use when user says &#39;想透&#39;&#44; &#39;追本&#39;&#44; &#39;本质是什么&#39;&#44; &#39;为什么会这样&#39;&#44; &#39;深挖&#39;&#44; &#39;钻到底&#39;&#44; &#39;think deep&#39;&#44; &#39;drill down&#39;&#44; or wants to trace any idea&#47;phenomenon vertically to its irreducible root&#46; Also trigger when user… | jianshuo | Chinese |
+| [Ljg Word](https://agentskillsatlas.com/skill/?id=c7ffe4ab00738bd9f3f3a808) | Deep&#45;dive English word mastery tool&#46; Deconstructs a single English word into core semantics and epiphany&#46; | jianshuo | English |
+| [Ljg Word Flow](https://agentskillsatlas.com/skill/?id=a043bcdaf414a6fbd2781274) | Word flow&#58; deep&#45;dive word analysis &#43; infograph card in one go&#46; Takes one or more English words&#44; runs ljg&#45;word &#40;generates deep semantics analysis&#41; then ljg&#45;card &#45;i &#40;generates infograph PNG&#41;&#46; | jianshuo | English |
+
+[← Back](../../titles-l.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

@@ -1,0 +1,19 @@
+# Engineering · Ak
+
+[← Back](../../titles-a.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Akbun Drawio AWS Vpc](https://agentskillsatlas.com/skill/?id=b84f74890d1312731fb1f4ed) | Draw&#46;io Desktop CLI로 AWS VPC 기초 다이어그램을 &#46;drawio XML로 만들고 PNG&#47;SVG&#47;PDF로 export한다&#46; draw server나 MCP server를 사용하지 않고&#44; macOS의 draw&#46;io Desktop CLI와 AWS icon pack&#40;mxgraph&#46;aws4&#41;을 사용한다&#46; 이 skill은 VPC&#44; Availability Zone… | choisungwook | English |
+| [Akf Trust Metadata](https://agentskillsatlas.com/skill/?id=c85071c77e00029c12fc9bc3) | The AI native file format&#46; EXIF for AI — stamps every file with trust scores&#44; source provenance&#44; and compliance metadata&#46; Embeds into 20&#43; formats &#40;DOCX&#44; PDF&#44; images&#44; code&#41;&#46; EU AI Act&#44; SOX&#44; HIPAA auditing&#46; | HMAKT99 | English |
+| [Akka Hosting Actor Patterns](https://agentskillsatlas.com/skill/?id=93195601f890f470be43fb5d) | Patterns for building entity actors with Akka&#46;Hosting &#45; GenericChildPerEntityParent&#44; message extractors&#44; cluster sharding abstraction&#44; akka&#45;reminders&#44; and ITimeProvider | Aaronontheweb | English |
+| [Akka Net Aspire Configuration](https://agentskillsatlas.com/skill/?id=b8939fa3ad629e1d9d0a7b97) | Configure Akka&#46;NET with &#46;NET Aspire for local development and production deployments&#46; Covers actor system setup&#44; clustering&#44; persistence&#44; Akka&#46;Management integration&#44; and | Aaronontheweb | English |
+| [Akka Net Management](https://agentskillsatlas.com/skill/?id=d62d05d7b22a3c1e3a20564b) | Akka&#46;Management for cluster bootstrapping&#44; service discovery &#40;Kubernetes&#44; Azure&#44; Config&#41;&#44; health checks&#44; and dynamic cluster formation without static seed nodes&#46; | Aaronontheweb | English |
+| [Akka Net Testing Patterns](https://agentskillsatlas.com/skill/?id=273b5c08f09422ff67da8861) | Write unit and integration tests for Akka&#46;NET actors using modern Akka&#46;Hosting&#46;TestKit patterns&#46; Covers dependency injection&#44; TestProbes&#44; persistence testing&#44; and actor interaction verification&#46; Includes guidance on when to use… | Aaronontheweb | English |
+| [Aks Automatic 2025](https://agentskillsatlas.com/skill/?id=173144d1874bfebf0dfbd6bc) | Azure Kubernetes Service Automatic mode GA 2025 features including Karpenter&#44; auto&#45;scaling&#44; and zero operational overhead | Azure | English |
+| [Aks Automatic 2025](https://agentskillsatlas.com/skill/?id=c6029d98e9364923ecaa3653) | Azure Kubernetes Service Automatic mode GA 2025 features including Karpenter&#44; auto&#45;scaling&#44; and zero operational overhead | majiayu000 | English |
+| [Aks Deployment Troubleshooter](https://agentskillsatlas.com/skill/?id=5124fd46548d30a03aec330a) | Diagnose and fix Kubernetes deployment failures&#44; especially ImagePullBackOff&#44; CrashLoopBackOff&#44; and architecture mismatches&#46; Battle&#45;tested from 4&#45;hour AKS debugging session with 10&#43; failure modes resolved&#46; | diegosouzapw | English |
+| [Akshare Finance Data](https://agentskillsatlas.com/skill/?id=893a5377e1088f187d8e4ba5) | Access Chinese and global financial data using the AkShare Python library | brycewang&#45;stanford | English |
+| [Akshare Online Alpha](https://agentskillsatlas.com/skill/?id=7755456d878f255b0b345286) | Run Wyckoff master&#45;style analysis from stock codes&#44; holdings &#40;symbol&#47;cost&#47;qty&#41;&#44; cash&#44; CSV data&#44; and optional chart images&#46; | ndesv21 | English |
+
+[← Back](../../titles-a.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

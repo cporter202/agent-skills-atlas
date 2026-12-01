@@ -1,0 +1,19 @@
+# General · Lec
+
+[← Back](titles-le.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Lecture Asr Build](https://agentskillsatlas.com/skill/?id=a4bd4cd4c3a5a5b7b1658aaf) | 강의실 음성 전사 도구&#40;lecture&#45;asr&#41;의 전체 빌드를 조율하는 오케스트레이터&#46; 전처리&#47;ASR&#47;CLI 모듈을 병렬 구현하고 QA 검증까지 수행&#46; &#39;lecture&#45;asr 빌드&#39;&#44; &#39;전사 도구 구현&#39;&#44; &#39;모듈 구현 시작&#39; 요청 시 사용&#46; | ummjevel | Korean |
+| [Lecture Factory](https://agentskillsatlas.com/skill/?id=422d320257a2fc28d5e5fa31) | Full end&#45;to&#45;end workflow for creating OR reviewing a complete&#44; widget&#45;enhanced Quarto lecture&#46; Two modes&#58; &#40;1&#41; CREATE — takes raw content &#40;notes&#44; PDFs&#44; RAG output&#41; and produces a production&#45;ready &#46;qmd with widgets&#59; &#40;2&#41; RE&#45;REVIEW — takes… | c&#45;kraus | German |
+| [Lecture Notes](https://agentskillsatlas.com/skill/?id=949d96d1fd696f0af87a2cd8) | Generate comprehensive undergraduate lecture notes for social sciences &#40;especially economics&#41; with mathematical foundations&#44; daily&#45;life examples&#44; and practice questions | majiayu000 | English |
+| [Lecture Notes](https://agentskillsatlas.com/skill/?id=d551d80b2c2a673ab495fde9) | Generate comprehensive undergraduate lecture notes for social sciences &#40;especially economics&#41; with mathematical foundations&#44; daily&#45;life examples&#44; and practice questions | majiayu000 | English |
+| [Lecture Notes](https://agentskillsatlas.com/skill/?id=e2868204b7478534037074b5) | Generate comprehensive undergraduate lecture notes for social sciences &#40;especially economics&#41; with mathematical foundations&#44; daily&#45;life examples&#44; and practice questions | ckt520728 | English |
+| [Lecture Notes Enhancement](https://agentskillsatlas.com/skill/?id=f68ebc2a1feef2b2ebc5e6ee) | Use when enhancing existing lecture notes with multiple course source materials &#40;recordings&#44; PPT slides&#44; existing notes&#41; | xjsongphy | English |
+| [Lecture Notes Th](https://agentskillsatlas.com/skill/?id=ef91c349c64eb0ad665292b8) | จดเลคเชอร์ Cornell method &#124; สําหรับ นักศึกษา&#46; Triggers when user says &#40;Thai&#47;EN&#41;&#58; &#39;lecture notes&#39;&#44; &#39;สรุปเลคเชอร์ | PiNocPie | English |
+| [Lecture Planning Doc](https://agentskillsatlas.com/skill/?id=a132b7f683168f13927660f4) | 강의 기획서를 체계적으로 문서화하고 Google Sheets에 정리하는 스킬입니다&#46; 언제 사용할까요&#63; &#45; 노션의 강의 기획 내용을 정리해서 기획서 요약본이 필요할 때 &#45; 강의 기획 정보를 Google Sheets 시트로 체계적으로 정리하고 싶을 때 &#45; 강의명&#44; 튜터&#44; 목표&#44; 수강 대상&#44; 차별점을 한 곳에 모아 관리하고 싶을 때 &#47;lecture&#45;planning&#45;doc 으로 호출하면&#44; 노션 기획서 링크를 입력받아 8단계… | sparta&#45;contents | Korean |
+| [Lecture Script](https://agentskillsatlas.com/skill/?id=d3eb12a8fffe9ce02e4536e6) | 인터넷 강의 스크립트&#44; 영상 교육 대본&#44; 강의 스토리보드 작성에 사용합니다&#46; &#39;강의 대본&#39;&#44; &#39;인강&#39;&#44; &#39;스크립트&#39;&#44; &#39;영상 강의&#39;&#44; &#39;스토리보드&#39; 요청 시 적용&#46; | videa&#45;edtech | Korean |
+| [Lecture Skill](https://agentskillsatlas.com/skill/?id=4bc52069f5969c8bc4f3c840) | CS 课程系统性学习 Skill。融合横纵分析法与结构化写作质检体系&#44;用于深度学习一门计算机科学课程&#40;含 lecture notes、syllabus、paper list&#41;&#44;最终输出一份结构完整、有个人洞察的学习报告。 触发词包括但不限于&#58;学习这门课、帮我梳理一下这个课程、研究一下这门 CS 课程、输出学习报告、课程分析、lecture notes 整理、帮我搞懂这门课。 适用于用户丢来一个课程主页&#40;如… | aresbit | Chinese |
+| [Lecture Slides](https://agentskillsatlas.com/skill/?id=88f549a2f29d50946a3a8e39) | 대학 강의용 슬라이드 생성기&#46; 교안&#40;&#46;md&#41;이나 주제를 기반으로 HTML 프레젠테이션을 만든다&#46; frontend&#45;slides 스킬을 활용하여 애니메이션이 풍부한 슬라이드를 생성하며&#44; 이미지와 영상을 올바르게 임베드한다&#46; &#47;lecture&#45;slides 또는 &#39;슬라이드 만들어줘&#39;&#44; &#39;발표자료 만들어줘&#39; 등의 요청에 트리거된다&#46; | 0dot77 | Korean |
+
+[← Back](titles-le.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

@@ -1,0 +1,14 @@
+# General · Vk
+
+[← Back](../../titles-v.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Vk Ads](https://agentskillsatlas.com/skill/?id=fa154ce1695930fd77d5ccd5) | Управление рекламой VK Ads&#58; создание кампаний&#44; таргетинг&#44; ретаргетинг&#44; контекстные фразы&#44; статистика&#44; look&#45;alike&#46; Используй при запросах &#39;создай кампанию VK&#39;&#44; &#39;VK реклама&#39;&#44; &#39;таргетинг VK&#39;&#44; &#39;статистика VK&#39;&#44; &#39;ретаргетинг&#39;&#44; &#39;look&#45;alike&#39;… | samurano | Russian |
+| [Vk Aufklaerung Vergleich](https://agentskillsatlas.com/skill/?id=332c0bf88815db8ac8c28654) | VK&#45;Aufklärung und prozessuale Erledigung im Vergabenachprüfungsverfahren&#58; Fragen der Vergabekammer beantworten&#44; Akteneinsicht nach § 165 GWB nutzen&#44; Abhilfe nach § 168 GWB konkretisieren und Rücknahme&#45;&#44; Erledigungs&#45;&#44; Kosten&#45; oder… | Klotzkette | German |
+| [Vkr Blitzer Messverfahren Spezial](https://agentskillsatlas.com/skill/?id=4c1a747bd2ec4c8d2115ba72) | Spezialfall Blitzer&#45; und Messverfahren&#58; standardisiertes Messverfahren&#44; Rohmessdaten&#45;Recht des Verteidigers &#40;BVerfG 2 BvR 1167&#47;20&#41;&#44; Verwertbarkeit&#44; Beweisantrag Sachverstaendigengutachten&#46; Pruefraster und Schriftsatzbausteine&#46; | Klotzkette | German |
+| [Vkr Bussgeldverfahren Grundzuege](https://agentskillsatlas.com/skill/?id=366bff0d8a42a57b45f8ab56) | Bussgeldverfahren Grundzuege&#58; Anhoerungsbogen&#44; Einspruch innerhalb 2 Wochen&#44; Hauptverhandlung Amtsgericht&#44; Rechtsbeschwerde OLG nach §§ 79 ff&#46; OWiG&#46; Strategien Verteidigung&#44; Punkterabatt bei Punkteabbau&#45;Seminar&#46; Pruefraster&#46; | Klotzkette | German |
+| [Vkr Einfuehrung Rechtsfelder](https://agentskillsatlas.com/skill/?id=8a1b8c896ba0076a3f7009bf) | Verkehrsrecht einfuehrend&#58; Verkehrsstrafrecht &#40;Trunkenheit § 316 StGB&#44; Gefaehrdung § 315c StGB&#44; Unfallflucht § 142 StGB&#41;&#44; OWi &#40;Bussgeldverfahren&#41;&#44; Haftpflicht&#44; Kasko&#44; Fuehrerscheinrecht&#44; FeV&#44; MPU&#46; Entscheidungstabelle&#46; | Klotzkette | German |
+| [Vkr Totalschaden Fiktiv Spezial](https://agentskillsatlas.com/skill/?id=ff07b3f9b76a28cd57a14691) | Spezialfall fiktive Abrechnung beim Totalschaden&#58; Wiederbeschaffungswert minus Restwert&#44; 130&#45;Prozent&#45;Grenze BGH&#44; Verweisung auf guenstigere Reparaturen &#40;BGH&#45;Verweisrechtsprechung&#41;&#46; Pruefraster fuer Mandantenberatung&#46; | Klotzkette | German |
+
+[← Back](../../titles-v.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

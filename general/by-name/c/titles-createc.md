@@ -1,0 +1,29 @@
+# General · Createc
+
+[← Back](titles-create.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Create Campaign](https://agentskillsatlas.com/skill/?id=567f8cc9e8d761499a866ca8) | Provision Meta campaigns and ad sets on AdManage&#46;ai from a declarative config&#46; Runs on&#45;demand — creates entities PAUSED&#44; writes the returned IDs back into state so schedule&#45;ads can launch into them&#46; | aaronjmars | English |
+| [Create Canvas](https://agentskillsatlas.com/skill/?id=b0caa08cc06d1c54c18af0c3) | Author&#44; validate&#44; and debug canvas extensions that the agent can open in the GitHub Copilot app&#39;s side panel&#46; | github | English |
+| [Create Card](https://agentskillsatlas.com/skill/?id=a996fe8a244fcff4a56349c2) | File a new card with frontmatter&#44; DoD scaffold&#44; and &#40;for bugs&#41; reproduce&#46;py stub&#46; AUTO&#45;INVOKE when user says &#34;let&#39;s do X&#34;&#44; &#34;implement Y&#34;&#44; &#34;fix Z&#34;&#44; &#34;add support for&#34;&#44; &#34;I want to&#34;&#44; &#34;we need to&#34;&#44; describes a bug&#44; requests a feature&#44; or… | andrecini | English |
+| [Create Changelog](https://agentskillsatlas.com/skill/?id=742a0813f99f502e9215b97c) | Create a CHANGELOG&#46;md following keepachangelog&#46;com conventions with version history backfilled from GitHub releases or git tags&#46; | tobihagemann | English |
+| [Create Character Bible](https://agentskillsatlas.com/skill/?id=b97c65418f450bbf3e1edfb8) | Define the main cast&#44; supporting cast&#44; and dramatic relationships for an initialized story project when character ideas are missing&#44; scattered&#44; or not yet usable for outlining and drafting&#46; | bladecoder | English |
+| [Create Chart on Target Sheet with Exact Title and Type](https://agentskillsatlas.com/skill/?id=4d5636bf51abe76338a579fe) | Create a chart on the requested destination sheet while honoring an exact chart title and chart family&#46; | DeepExperience | English |
+| [Create Claw Skill](https://agentskillsatlas.com/skill/?id=4e123200ec7c932f8b21fef0) | Use when the user asks to &#34;create an OpenClaw skill&#34;&#44; &#34;make a claw skill&#34;&#44; &#34;build a skill for OpenClaw&#34;&#44; &#34;write a SKILL&#46;md for openclaw&#34;&#44; &#34;add a ski | tools&#45;only | English |
+| [Create Code App](https://agentskillsatlas.com/skill/?id=2f4ba647e59ef81f446030ed) | Creates Power Apps code apps using React and Vite&#46; | microsoft | English |
+| [Create Command](https://agentskillsatlas.com/skill/?id=ff680cf2175240a2929062df) | Interactive assistant for creating new Claude commands with proper structure&#44; patterns&#44; and MCP tool integration | NeoLabHQ | English |
+| [Create Commit](https://agentskillsatlas.com/skill/?id=67dfa3a43666a80a4d2dab1e) | 변경사항을 자동으로 분석하고 커밋 룰에 따라 커밋 생성 | herren&#45;official | Uncertain |
+| [Create Company](https://agentskillsatlas.com/skill/?id=34a05d8f55d2d14a615f1da0) | Create company in live Sanka&#46; | sankaHQ | English |
+| [Create Component](https://agentskillsatlas.com/skill/?id=b524db1b8dcfedeb05677217) | CareMatch용 React 컴포넌트 생성&#46; 고령자 친화적 접근성 규칙이 적용된 shadcn&#47;ui 기반 컴포넌트를 생성합니다&#46; 사용법 &#45; &#34;컴포넌트 생성해줘&#34;&#44; &#34;JobCard 컴포넌트 만들어줘 | yadda07 | Korean |
+| [Create Connector](https://agentskillsatlas.com/skill/?id=cd666e8f4a1494febd250bac) | Creates a new connector spec for Kibana&#46; | elastic | English |
+| [Create Controller](https://agentskillsatlas.com/skill/?id=582b9eb251ac2d13fe3bda48) | Create a controller for handling HTTP requests&#46; | lopadova | English |
+| [Create Course](https://agentskillsatlas.com/skill/?id=7506db75170ac3577201fbdc) | Используй когда пользователь хочет создать новый технический курс или серию уроков&#46; Генерирует plan&#46;md и структуру уроков по конвенциям репозитория tech&#45;tutorials &#40;русский язык&#44; Java&#47;Spring стек&#44; формат README на урок&#41;&#46; | zh&#45;efimenko | Russian |
+| [Create Cowork Plugin](https://agentskillsatlas.com/skill/?id=0bd0a0954d7b661ebd5793b5) | Guide users through creating a new plugin from scratch in a cowork session&#46; | anthropics | English |
+| [Create Crate Skill](https://agentskillsatlas.com/skill/?id=b163ac6f72ab2a91e7d73b39) | Create Claude skills for Rust crates and binaries&#46; | tarqd | English |
+| [Create Crush](https://agentskillsatlas.com/skill/?id=741944fc243a32cfbb129f0b) | Distill a crush into an AI Skill&#46; Import chat history&#44; photos&#44; social media&#44; generate Relationship Memory &#43; Persona&#44; with continuous evolution&#46; &#124; 把暗恋对象蒸馏成 AI Skill&#44;导入聊天记录 | 88lin | English |
+| [Create Crush](https://agentskillsatlas.com/skill/?id=9680f82816efbe7eb0869a05) | Distill a crush into an AI Skill&#46; Import chat history&#44; photos&#44; social media&#44; generate Relationship Memory &#43; Persona&#44; with continuous evolution&#46; &#124; 把暗恋对象蒸馏成 AI Skill&#44;导入聊天记录 | zhangziyana007&#45;sudo | English |
+| [Create Custom Agent](https://agentskillsatlas.com/skill/?id=b3c119ea58a0664676f13b9e) | Creates VS Code custom agent files &#40;&#46;agent&#46;md&#41; for specialized AI personas with tools&#44; instructions&#44; and handoffs&#46; | dotnet | English |
+| [Create Custom Talent](https://agentskillsatlas.com/skill/?id=fcbeff6c9f8cd085779f9e1d) | 在 Dota 自定义平衡中新增或替换英雄天赋&#40;尤其是把通用天赋改为技能联动天赋&#41;时使用。处理范围包括 game&#47;scripts&#47;npc&#47;npcabilitiesoverride&#46;txt 的天赋定义与技能挂接、game&#47;scripts&#47;npc&#47;npcheroescustom&#46;txt 的 Ability10&#45;17 与 Bot&#46;Build 档位联动、以及 game&#47;resource&#47;addonschinese&#46;txt 和 addonenglish&#46;txt 的天赋文案同步。 | windy10v10ai | Chinese |
+
+[← Back](titles-create.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

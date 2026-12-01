@@ -1,0 +1,21 @@
+# Security · Cv
+
+[← Back](../../titles-c.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Cveapi](https://agentskillsatlas.com/skill/?id=2b6ede6c6796bffefe16f9b8) | Look up CVE vulnerability details by ID via MITRE CVE API with NVD fallback — severity&#44; CVSS score&#44; affected products&#44; and references | taracodlabs | English |
+| [Cve Audit](https://agentskillsatlas.com/skill/?id=7fd1aa76461f1b52b1ab343d) | Audit exact npm dependency versions against OSV through Runx native HTTP and emit replay&#45;verified evidence with no unverified findings&#46; | runxhq | English |
+| [Cve Poc Generator](https://agentskillsatlas.com/skill/?id=f3719a236aefad2535b24b93) | CVE research&#44; standalone PoC script and report generation&#46; Given a CVE ID&#44; researches NVD and advisories&#44; generates a safe Python PoC&#44; and writes a detailed vulnerability report&#46; | transilienceai | English |
+| [Cve Remediation](https://agentskillsatlas.com/skill/?id=978878a144ad3cb6cf413a0c) | Remediate dependency vulnerability scanner failures by verifying live package registry data and upgrading instead of suppressing&#46; | Geoffe&#45;Ga | English |
+| [Cve Research](https://agentskillsatlas.com/skill/?id=6c7d28ccdc7021e49e397f28) | Research CVEs and security advisories for project dependencies&#46; Uses Exa&#44; NVD API&#44; OSV&#46;dev&#44; and GitHub Advisory Database to find known vulnerabilities&#46; | fusengine | English |
+| [Cve Scan](https://agentskillsatlas.com/skill/?id=94050b320cac53ddec35e993) | Scan project dependencies for known CVEs using native audit tools &#40;npm&#44; pip&#44; composer&#44; cargo&#44; go&#44; bundler&#44; dart&#41; | advisories | English |
+| [Cve Source Check](https://agentskillsatlas.com/skill/?id=c0a934c74456b6a125f889f9) | Audit CVE&#47;vulnerability source coverage for a technology stack&#46; Maps each component &#40;container&#44; library&#44; base image&#44; runtime&#41; to authoritative CVE feeds&#44; flags gaps&#44; and produces audit&#45;ready reports&#46; Generic&#58; works for any service or stack&#46; | notque | English |
+| [Cve Testing](https://agentskillsatlas.com/skill/?id=54405e0cfa211c7535cdd6cd) | CVE vulnerability testing coordinator that identifies technology stacks&#44; researches known vulnerabilities&#44; and tests applications for exploitable CVEs using public exploits and proof&#45;of&#45;concept code&#46; | Stickman230 | English |
+| [Cve Tracking System](https://agentskillsatlas.com/skill/?id=8a9d5c7e9e5fec8746f92a1a) | Эксперт CVE tracking&#46; Используй для vulnerability management&#44; security advisories и patch prioritization&#46; | Nir&#45;Bhay | English |
+| [Cve Triage](https://agentskillsatlas.com/skill/?id=fb61da688ba5aafde98f5fec) | Pull CVEs against the current dependency set &#40;osv&#46;dev &#47; GHSA&#41; and classify each as exploitable &#47; theoretical &#47; not&#45;applicable | bakw00ds | English |
+| [Cvss](https://agentskillsatlas.com/skill/?id=c7c7a4f38fa219b82b176ce4) | Score a vulnerability with CVSS v3&#46;1&#58; derive the base metric vector&#44; compute the score and severity rating&#44; and explain each metric choice&#46; | jassics | English |
+| [Cvss Scorer](https://agentskillsatlas.com/skill/?id=e4da7522e57cf6939a5061ec) | Computes an exact CVSS v3&#46;1 base score and vector from a vulnerability description&#46; Infers metrics from context&#44; picks the most accurate score when info is sufficient&#44; and asks one short question only when the ambiguity would change the… | Rifteo | English |
+| [Cv Tutor](https://agentskillsatlas.com/skill/?id=dec294efa0b550d8fdc82dd6) | 60&#45;günlük Görüntü İşleme &#47; Üretken Modeller &#47; RL müfredatının kişisel öğretmeni&#46; Kullanıcı bir gün&#47;konu sorduğunda &#40;örn&#46; &#34;hafta 2 gün 1 SIFT nedir&#34;&#44; &#34;gün 31 DDPM kaybını türet&#34;&#44; &#34;&#47;cv 17 attention&#34;&#44; &#34;SVD neden işe yarar&#34;&#41; o günün… | yigitoo | Turkish |
+
+[← Back](../../titles-c.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)

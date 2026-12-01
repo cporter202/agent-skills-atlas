@@ -1,0 +1,15 @@
+# Security · My
+
+[← Back](../../titles-m.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Mychart](https://agentskillsatlas.com/skill/?id=1b55878fa8e975d2e8df9777) | Accesses patient portal records — lab results &#40;PDF and structured values&#41;&#44; visit notes&#44; after&#45;visit summaries&#44; upcoming appointments&#44; current medication list&#44; and immunization records — from a provider&#39;s MyChart instance via Playwright… | fru&#45;dev3 | English |
+| [Myco&#58;vault Schema Extension](https://agentskillsatlas.com/skill/?id=a4fcf9207ed15db288b4fadd) | Use when adding or evolving Myco&#39;s SQLite vault database schema and its Cloudflare D1 cloud counterpart — even if the user doesn&#39;t explicitly ask for &#34;schema work&#46;&#34; Covers&#58; authoring versioned migration scripts with correct error guards… | goondocks&#45;co | English |
+| [Myco&#58;vault Schema Migration](https://agentskillsatlas.com/skill/?id=d7db522ddda5fcea06ae3cd8) | Helps you add&#44; modify&#44; or remove tables&#44; columns&#44; or indexes in the Myco vault SQLite schema — even if the user just asks to &#34;add a column&#34; or &#34;create a new table&#46;&#34; The vault uses a versioned createSchema migration chain where each… | goondocks&#45;co | English |
+| [My Epf Socso](https://agentskillsatlas.com/skill/?id=854aa167100920da55703c67) | &#62; Use this skill whenever asked about Malaysia EPF &#40;KWSP&#41;&#44; SOCSO &#40;PERKESO&#41;&#44; or EIS contributions&#46; Trigger on phrases like &#92;&#34;EPF Malaysia&#92;&#34;&#44; &#92;&#34;KWSP&#92;&#34;&#44; &#92;&#34;Kumpulan Wang Simpanan Pekerja&#92;&#34;&#44; &#92;&#34;SOCSO&#92;&#34;&#44; &#92;&#34;PERKESO&#92;&#34;&#44; &#92;&#34;EIS&#92;&#34;&#44; &#92;&#34;Employment… | openaccountants | English |
+| [My Security Review Checklist](https://agentskillsatlas.com/skill/?id=a273cbca854bf0cb16cd50bd) | Personal pre&#45;merge security gate for agent tooling &#45; skills&#44; subagents&#44; slash commands&#44; hooks&#44; shell&#47;sync scripts&#44; dotfiles&#44; settings&#46;json&#44; and plugin&#47;MCP trust&#46; Also scans for user&#45;specific absolute paths&#44; device&#47;vault overfitting&#44; and… | anton&#45;winter&#45;arch | English |
+| [Mysoc Mapit](https://agentskillsatlas.com/skill/?id=765934287f8138a924e3178d) | Use mySociety&#39;s MapIt service to resolve a UK postcode or geographic coordinate to every administrative area it sits inside — Westminster constituency &#40;WMC&#41;&#44; council&#44; ward&#44; civil parish&#44; GLA&#44; etc&#46; | danbri | English |
+| [Mythos Binary Reverse Engineer](https://agentskillsatlas.com/skill/?id=ad3e57670eb50a14ec622d40) | Black&#45;box binary analysis with Ghidra&#47;IDA&#47;Binary Ninja for in&#45;scope closed&#45;source targets&#46; | anubhavg&#45;icpl | English |
+
+[← Back](../../titles-m.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)

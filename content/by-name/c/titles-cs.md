@@ -1,0 +1,18 @@
+# Content & writing · Cs
+
+[← Back](../../titles-c.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=content&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Cs2 Workshop Tools](https://agentskillsatlas.com/skill/?id=a8082bf452ca4c7e1534a5f4) | Riferimento sui Counter&#45;Strike 2 Workshop Tools&#44; gli strumenti ufficiali Source 2 per creare mappe&#44; addon e contenuti per CS2&#46; Copre installazione e avvio degli strumenti&#44; la struttura di un addon &#40;content vs game&#41;&#44; Hammer e la… | cybermerlo | Italian |
+| [Csat Nps Analysis](https://agentskillsatlas.com/skill/?id=33b2c7edfac48b0569990100) | Analyse CSAT &#47; NPS &#47; CES survey results and turn the score into actions&#46; | mohitagw15856 | English |
+| [Csc134 Canvas Compositor](https://agentskillsatlas.com/skill/?id=bbc5bc29918b09b2ba52075e) | Compose CSC 134 Canvas pages and assignment descriptions from Markdown source into sanitizer&#45;safe&#44; inline&#45;styled HTML using the CSC 134 house style&#44; and decide whether an artifact ships as a Canvas page&#44; a PDF&#44; or a standalone HTML file&#46; | norrisaftcc | English |
+| [Csc Content Creator](https://agentskillsatlas.com/skill/?id=cafbf08f06325cfc3b8b889c) | Erstellt professionelle&#44; seriös&#45;bildungsorientierte Inhalte für den Cannabis Social Club&#46; Blog&#45;Artikel für die CSC&#45;Webseite und Moodle&#45;Schulungskurse für Mitglieder&#46; Kombiniert fundierte Recherche mit automatisiertem Publishing&#46; | dSchulenburg | German |
+| [Cs Content Creator](https://agentskillsatlas.com/skill/?id=15c6b42a89b580eefd26165a) | AI&#45;powered content creation specialist for brand voice consistency&#44; SEO optimization&#44; and multi&#45;platform content strategy | TresPies&#45;source | English |
+| [Cscw Review Process](https://agentskillsatlas.com/skill/?id=7ae7f56ec93d01fb8a5a74b9) | Use when interpreting where a CSCW paper stands in review — the PACMHCI journal model&#39;s decision vocabulary &#40;Revise for External Review&#44; Revise and Resubmit&#44; Conditional Accept&#41;&#44; same&#45;reviewer re&#45;review&#44; the rolling editorial board&#44; and… | brycewang&#45;stanford | English |
+| [Csdn](https://agentskillsatlas.com/skill/?id=d16609b32c2b4c8bc1842fca) | Read and publish on CSDN &#40;blog&#46;csdn&#46;net&#41; with the user&#39;s own login cookies &#40;BYOC&#41; — list their published articles with view&#47;like&#47;comment stats&#44; inspect one article&#44; and publish a new article&#46; | AceDataCloud | English |
+| [Cs Guide Writer](https://agentskillsatlas.com/skill/?id=1e93e8ff773128add63d315c) | CS 학습 문서를 작성합니다&#46; &#34;오늘의 CS&#34;&#44; &#34;CS 정리&#34;&#44; &#34;&#123;주제&#125; 정리해줘&#34;&#44; &#34;최근 이슈 CS&#34; 요청 시 사용하세요&#46; | diegosouzapw | Korean |
+| [Cs Kb Article](https://agentskillsatlas.com/skill/?id=9c15a6fd590de22bb66d05a3) | Redige um artigo para base de conhecimento a partir de um problema resolvido ou pergunta frequente&#46; Use quando a resolução de um ticket vale ser documentada para self&#45;service&#44; a mesma pergunta continua aparecendo&#44; um workaround precisa… | evolution&#45;foundation | English |
+| [CSS Has Content Aware Layout](https://agentskillsatlas.com/skill/?id=a3274e46356698c2b513faba) | Use CSS &#58;has&#40;&#41; and &#58;not&#40;&#58;has&#40;&#41;&#41; to adapt layout to child content without JavaScript&#44; Angular bindings&#44; or class toggles&#46; | janpereira&#45;dev | English |
+
+[← Back](../../titles-c.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=content&lang=all)

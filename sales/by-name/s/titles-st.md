@@ -1,0 +1,18 @@
+# Sales · St
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Staffing Plan from Event Brief](https://agentskillsatlas.com/skill/?id=7750031faddf996d4e494dc5) | Extract a temporary event staffing plan from an event document&#44; an RFP&#44; banquet event order &#40;BEO&#41;&#44; run of show&#44; production schedule&#44; exhibitor or event services manual&#44; or staffing grid&#44; then price it live through TempGuru for events in… | Tempguru&#45;co | English |
+| [Stalking Horse Credit Bid](https://agentskillsatlas.com/skill/?id=301ea83e6fb850d1943dd1dc) | Prueft stalking&#45;horse protections&#44; break&#45;up fees&#44; expense reimbursement&#44; credit bid rights and chilling objections&#46; | Klotzkette | English |
+| [Standard Sales Reviewer](https://agentskillsatlas.com/skill/?id=049c15620fd3ab4ec820b362) | 审查内贸工贸&#47;商贸类买卖合同。 覆盖&#58;标的物交付与验收标准、质量异议期设置、所有权保留条款、风险转移时点、 货款支付与担保条款。 适用情形&#58;用户说&#34;审一下这份买卖合同&#34;、&#34;看看这笔交易有没有风险&#34;、&#34;这个条款有效吗&#34;、 起草&#47;审核标准购销合同。 | vivy&#45;yi | Chinese |
+| [Stepped Demo Script](https://agentskillsatlas.com/skill/?id=6ed636263bf6b5685b1dde7c) | Author a self&#45;contained bash script that walks a human through a multi&#45;step demo – pausing between steps so they can read output before proceeding&#44; and asserting expected vs&#46; actual so pass&#47;fail is visible at a glance&#46; | j&#45;256 | English |
+| [Stoc Author Response](https://agentskillsatlas.com/skill/?id=c2e48554623030f37984b0d0) | Use when planning author&#45;side communication for a STOC &#40;ACM Symposium on Theory of Computing&#41; submission&#44; where no standing rebuttal phase exists — covering pre&#45;emptive writing that answers objections in advance&#44; chair&#45;mediated… | brycewang&#45;stanford | English |
+| [Storybrand](https://agentskillsatlas.com/skill/?id=54e58169abb52e9b64abc36d) | Applies the StoryBrand SB7 Framework from Building a StoryBrand by Donald Miller&#46; | getagentseal | English |
+| [Storyteller Guidance](https://agentskillsatlas.com/skill/?id=f4627cbb82d2a3ef9727312b) | Help the user craft presentations&#44; pitches&#44; talks&#44; demos&#44; launch announcements&#44; all&#45;hands updates&#44; sales decks&#44; fundraising pitches&#44; conference talks&#44; memos&#44; narratives&#44; blog posts&#44; founder updates&#44; internal announcements&#44; layoff… | mvdmakesthings | English |
+| [Storytelling Storybrand](https://agentskillsatlas.com/skill/?id=9d359e7ef7a18b282df20254) | Master Donald Miller&#39;s 7&#45;part StoryBrand framework from &#92;&#34;Building a StoryBrand&#92;&#34; &#40;2017&#41;&#46; Clarify your message so customers actually listen&#46; | KunanonJ | English |
+| [Stripe Ledger Recon](https://agentskillsatlas.com/skill/?id=10382fc7cca66001983bf543) | Stripe payment reconciliation for Sales Hub&#58; webhook lifecycle &#40;signature verification&#44; idempotency&#44; PII&#45;redacted raw event storage&#44; order linking&#44; ledger projection&#44; normalization queueing&#41;&#44; fee allocation from balance transactions… | jacob&#45;balslev | English |
+| [Structured Deliberation](https://agentskillsatlas.com/skill/?id=c08aeea0b6a7e73cde413dee) | Structure a material multi&#45;participant discussion into independently formed positions&#44; an explicit argument graph&#44; tested objections&#44; and a decision&#45;ready Deliberation Record&#46; | SylphxAI | English |
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)

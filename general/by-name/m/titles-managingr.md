@@ -1,0 +1,36 @@
+# General · Managingr
+
+[← Back](titles-managing.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Managing Radiation Dose](https://agentskillsatlas.com/skill/?id=3e20d1ef8dcb64429655dae3) | Tracks and optimizes radiation exposure using reference levels and ALARA principles&#46; | CaseMark | English |
+| [Managing Radiation Therapy Planning](https://agentskillsatlas.com/skill/?id=ad136436caed0457b025ea00) | Structures radiation treatment planning documentation with dose constraints and target volumes&#46; | CaseMark | English |
+| [Managing Radiology Worklists](https://agentskillsatlas.com/skill/?id=559d4d2c1332577747cdbccb) | Prioritizes and triages radiology worklists based on clinical urgency and study type&#46; | CaseMark | English |
+| [Managing Range of Motion Assessments](https://agentskillsatlas.com/skill/?id=022d495e8236feda2ba203c4) | Documents goniometric measurements with active&#47;passive ROM and comparison to normative values&#46; | CaseMark | English |
+| [Managing Rapid Response Nursing](https://agentskillsatlas.com/skill/?id=82dd2e7383a28d69a5713cbb) | Structures rapid response team activation criteria and nursing documentation during rapid response events&#46; | CaseMark | English |
+| [Managing Real Estate Debt Funds](https://agentskillsatlas.com/skill/?id=b0cccd5cc45a7ec25d1df357) | Structures real estate debt fund analysis with loan origination&#44; portfolio management&#44; and credit metrics&#46; | CaseMark | English |
+| [Managing Real Estate Fund Reporting](https://agentskillsatlas.com/skill/?id=88e56a6cf7573bb1c686fc11) | Structures real estate fund reporting with property&#45;level performance&#44; valuation updates&#44; and distribution analysis&#46; | CaseMark | English |
+| [Managing Real Estate Tax Considerations](https://agentskillsatlas.com/skill/?id=b58a0eebcb8e45dafea4b3fd) | Structures real estate tax planning with 1031 exchange&#44; depreciation&#44; and opportunity zone analysis&#46; | CaseMark | English |
+| [Managing Redemption Processing](https://agentskillsatlas.com/skill/?id=d247a8229d0d16e5d48c6201) | Structures redemption processing with NAV calculation&#44; gate provisions&#44; and liquidity management&#46; | CaseMark | English |
+| [Managing Regtech Evaluations](https://agentskillsatlas.com/skill/?id=e7ded8cdafb280262ef1e3ba) | Evaluates regulatory technology solutions with compliance efficiency and implementation cost&#45;benefit analysis&#46; | CaseMark | English |
+| [Managing Regulation Best Interest](https://agentskillsatlas.com/skill/?id=3b0ceeba226b3506da226dac) | Evaluates compliance with Regulation Best Interest including disclosure&#44; care&#44; and conflict obligations&#46; | CaseMark | English |
+| [Managing Regulatory Examinations](https://agentskillsatlas.com/skill/?id=7c3b03a8e35e835de39c9b4a) | Structures regulatory exam preparation with document production&#44; findings response&#44; and remediation tracking&#46; | CaseMark | English |
+| [Managing Regulatory Fund Compliance](https://agentskillsatlas.com/skill/?id=26f1fec17f65461fc0b03fa8) | Coordinates fund regulatory requirements across SEC&#44; AIFMD&#44; and local jurisdiction registration&#44; reporting&#44; and compliance obligations&#46; | CaseMark | English |
+| [Managing Regulatory Submissions](https://agentskillsatlas.com/skill/?id=164977ab64c5090adfb87cd8) | Structures FDA&#47;EMA regulatory submission packages with CTD format compliance&#46; | CaseMark | English |
+| [Managing Rehabilitation Outcome Measurement](https://agentskillsatlas.com/skill/?id=50339c9efa1af41f4f2cf6b3) | Tracks rehabilitation outcomes using standardized tools with program effectiveness reporting&#46; | CaseMark | English |
+| [Managing Reinsurance Programs](https://agentskillsatlas.com/skill/?id=85037c64ed65ae945f9de89e) | Structures reinsurance program analysis with cession optimization&#44; pricing&#44; and counterparty evaluation&#46; | CaseMark | English |
+| [Managing Reit Portfolio Analysis](https://agentskillsatlas.com/skill/?id=9f5e788f930b226c1d406523) | Structures REIT portfolio evaluation with property&#45;level analysis&#44; geographic diversification&#44; and tenant concentration&#46; | CaseMark | English |
+| [Managing Renal Dose Adjustments](https://agentskillsatlas.com/skill/?id=5d6b0d041bab34ba0c6f8efa) | Adjusts medication doses based on renal function using CrCl&#47;eGFR calculations&#46; | CaseMark | English |
+| [Managing Repo and Funding](https://agentskillsatlas.com/skill/?id=ed1bf5eacbd44b7ecbc8e9f6) | Structures repo market analysis with collateral valuation&#44; haircut assessment&#44; and funding cost optimization&#46; | CaseMark | English |
+| [Managing Reputational Risk](https://agentskillsatlas.com/skill/?id=ed983a7fa9144a19864ff0bb) | Structures reputational risk identification with scenario planning and mitigation strategy documentation&#46; | CaseMark | English |
+| [Managing Restraint Documentation](https://agentskillsatlas.com/skill/?id=58210c57dd396b0808cb47d7) | Documents restraint use with clinical justification&#44; monitoring requirements&#44; and regular reassessment&#46; | CaseMark | English |
+| [Managing Revenue Recognition](https://agentskillsatlas.com/skill/?id=5d4eb64ffcd56b8ddeca8a5f) | Applies ASC 606 five&#45;step model with contract analysis&#44; performance obligation identification&#44; and allocation documentation&#46; | CaseMark | English |
+| [Managing Risk Adjustment Coding](https://agentskillsatlas.com/skill/?id=af2eebd4ac360db0e100194d) | Captures HCC codes for risk adjustment with annual assessment and documentation requirements&#46; | CaseMark | English |
+| [Managing Risk Governance](https://agentskillsatlas.com/skill/?id=ea667cd4a89ea95cf33c9990) | Structures risk governance frameworks with committee charters&#44; escalation protocols&#44; and reporting cadences&#46; | CaseMark | English |
+| [Managing Risk Management Healthcare](https://agentskillsatlas.com/skill/?id=8ffe6562de512540dd6ee329) | Structures healthcare risk management with incident investigation&#44; claims analysis&#44; and loss prevention strategies&#46; | CaseMark | English |
+| [Managing Risk Reporting](https://agentskillsatlas.com/skill/?id=3b64a1aedd19c02eb15b01d6) | Structures risk reporting dashboards with limit utilization&#44; risk metric trends&#44; and exception documentation&#46; | CaseMark | English |
+| [Managing Risk Transfer Analysis](https://agentskillsatlas.com/skill/?id=4cb7fa4a46b6fe7a1c16c4a9) | Structures risk transfer evaluation with economic efficiency&#44; capacity optimization&#44; and alternative risk transfer assessment&#46; | CaseMark | English |
+| [Managing Rundesk](https://agentskillsatlas.com/skill/?id=8d584ac3996348f73c22fa9f) | Operate and inspect the Rundesk installation running this agent&#46; Use for agent history&#44; runs and costs&#44; logs&#44; channels&#44; configuration&#44; skills&#44; catalogs&#44; backups&#44; agent lifecycle&#44; or changes to how an agent runs — and whenever somebody… | rundesk&#45;ai | English |
+
+[← Back](titles-managing.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

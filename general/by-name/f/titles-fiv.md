@@ -1,0 +1,20 @@
+# General · Fiv
+
+[← Back](titles-fi.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Five Agent Captain Merge Gate](https://agentskillsatlas.com/skill/?id=39765e137bc823f87d3d8942) | Use before the five&#45;agent&#45;dev&#45;team Captain Integrator merges&#44; rebases&#44; labels ready&#45;to&#45;merge&#44; pushes main&#44; or advances main build state&#46; | onfire7777 | English |
+| [Five Agent Preflight Check](https://agentskillsatlas.com/skill/?id=ba3bf953af089b39e4d61105) | Use before any five&#45;agent&#45;dev&#45;team automation mutates files&#44; opens PRs&#44; updates branches&#44; or performs Captain integration&#46; | onfire7777 | English |
+| [Five Agent PR Handoff](https://agentskillsatlas.com/skill/?id=390d1c74fcd7d36e7cc9275a) | Use when a five&#45;agent&#45;dev&#45;team automation opens&#44; updates&#44; labels&#44; or hands off a pull request&#46; | onfire7777 | English |
+| [Five Agent State Update](https://agentskillsatlas.com/skill/?id=8b819a7bb3d63888543737c7) | Use when updating five&#45;agent&#45;dev&#45;team swarm state&#44; ledger entries&#44; blockers&#44; or next&#45;stage handoffs&#46; | onfire7777 | English |
+| [Five Element Spec&#58; Scope Before Coding](https://agentskillsatlas.com/skill/?id=c94b22fe9269966c728d751a) | Translate a vague request or GitHub issue into a concrete&#44; testable spec using five structured elements &#40;problem&#44; scope&#44; acceptance criteria&#44; edge cases&#44; success criterion&#41; before writing any code&#46; Prevents scope creep&#44; PR churn&#44; and… | agentskillexchange | English |
+| [Five Forces Skill](https://agentskillsatlas.com/skill/?id=f2dce06c3ef4fcac6194a760) | 五力分析&#40;Porter&#39;s Five Forces&#41;的结构化思维工具。基于 Michael Porter 竞争战略一手来源的深度调研&#44; 提炼 5 个核心原理和完整的操作协议。 触发词&#58;「五力分析」「five forces」「波特五力」「竞争格局」「行业分析」「进入壁垒」。 | peterfei | Chinese |
+| [Five Gate Method](https://agentskillsatlas.com/skill/?id=002a2835c88d5fc6a81a5c23) | Evidence&#45;driven task discipline for hard tasks&#46; Use PROACTIVELY&#44; mid&#45;task as well as at the start&#44; and specifically whenever any of these is true &#45; the task has 3&#43; dependent steps&#59; you are about to build on a file&#44; API response&#44; or… | AdityaVasireddy | English |
+| [Five Minds](https://agentskillsatlas.com/skill/?id=6bbe368ae967e1f94defffa3) | Answer a question five completely different ways — as five independent minds with clashing worldviews — then converge on what survives&#46; | mohitagw15856 | English |
+| [Five Sentence Brief](https://agentskillsatlas.com/skill/?id=9d3ad3a5df032e95face4d36) | 把一件要办的事按&#34;五句话说清楚&#34;补全成任务简报式提示词&#58;我要做什么&#47;给谁用&#47;解决什么问题&#47;基于什么资料&#47;交付成什么样。全程零猜测——已说的按原文归位&#44;没说的槽位出选择题问&#40;末项&#34;其他&#34;可自由填写&#41;&#44;明确跳过的槽位整行省略、绝不代填&#59;最后按五行骨架纯拼装&#40;跳过的行省略&#41;&#44;零扩写零编造&#44;并追加&#34;直接执行&#47;到此为止&#34;交付选择。凡用户要布置一件任务、描述一个想做的项目&#47;功能&#47;活动&#47;文档并希望把需求说清楚&#44;或提到&#34;五句话&#34;&#34;任务简报&#34;&#34;需求简报&#34;&#34;帮我把要做的事写清楚&#34;时&#44;用本技… | ZhiMaHang | Chinese |
+| [Five Whys](https://agentskillsatlas.com/skill/?id=4efcf285918c2069863dc998) | Find root cause by asking why five times | radesjardins | English |
+| [Five Whys Root Cause Analysis](https://agentskillsatlas.com/skill/?id=d0d3567975d93d2a135c7c72) | Evidence&#45;based root cause diagnosis using a branching five&#45;whys investigation&#46; Produces a likelihood&#45;ranked list of candidate root causes — diagnosis only&#44; never a fix&#46; Use ONLY when the user explicitly asks to diagnose a problem or… | jbdamask | English |
+| [Five Whys Skill](https://agentskillsatlas.com/skill/?id=8116bba1285060749d24376c) | 五个为什么&#40;5 Whys&#41;的结构化根因分析思维工具。基于 Taiichi Ohno、Eric Ries、Jeff Bezos 等 一手来源的深度调研&#44;提炼 5 个核心原理和完整的操作协议。 触发词&#58;「五个为什么」「5 Whys」「五问法」「根因分析」「为什么会这样」「追问到底」。 | peterfei | Chinese |
+
+[← Back](titles-fi.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

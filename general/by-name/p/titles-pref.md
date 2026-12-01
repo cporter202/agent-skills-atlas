@@ -1,0 +1,20 @@
+# General · Pref
+
+[← Back](titles-pre.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Preference and Memory](https://agentskillsatlas.com/skill/?id=1511a15e503f9bcb694a55d3) | Captures and evolves user preferences with confidence levels&#46; Maintains Voice of the Customer model with exact language&#44; dissatisfaction and aspiration signals&#46; Handles p | heymegabyte | English |
+| [Preference Frequency Manager](https://agentskillsatlas.com/skill/?id=80dedc12a677d3dc47f2a366) | Use when the user asks to &#34;build a preference center&#34;&#44; &#34;set up a frequency opt&#45;down ladder&#34;&#44; &#34;give people a step&#45;down instead of unsubscribe&#34;&#44; or &#34;design a topic&#47;cadence preference page&#34;&#59; produces a preference&#45;center field spec&#44; a… | aaron&#45;he&#45;zhu | English |
+| [Preferences 547](https://agentskillsatlas.com/skill/?id=80844b4e69ffa55cc5b8ca61) | Wenn es um Preferences Paragraf 547 in US Bankruptcy Code geht&#58; prüft Frist&#44; Form&#44; Zuständigkeit&#44; Rechtsweg und Sofortmaßnahmen&#59; liefert eine Fristen&#45; und Risikoampel mit Sofortschritten&#46; | Klotzkette | German |
+| [Preferential Origin Not Usually](https://agentskillsatlas.com/skill/?id=64e86394ff19cf55d3ce8838) | Fehlender präferentieller Ursprung im EU&#45;China&#45;Handel&#58; Kein EU&#45;China&#45;Freihandelsabkommen &#40;Stand 2024&#41;&#44; CAI &#40;Comprehensive Agreement on Investment&#41; eingefroren&#44; GSP&#45;Abwicklung&#44; Drittlandsregeln&#44; Ursprungsplanung bei Verlagerung&#46;… | Klotzkette | German |
+| [Prefer Fakes Over Mocks](https://agentskillsatlas.com/skill/?id=f519350869255c0e1661b8e1) | Use when choosing or reviewing test doubles — deciding between a fake&#44; stub&#44; or mock for a collaborator&#46; Default to fakes &#40;working in&#45;memory implementations&#41;&#59; reserve interaction mocks for the narrow cases where the interaction itself… | selamy&#45;labs | English |
+| [Prefer Functional](https://agentskillsatlas.com/skill/?id=20094ed5ad2ba788b758f0d6) | Prefere funções puras e map&#47;filter&#47;reduce a loops com mutação | alanpcf | Tagalog |
+| [Preferred Equity Hybrid Finance](https://agentskillsatlas.com/skill/?id=f35cc6444a42cbc836be4413) | Prüft Preferred Equity&#44; Mezzanine&#44; Wandeldarlehen&#44; Gesellschafterdarlehen und Rangrücktritt im Private Equity Praxis&#46; | Klotzkette | German |
+| [Prefetcher](https://agentskillsatlas.com/skill/?id=c8728bbed381c4d8d25d3a8a) | AI suggests routes and data to prefetch for better UX&#46; | kbarbel640&#45;del | English |
+| [Preflight Agent Skills](https://agentskillsatlas.com/skill/?id=a350de70a53d66378bee67a4) | Audit public agent SKILL&#46;md bundles with SkillVerdict before installation or execution&#46; | cristianmoroaica | English |
+| [Preflight Agent Specs for Prompt Injection Risk Across Prompt to](https://agentskillsatlas.com/skill/?id=bef1733411c735b07a8efd86) | Describe an agent in agentspec&#46;yaml&#44; run deterministic prompt&#45;injection analysis&#44; generate mitigations&#44; and validate defenses before rollout&#46; | Cybozu | English |
+| [Preflight GitHub Bounties](https://agentskillsatlas.com/skill/?id=66b212445136e7166394c815) | Evaluate public GitHub bounty issues with BountyVerdict before an autonomous coding agent spends compute or repository reputation&#46; | cristianmoroaica | English |
+| [Preflight Validation](https://agentskillsatlas.com/skill/?id=046a642fbd98565338bb56d0) | Use when starting a new session&#44; before beginning work&#44; or when encountering environment errors&#46; Validates git config&#44; branch state&#44; tool availability&#44; and project dependencies&#46; Auto&#45;remediates common issues&#46; | fyrsmithlabs | English |
+
+[← Back](titles-pre.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

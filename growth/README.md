@@ -1,26 +1,21 @@
 # Growth & marketing
 
-[All categories](../README.md)
+[← All categories](../README.md)
 
-3,421 skill listings, sorted by title. Open a skill on Atlas to copy its install prompt.
+**[Search Growth & marketing on Atlas](https://agentskillsatlas.com/skills/?category=growth&lang=all)** · 3,421 skill listings
 
-| Listings | Titles |
-| --- | --- |
-| [1–200](page-001.md) | 15 Social Listening Global → Amazon Listing Competitor Analysis Skill |
-| [201–400](page-002.md) | Amazon Listing Competitor Analysis Skill → Biver Builder |
-| [401–600](page-003.md) | Blog Draft → Cf Aeo Check |
-| [601–800](page-004.md) | Challenge Funnel Creation → Cro Reviewer |
-| [801–1,000](page-005.md) | Cro Urgency Scarcity → Engagement Letter Scope |
-| [1,001–1,200](page-006.md) | Engagement Management → Geo Fact Checker |
-| [1,201–1,400](page-007.md) | Geo Fix Content → Impressum Pflicht |
-| [1,401–1,600](page-008.md) | Impressumspflicht Und Ladungsfaehige Anschrift → Kai Budget |
-| [1,601–1,800](page-009.md) | Kai Cro → Managing Pediatric Growth Disorders |
-| [1,801–2,000](page-010.md) | Managing Property Disposition → Mksc Methods |
-| [2,001–2,200](page-011.md) | Mksc Rebuttal → Osp Technical Marketing |
-| [2,201–2,400](page-012.md) | Osp Value Map → Prpm JSON Best Practices |
-| [2,401–2,600](page-013.md) | Pseo at Scale → Schema |
-| [2,601–2,800](page-014.md) | Schema Markup → Share of Voice Tracker |
-| [2,801–3,000](page-015.md) | Sharp Image Transform Pipeline → Supermetrics |
-| [3,001–3,200](page-016.md) | Supplement Compliance → Uk Financial Statements |
-| [3,201–3,400](page-017.md) | Ukraine → Yao Geoflow CLI |
-| [3,401–3,421](page-018.md) | Yao Geoflow Design → Ürün Açıklaması Ve SEO Anahtar Kelimeleri Yazma |
+**Search by topic** · [SEO](https://agentskillsatlas.com/skills/?category=growth&lang=all&q=SEO) · [email marketing](https://agentskillsatlas.com/skills/?category=growth&lang=all&q=email+marketing) · [analytics](https://agentskillsatlas.com/skills/?category=growth&lang=all&q=analytics)
+
+## Browse by skill name
+
+Choose the first letter of the skill’s name. Select a skill to open its Atlas page and copy its install prompt.
+
+[A](titles-a.md) · [B](titles-b.md) · [C](titles-c.md) · [D](titles-d.md) · [E](titles-e.md) · [F](titles-f.md) · [G](titles-g.md) · [H](titles-h.md) · [I](titles-i.md)
+
+[J](titles-j.md) · [K](titles-k.md) · [L](titles-l.md) · [M](titles-m.md) · [N](titles-n.md) · [O](titles-o.md) · [P](titles-p.md) · [Q](titles-q.md) · [R](titles-r.md)
+
+[S](titles-s.md) · [T](titles-t.md) · [U](titles-u.md) · [V](titles-v.md) · [W](titles-w.md) · [X](titles-x.md) · [Y](titles-y.md) · [Z](titles-z.md)
+
+### Numbers, symbols, and other alphabets
+
+[1](titles-1.md) · [3](titles-3.md) · [4](titles-4.md) · [5](titles-5.md) · [7](titles-7.md) · [8](titles-8.md) · [9](titles-9.md)

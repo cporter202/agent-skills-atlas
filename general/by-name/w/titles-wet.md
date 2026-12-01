@@ -1,0 +1,15 @@
+# General · Wet
+
+[← Back](titles-we.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Wetsanalyse](https://agentskillsatlas.com/skill/?id=4242577a508c375e3feafbd3) | Voert Wetsanalyse uit op Nederlandse wet&#45; en regelgeving volgens de methode Wetsanalyse &#40;Ausems&#44; Bulles &#38; Lokin&#41; en het Juridisch Analyseschema &#40;JAS&#41;&#58; activiteit 2 &#40;wetsformuleringen markeren en classificeren in JAS&#45;klassen&#41; en… | palmw01 | Dutch |
+| [Wettbewerb](https://agentskillsatlas.com/skill/?id=a3f2f6d787885b9840b3b8ed) | Wettbewerbs&#45; und Kartellrecht im Energiesektor prüfen&#58; Marktmacht&#44; Diskriminierung&#44; Missbrauch&#46; Normen&#58; §§ 18 ff&#46; GWB&#44; Art&#46; 101 102 AEUV&#44; EnWG&#46; Prüfraster&#58; Marktabgrenzung&#44; Marktmacht&#44; Diskriminierungsverbot&#44; Entflechtung&#46; Output… | majiayu000 | German |
+| [Wettbewerb Ki Flaschenhaelse Big Tech](https://agentskillsatlas.com/skill/?id=224db17ef0ba34ea86bf1890) | KI&#45;Flaschenhälse und Big&#45;Tech&#45;Wettbewerb&#58; Datenzugang&#44; Cloud&#45;Abhängigkeit&#44; Modellzugang&#44; Selbstbevorzugung&#44; Interoperabilität&#44; Kartellrecht&#44; DMA&#47;DSA&#47;Data Act und Beschaffungsrisiken&#46; | Klotzkette | German |
+| [Wettbewerbsabrede 90a](https://agentskillsatlas.com/skill/?id=af4edc778333171689f7a9f1) | Prüft nachvertragliche Wettbewerbsverbote nach § 90a HGB&#58; Voraussetzungen der Wirksamkeit &#40;Schriftform&#44; max&#46; zwei Jahre&#44; Karenzentschädigung mind&#46; 50 Prozent der zuletzt bezogenen Vergütung&#41;&#44; Rechtsfolgen bei unwirksamem Verbot… | Klotzkette | German |
+| [Wettbewerbsrecht Irrefuehrung Paragraf 5 Uwg Bgh I Zr 167 19](https://agentskillsatlas.com/skill/?id=271880b54d4181e9e1eafad4) | Wettbewerbsrecht Irrefuehrung Paragraf 5 Uwg BGH I Zr 167 19&#58; fachanwaltlicher Spezialskill mit Normenanker&#44; Fristen&#45;&#47;Zustaendigkeitscheck&#44; Beweisfragen&#44; Rechtsprechungshygiene und direkt nutzbarem Arbeitsprodukt&#46; | Klotzkette | German |
+| [Wettbewerbsregister Abfrage Selbstreinigung](https://agentskillsatlas.com/skill/?id=6126d9401230c5cb2b6355dd) | Wettbewerbsregister&#44; Ausschlussgruende und Selbstreinigung praktisch bearbeiten&#58; Abfragepflicht&#44; Paragraphen 123&#47;124 GWB&#44; Paragraph 125 GWB&#44; Compliance&#45;Maßnahmen und Nachweise&#58; Wettbewerbsregister&#44; Ausschlussgruende und Selbstreinigung… | Klotzkette | German |
+| [Wetter](https://agentskillsatlas.com/skill/?id=6b65ee201507e43b2d27d10b) | Beantwortet Wetterfragen fuer einen Ort oder Koordinaten via wttr&#46;in &#40;kostenlos&#44; kein API&#45;Key&#41;&#46; Aktuelles Wetter &#43; 3&#45;Tage&#45;Vorschau&#46; Standort kommt aus der Nutzeranfrage oder den Praeferenzen&#59; optionaler Kurz&#45;Cache&#46; | ellmos | German |
+
+[← Back](titles-we.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

@@ -1,0 +1,22 @@
+# General · Creater
+
+[← Back](titles-create.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Create Rag Pipeline](https://agentskillsatlas.com/skill/?id=2434e10102468d1c693f8890) | Scaffold a new retrieval pipeline &#40;ingestion → chunking → embedding → hybrid retrieval → rerank → generation&#41; for a new source type | Shyam&#45;AI&#45;Engineer | English |
+| [Create Readme Zh](https://agentskillsatlas.com/skill/?id=6407bf0f366bc3c012f52d52) | 为项目生成专业的中文 README&#46;md 文档。当用户提到&#34;写 README&#34;、&#34;生成 README&#34;、&#34;README 文档&#34;、&#34;项目说明&#34;、&#34;自述文件&#34;、&#34;帮我写个 README&#34;时触发。也适用于用户说&#34;给项目加个说明文档&#34;、&#34;完善一下项目介绍&#34;等场景。 | zxc7563598 | Chinese |
+| [Create Release](https://agentskillsatlas.com/skill/?id=7bfaf9ef8e74511ff6325e73) | Create a new draft release for Insomnia&#46; | GordonBeeming | English |
+| [Create Release Checklist](https://agentskillsatlas.com/skill/?id=68bbfab46c860761be78dd2e) | Create a release checklist and GitHub issue for an R package&#46; | posit&#45;dev | English |
+| [Create Release Note](https://agentskillsatlas.com/skill/?id=bc0bea688887c89c77ed8540) | Detailed implementation guide for generating bug fix release notes from Jira and GitHub PRs | openshift | English |
+| [Create Reminder](https://agentskillsatlas.com/skill/?id=de5784b7cd90347dc806579c) | Activate when the user wants a one&#45;time message sent to them at a specific future time &#40;e&#46;g&#46; &#34;提醒我明天早上九點喝水&#34;&#41;&#46; Not for recurring work — use create&#45;regular&#45;work for that&#46; | costaff&#45;ai | English |
+| [Create Repair and Recalculate Spreadsheet Workbooks Without Brea](https://agentskillsatlas.com/skill/?id=4ee2ee8570fab85219134249) | Use the Anthropic xlsx skill when an agent needs to create&#44; clean up&#44; or modify &#46;xlsx&#44; &#46;xlsm&#44; &#46;csv&#44; or &#46;tsv files as spreadsheet deliverables&#44; not just inspect tabular data&#46; It pushes the agent toward formula&#45;safe edits&#44; workbook… | Anthropic | English |
+| [Create Repository](https://agentskillsatlas.com/skill/?id=12835df89c3bc32145e3f0e4) | Create repository interface for data access abstraction&#46; | andrecini | English |
+| [Create Reviewer](https://agentskillsatlas.com/skill/?id=fa3247f7ed80e2e0c409b1b8) | Create a specialized reviewer skill that checks code against requirements or standards | dipasqualew | English |
+| [Create Rp](https://agentskillsatlas.com/skill/?id=11df9276376510845625fbda) | Создаёт рабочую программу дисциплины &#40;РП&#41; на основе шаблона проекта CoursePlanMaker&#46; Запрашивает у пользователя недостающие данные &#40;цели&#44; задачи&#44; ФИО&#44; литературу&#44; компетенции&#44; часы&#41;&#44; если они недоступны в БД или проекте&#46; | VetrovSV | Russian |
+| [Create R Package](https://agentskillsatlas.com/skill/?id=33d3a9c87b1223e2e117464f) | Generar la estructura inicial de un paquete R completo incluyendo DESCRIPTION&#44; NAMESPACE&#44; testthat&#44; roxygen2&#44; renv&#44; Git&#44; GitHub Actions CI y archivos de configuración para desarrollo &#40;&#46;Rprofile&#44; &#46;Renviron&#46;example&#44; CLAUDE&#46;md&#41;&#46; Sigue las… | username | Spanish |
+| [Create Rule](https://agentskillsatlas.com/skill/?id=316cc544e10a8884f509d5b2) | Use when found gap or repetative issue&#44; that produced by you or implemenataion agent&#46; Esentially use it each time when you say &#34;You absolutly right&#44; I should have done it differently&#46;&#34; &#45;&#62; need create rule for this issue so it not… | ComplianceAsCode | English |
+| [Create Rules](https://agentskillsatlas.com/skill/?id=320645b401245c999288694e) | このスキルは、「ルールを作成」「create rules」「create rules from PR」「extract rules from code」「save best practices to AGENTS&#46;md」「AGENTS&#46;md を整理」「ベストプラクティスを AGENTS&#46;md に追加」「PR から AGENTS&#46;md を更新」「コード規約を AGENTS&#46;md に保存」「AGENTS&#46;md… | ronnnnn | Japanese |
+| [Create Runfile](https://agentskillsatlas.com/skill/?id=793ef774281dc6122d3e1417) | Use when authoring or repairing Kilroy run config YAML&#47;JSON files&#44; including DOT&#45;to&#45;provider backend alignment and runtime policy defaults&#46; | dcgrigsby | English |
+
+[← Back](titles-create.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

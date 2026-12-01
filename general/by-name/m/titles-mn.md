@@ -1,0 +1,23 @@
+# General · Mn
+
+[← Back](../../titles-m.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Mna Diligence](https://agentskillsatlas.com/skill/?id=bff3a12be18d7b5c8e07a55f) | Scaevola&#39;s deal kit — workstream checklists&#44; data&#45;room walk discipline&#44; red&#45;flag taxonomy with deal&#45;term consequences&#44; R&#38;W heatmap method&#44; disclosure&#45;schedule discipline&#44; closing&#45;conditions checklist&#44; and the tax&#45;flag slice for Modestinus&#46; | lebobo88 | English |
+| [Mnar Data Handling](https://agentskillsatlas.com/skill/?id=16d87d9514883463652a834f) | Use when you have metabolomics data &#40;targeted LC&#47;MS or untargeted GC&#47;MS&#41; with left&#45;censored missing values below the limit of quantification &#40;LOQ&#41; or limit of detection &#40;LOD&#41;&#44; and you need to impute these values while preserving the… | HolobiomicsLab | English |
+| [Mneia](https://agentskillsatlas.com/skill/?id=17629f16da1b77a2c132178b) | Personal knowledge assistant powered by mneia&#46; | riverphoenix | English |
+| [Mneme Context Before Trade](https://agentskillsatlas.com/skill/?id=cd6976bad5adbad682950a13) | Pull the agent&#39;s relevant memories&#44; dreams&#44; and recent stream events from Mneme before a swap &#47; send &#47; LP &#47; perp &#47; predict&#44; so the trade decision is grounded&#46; | mnemedb | English |
+| [Mneme Log Trade](https://agentskillsatlas.com/skill/?id=94008f5a61e374fa627054dc) | After MetaMask Agentic Wallet executes a trade&#44; write the result back to Mneme as an event row so future runs can query it&#46; | mnemedb | English |
+| [Mneme Mandate Arm](https://agentskillsatlas.com/skill/?id=8ebdeea5f9f1d53bfed7523b) | Move a pending Mneme Mandate to armed state — the worker starts watching conditions&#44; MetaMask Agentic Wallet stands by to execute&#46; | mnemedb | English |
+| [Mneme Mandate Create](https://agentskillsatlas.com/skill/?id=b465835a55c3ab44b1e22768) | Translate the operator&#39;s plan &#40;&#34;DCA into MNEME on a 5&#37; dip&#44; &#36;1k cap&#44; uniswap&#45;v3 only&#34;&#41; into a Mneme Mandate row&#44; ready to arm and execute via MetaMask&#46; | mnemedb | English |
+| [Mneme Recap](https://agentskillsatlas.com/skill/?id=bdd0cf86e7fa0790475d6e8d) | Hourly &#47; daily recap of every MetaMask Agentic Wallet trade — pulls from the same events table&#44; summarizes via Mneme&#39;s schema&#45;aware Claude&#46; | mnemedb | English |
+| [Mneme Watch Condition](https://agentskillsatlas.com/skill/?id=b41ff91e0d0f64f658d9267f) | Subscribe to a Base contract event via Mneme Streams — when the event fires&#44; downstream mandates or notifications can react&#46; | mnemedb | English |
+| [Mnemo](https://agentskillsatlas.com/skill/?id=9ab85a3342c5e5140da361a2) | 과거 대화 검색&#44; 장기기억 설정&#44; 세션 핸드오프할 때 사용&#46; 대화 자동 저장&#44; 키워드 태깅&#44; MEMORY&#46;md 관리&#44; 세션 전환&#46; | Dannykkh | Korean |
+| [Mnemos](https://agentskillsatlas.com/skill/?id=f74bfc520027291943a04125) | Task&#45;scoped memory lifecycle — typed MnemoGraph prevents lossy context compaction by treating facts&#47;decisions&#47;code&#45;refs&#47;handoffs as distinct node types with per&#45;type eviction policies | alinaqi | English |
+| [Mnemos Setup](https://agentskillsatlas.com/skill/?id=aa3991086484bb5e09a63c90) | Setup mnemos persistent memory with mnemo&#45;server&#46; | mem9&#45;ai | English |
+| [Mn Income Tax](https://agentskillsatlas.com/skill/?id=ddcd92782326be4a4c015b5e) | &#62; Use this skill whenever asked about Minnesota individual income tax for self&#45;employed persons&#44; sole proprietors&#44; or single&#45;member LLCs&#46; Trigger on phrases like &#92;&#34;Minnesota income tax&#92;&#34;&#44; &#92;&#34;MN income tax&#92;&#34;&#44; &#92;&#34;Form M1&#92;&#34;&#44; &#92;&#34;Minnesota… | openaccountants | English |
+| [Mnm Onboard](https://agentskillsatlas.com/skill/?id=deb00403d8602d34e36a9d52) | Guide the user through first&#45;run bootstrap of the MnM Governed Workflows plugin — calls setupworkspace&#44; writes agent files&#44; prompts &#47;reload&#45;plugins&#44; and runs a verification pushlocalstate&#46; | AlphaLuppi | English |
+| [Mnt Analysis Cleanup](https://agentskillsatlas.com/skill/?id=15b7ce5d31e7fee874c38fa5) | Survey&#44; classify&#44; and clean up &#47;mnt&#47;local&#45;analysis&#47; &#40;or any sibling&#45;to&#45;workspace&#45;hub | vamseeachanta | English |
+
+[← Back](../../titles-m.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

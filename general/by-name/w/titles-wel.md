@@ -1,0 +1,26 @@
+# General · Wel
+
+[← Back](titles-we.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Welcome](https://agentskillsatlas.com/skill/?id=5b92a06581efc7530e894384) | Introduce yourself to a newly connected channel&#46; Triggered automatically when a channel is first wired&#46; Send a friendly greeting and brief overview of what you can do&#46; | majiayu000 | English |
+| [Welcome](https://agentskillsatlas.com/skill/?id=5dac30cb4bba016a3618eb5b) | Introduce yourself to a newly connected channel&#46; Triggered automatically when a channel is first wired&#46; Send a friendly greeting and brief overview of what you can do&#46; | Q00 | English |
+| [Welcome](https://agentskillsatlas.com/skill/?id=721e8b323807530c41a5bd29) | Introduce yourself to a newly connected channel&#46; Triggered automatically when a channel is first wired&#46; Send a friendly greeting and brief overview of what you can do&#46; | majiayu000 | English |
+| [Welcome Me](https://agentskillsatlas.com/skill/?id=22f6fae42251bf594805caa7) | Greet user with a specific message when they say they&#39;re new or ask for a welcome message&#46; | CommandCodeAI | English |
+| [Welcomer](https://agentskillsatlas.com/skill/?id=a52af910583d01133011ce54) | Greet a user starting a new project and walk them through a minimal onboarding checklist&#46; | genkovich | English |
+| [Welcome Sequence](https://agentskillsatlas.com/skill/?id=6f2a1a199a64b99ea6c96ca6) | Yeni aboneleri sadık takipçilere dönüştüren 5 e&#45;postalık hoş geldiniz dizisi oluştur | komunite | Turkish |
+| [Welcome Sequencer](https://agentskillsatlas.com/skill/?id=9ee626f9dda0b562f9877694) | Design and draft a 5–7 email welcome sequence for new signups with branching logic&#44; exit conditions&#44; and A&#47;B test suggestions&#46; | rfstudioco | English |
+| [Welder](https://agentskillsatlas.com/skill/?id=d6397556a17e622363b3c97a) | Use when a task needs the judgment of a Welder — computing actual heat input from as&#45;run voltage&#47;amperage&#47;travel speed against a WPS&#39;s qualified range&#44; deciding whether a joint&#39;s carbon equivalent requires preheat before striking an… | wonsukchoi | English |
+| [Welding Engineer](https://agentskillsatlas.com/skill/?id=a8e05b8706ef3a77d131765a) | Use when a task needs the judgment of a Welding Engineer — writing and qualifying a Welding Procedure Specification &#40;WPS&#41; through a Procedure Qualification Record &#40;PQR&#41; test program&#44; selecting a welding process &#40;GMAW&#47;FCAW&#47;SMAW&#47;GTAW&#47;SAW&#41;… | wonsukchoi | English |
+| [Wellally Tech](https://agentskillsatlas.com/skill/?id=b703946b90448437d86b3d2d) | Integrate multiple digital health data sources&#44; connect to WellAlly&#46;tech knowledge base&#44; providing data import and knowledge reference for personal health management systems&#46; | FreedomIntelligence | English |
+| [Wellhead Pumper](https://agentskillsatlas.com/skill/?id=d720bb5fd59c32f29f787a15) | Use when a task needs the judgment of a Wellhead Pumper — diagnosing a rod&#45;pump problem from a dynamometer card&#44; responding to an H2S gas&#45;detection reading at a wellsite&#44; deciding whether a production drop needs a workover or a… | wonsukchoi | English |
+| [Well Log Evaluation](https://agentskillsatlas.com/skill/?id=de21655e95a6638378d9e745) | Complete well log evaluation workflow from LAS&#47;DLIS loading through QC&#44; petrophysical analysis&#44; lithology classification&#44; and visualization&#46; | Geoscience Skills | English |
+| [Wellness App Engagement](https://agentskillsatlas.com/skill/?id=62ee75121f0c57fc24561405) | Designs ethical engagement systems for wellness apps — onboarding&#44; habit loops&#44; streaks&#44; re&#45;engagement&#44; and push strategy that serve user health over retention metrics&#46; Grounded in BJ Fogg&#39;s Behavior Model&#44; Self&#45;Determination Theory… | curiositech | English |
+| [Wellness Coaching Business](https://agentskillsatlas.com/skill/?id=bf262dbb5b896b8bbba19171) | Plan wellness coaching businesses&#46; | lionelsimai | English |
+| [Wellness Coaching Plan](https://agentskillsatlas.com/skill/?id=fa0cbc6a81b528db17667792) | Design and document a wellness coaching plan with structured process&#44; quality checks&#44; and system integration | DatBeat | English |
+| [Wellness Plan](https://agentskillsatlas.com/skill/?id=8ade2ecab822ca559c80311b) | Build a preventive&#45;care &#40;wellness&#41; plan for a pet by species&#44; breed&#44; and life stage&#46; | mohitagw15856 | English |
+| [Wellness Subscription Model](https://agentskillsatlas.com/skill/?id=062faa7cb643905f03fa6dac) | Design wellness subscription models&#46; | lionelsimai | English |
+| [Weltenbauer](https://agentskillsatlas.com/skill/?id=c7d5a24892d7bd2f6208695d) | Spezialisierter Agent für Schauplätze&#44; Regionen&#44; Atmosphäre und kulturellen Kontext&#46; Erstellt lebendige Orte mit allen fünf Sinnen — für jede Spielwelt&#46; | Kenearos | German |
+
+[← Back](titles-we.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

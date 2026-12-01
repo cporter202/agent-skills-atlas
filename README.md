@@ -16,7 +16,7 @@
 
 # Agent Skills Atlas
 
-Discover skills for Codex, Claude Code, Cursor, Gemini CLI, and GitHub Copilot. Each listing tells you what the skill does, who made it, and what language it uses.
+Discover skills for Codex, Claude Code, Cursor, Gemini CLI, and GitHub Copilot. Search by task on Atlas or browse by skill name on GitHub.
 
 > **Found a skill you want to try?** Open its Atlas page, review the source, then select **Copy install prompt** and paste it into your agent’s chat.
 

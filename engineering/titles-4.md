@@ -1,0 +1,20 @@
+# Engineering · 4
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [401 Frameworks Quarkus Core](https://agentskillsatlas.com/skill/?id=1993f95d0e4f12c44081d660) | Use when building or reviewing core Quarkus applications with CDI beans and scopes&#44; SmallRye Config and profiles&#44; lifecycle&#44; interceptors and events&#44; virtual threads&#44; and | jabrena | English |
+| [401 Frameworks Quarkus Core](https://agentskillsatlas.com/skill/?id=52d7371daf98b032fceb23b9) | Use when building or reviewing core Quarkus applications with CDI beans and scopes&#44; SmallRye Config and profiles&#44; lifecycle&#44; interceptors and events&#44; virtual threads&#44; and | jabrena | English |
+| [415 Frameworks Quarkus Mongodb](https://agentskillsatlas.com/skill/?id=b93a10640b36d721810119cb) | Use when you need MongoDB persistence in Quarkus — including Panache Mongo entities&#47;repositories&#44; document design&#44; indexes&#44; transactions where applicable&#44; and error handling&#46; This should trigger for requests such as Add MongoDB in… | jabrena | English |
+| [416 Frameworks Quarkus Mongodb Migrations Mongock](https://agentskillsatlas.com/skill/?id=b989163559ccfb2e6cac165f) | Helps you add or review Mongock MongoDB data migrations in a Quarkus application — including the Quarkiverse Mongock extension&#44; Quarkus MongoDB client configuration&#44; migrate&#45;at&#45;start&#44; &#64;ChangeUnit classes&#44; lock&#47;transaction settings&#44; and… | jabrena | English |
+| [421 Frameworks Quarkus Testing Unit Tests](https://agentskillsatlas.com/skill/?id=c861fe63c6a8229f0a977dc0) | Helps you write fast unit tests for Quarkus applications — including pure tests with &#64;ExtendWith&#40;MockitoExtension&#46;class&#41;&#44; &#64;QuarkusTest with &#64;InjectMock for ful | jabrena | English |
+| [422 Frameworks Quarkus Testing Integration Tests](https://agentskillsatlas.com/skill/?id=cba77ad711bbf6ac23c34782) | Helps you write or improve integration tests for Quarkus — including &#64;QuarkusTest&#44; Dev Services for automatic container provisioning&#44; Testcontainers via Quarku | jabrena | English |
+| [423 Frameworks Quarkus Testing Acceptance Tests](https://agentskillsatlas.com/skill/?id=8913aecc3efc9db2518c17b2) | Helps you implement acceptance tests from a Gherkin &#46;feature file for Quarkus applications — including &#64;acceptance scenarios&#44; &#64;QuarkusTest&#44; BaseAcceptanceTest | jabrena | English |
+| [47 Evals Agent Performance](https://agentskillsatlas.com/skill/?id=22372210af86ec5265d8e500) | Validate your agent&#45;evals skill by testing it on a completely different agent&#46; A skill proves its worth when it transfers beyond the context where you learned it&#46; | jfriisj | English |
+| [49 Docker for AI Services Panaversity Agentfactory](https://agentskillsatlas.com/skill/?id=256a463c7a844180e56723e5) | Transform Docker knowledge from Lessons 1&#45;6 into a reusable AI skill for consistent&#44; production&#45;ready containerization | jfriisj | English |
+| [4dx Dashboard](https://agentskillsatlas.com/skill/?id=ae3c45ff8c05c1b5e54d8a41) | Budowanie i rozwijanie dashboardu 4DX dla OvocxMalinowi z bazą Supabase&#46; Używaj gdy pracujesz z dashboard&#45;4dx&#46;html lub bazą danych projektu&#46; | janlipczynski&#45;admin | Polish |
+| [4 EO Tech Architect](https://agentskillsatlas.com/skill/?id=9be37f85581a1e486e44a329) | EO Tech Architect Engine v2 — Phase 4 skill&#46; Reads business brain &#40;1&#45;ProjectBrain&#47;&#41; and GTM assets &#40;2&#45;GTM&#47;output&#47;&#41;&#44; asks 5&#45;8 clarifying questions on tech preferences&#44; tea | SMOrchestra&#45;ai | English |
+| [4 Step Program](https://agentskillsatlas.com/skill/?id=142eb60562db91d5c5e6efe1) | Coordinator workflow for orchestrating dockeragents through fix&#45;review&#45;iterate&#45;present loop&#46; | bg&#45;szy | English |
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)

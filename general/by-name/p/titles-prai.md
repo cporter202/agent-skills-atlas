@@ -1,0 +1,19 @@
+# General · Prai
+
+[← Back](titles-pra.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Prai Artifact Evaluation](https://agentskillsatlas.com/skill/?id=69f8dde8426534a9cf58ca7f) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 处理代码与数据可用性、撰写可用性声明时调用。本刊作为中文期刊是否设立独立的制品评审徽章&#40;artifact… | brycewang&#45;stanford | Chinese |
+| [Prai Author Response](https://agentskillsatlas.com/skill/?id=4a2754aeefb87096fae0c5bf) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41;… | brycewang&#45;stanford | Chinese |
+| [Prai Camera Ready](https://agentskillsatlas.com/skill/?id=3f7722fa1ee7967bbbdb130f) | 在《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 稿件被录用后做定稿、校样&#40;清样&#41;核对与出版准备时调用。覆盖录用后按主编终审与编辑意见定稿、恢复作者信息与致谢&#47;基金显名、校样阶段的图表公式参考文献终检、GB&#47;T 7714… | brycewang&#45;stanford | Chinese |
+| [Prai Related Work](https://agentskillsatlas.com/skill/?id=43de79919e586de8533287bb) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 撰写相关工作&#47;文献综述并确立创新性时调用。本刊要求成果具原创创新价值&#44;相关工作须 delta 优先——把本文相对最接近工作的增量讲清&#44;而非文献罗列。覆盖如何组织相关工作、如何在模式识别&#47;机器学习&#47;视觉&#47;NLP 语境中定位 delta、如何用 GB&#47;T 7714… | brycewang&#45;stanford | Chinese |
+| [Prai Reproducibility](https://agentskillsatlas.com/skill/?id=8c2fdfa5557f29826fd04173) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41;… | brycewang&#45;stanford | Chinese |
+| [Prai Review Process](https://agentskillsatlas.com/skill/?id=2cd5450934921859ac99bb77) | 在需要理解《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41;… | brycewang&#45;stanford | Chinese |
+| [Prai Submission](https://agentskillsatlas.com/skill/?id=43e5e8aace53b5e1ad796d4a) | 在向《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 正式提交稿件前做投稿就绪审计时调用。覆盖官方投稿系统 manu46&#46;magtech&#46;com&#46;cn&#47;Jwebprai 的&#34;作者中心&#34;在线投稿、上传前病毒检查、字数 18000&#126;44000 字长文体例、中文摘要&#40;约200字&#41;&#43;英文摘要&#40;约200词&#41;报道性四要素、中英文关键词&#40;3&#126;5&#41;、中图分类号&#40;TP&#41;、GB&#47;T 7714… | brycewang&#45;stanford | Chinese |
+| [Prai Supplementary](https://agentskillsatlas.com/skill/?id=8787c0b067f6f5292ae76fe0) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 划分正文与附录&#47;补充材料&#47;多媒体附件时调用。覆盖以&#34;决定性&#34;为原则区分哪些内容必须进正文&#40;支撑核心主张&#41;、哪些可移入附录&#40;证明细节、额外实验、超参表、更多可视化&#41;、如何组织补充材料使外审无需附录也能判断主要贡献、以及附件&#40;数据样例、演示视频&#41;的提交与匿名注意事项。用于在 18000&#126;44000… | brycewang&#45;stanford | Chinese |
+| [Prai Topic Selection](https://agentskillsatlas.com/skill/?id=bfeefa3963217b27692c27e6) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 判断一个选题是否契合、以及该写成何种稿件类型时调用。本刊专注模式识别、人工智能、机器学习、计算机视觉、自然语言处理、智能系统等 AI 细分方向&#44;比综合性计算机刊更聚焦 AI&#44;与《自动化学报》&#40;控制为主&#41;、《计算机学报》&#40;全学科&#41;、《软件学报》&#40;系统软件&#41;分工不同。用于评估贡献是否有原创增量、是否落在本刊 AI… | brycewang&#45;stanford | Chinese |
+| [Prai Workflow](https://agentskillsatlas.com/skill/?id=e9ca09be97661ce24c047cea) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 规划或推进一次完整投稿&#40;从选题、写作、实证、投稿、外审修回到录用见刊&#41;时调用&#44;作为编排其余 11 个技能的总线。覆盖本刊编辑初审→专家外审→主编终审的同行评审时间线、官方约 6 个月审稿口径、18000&#126;44000… | brycewang&#45;stanford | Chinese |
+| [Prai Writing Style](https://agentskillsatlas.com/skill/?id=26fa75bd8857fe894c9cea38) | 在为《模式识别与人工智能》&#40;Pattern Recognition and Artificial Intelligence&#44; PR&#38;AI&#41; 撰写或打磨中文长文体例时调用。覆盖报道性中文摘要&#40;约200字&#41;与English Abstract&#40;约200词&#41;的四要素、中英文关键词&#40;3&#126;5&#41;、中图分类号&#40;TP&#41;、作者简介与基金项目、参考文献 GB&#47;T 7714… | brycewang&#45;stanford | Chinese |
+
+[← Back](titles-pra.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

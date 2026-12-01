@@ -1,0 +1,17 @@
+# General · Pot
+
+[← Back](titles-po.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Potential](https://agentskillsatlas.com/skill/?id=a84151bf60cccecb909ccca2) | See what a codebase wants to become&#46; The generative counterpart to a foundation audit &#45; read the existing structure and surface the features it already implies&#44; the capacity it isn&#39;t using&#44; and the doors it hasn&#39;t opened&#46; Two modes… | kennykankush | English |
+| [Potenzieller Wettbewerb Marktzutritt](https://agentskillsatlas.com/skill/?id=23cec975abdb9df8f40ea2d3) | Analysiert Markteintrittsschranken fuer die Wettbewerbsanalyse &#40;nicht Marktdefinition&#41;&#58; strukturelle Faktoren Netzwerkeffekte Skaleneffekte Datenzugang regulatorische Huerden Sunk Costs&#46; Bewertet Wahrscheinlichkeit und Wirksamkeit… | Klotzkette | German |
+| [Poteto Mode](https://agentskillsatlas.com/skill/?id=c7105e7209948d27feb70585) | Poteto&#39;s agent style for concise&#44; detailed responses&#44; deliberate subagents&#44; unslopped prose&#44; simple code&#44; and verified work&#46; Use for poteto&#44; &#47;poteto&#45;mode&#44; or requests to | michael&#45;denyer | English |
+| [Potions](https://agentskillsatlas.com/skill/?id=4a49109cefc68911ade5b769) | Here is a series of potions in your inventor&#46; This includes a description of the potion and its price&#46; | mn&#45;munoz | English |
+| [Potpie CLI](https://agentskillsatlas.com/skill/?id=e7e3660a13678420962b2c5d) | Use when the task involves running&#44; explaining&#44; or troubleshooting the Potpie CLI&#46; Covers doctor&#44; login&#44; pot management&#44; search&#44; and ingest commands&#46; | potpie&#45;ai | English |
+| [Potpie Graph](https://agentskillsatlas.com/skill/?id=ec17e45bd1ea816d61abeded) | Use when the task can read or write the project&#45;memory graph through the potpie CLI&#58; discover the contract with graph catalog&#44; read named views with graph read&#44; resolve entity identity with graph search&#45;entities&#44; create validated plans… | potpie&#45;ai | English |
+| [Potpie Pot Scope](https://agentskillsatlas.com/skill/?id=e5ebd5017b2b200bb089653b) | Use when the task is about pot resolution&#58; pot use&#44; env maps&#44; git origin parsing&#44; repo&#45;to&#45;pot mapping&#44; or search&#47;ingest scope inference&#46; | potpie&#45;ai | English |
+| [Potpie Repo Baseline](https://agentskillsatlas.com/skill/?id=268b4e3178c59ef291145eb5) | Use when establishing&#44; refreshing&#44; or deeply understanding a repository&#39;s baseline memory in Potpie&#58; purpose&#44; application type&#44; features&#44; services&#47;modules&#44; environments&#44; deploy shape&#44; dependencies&#44; API contracts&#44; datastores… | potpie&#45;ai | English |
+| [Potpie Source Ingestion](https://agentskillsatlas.com/skill/?id=c10ea37a21a75434f5170331) | Use when the user explicitly asks to ingest&#44; refresh&#44; or deeply understand a repository&#44; PR&#44; issue&#44; ticket&#44; runbook&#44; incident report&#44; document&#44; or web link into Potpie&#46; The harness performs todo&#45;driven discovery&#44; uses… | potpie&#45;ai | English |
+
+[← Back](titles-po.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

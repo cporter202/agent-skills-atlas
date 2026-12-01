@@ -1,0 +1,17 @@
+# Security · Bo
+
+[← Back](../../titles-b.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Board Pack](https://agentskillsatlas.com/skill/?id=6e0d3fa1fa2fb478afda1bd3) | Assemble the quarterly security board pack or audit&#45;committee pack from the section objects the other skills produce&#44; and output it as a print&#45;ready document and an editable PowerPoint deck&#46; Reads each producer&#39;s &#46;board&#46;json against the… | cyberaware&#45;creations | English |
+| [Bola Idor](https://agentskillsatlas.com/skill/?id=5c189f7bba7c1d67ea284ee5) | Use when hunting Broken Object Level Authorization &#40;BOLA&#41; or Insecure Direct Object Reference &#40;IDOR&#41; vulnerabilities in APIs or web applications&#46; | ShulkwiSEC | English |
+| [Bona Fides](https://agentskillsatlas.com/skill/?id=d621d9e8a81bc327292fb9f6) | Römisches Recht&#58; Bona Fides&#46; Geführter Fachmodul mit Quellenlogik&#44; Prüfroutine&#44; Red&#45;Team&#45;Fragen und verwertbarem Output&#46; | Klotzkette | German |
+| [Bonorum Possessio](https://agentskillsatlas.com/skill/?id=be2c8555150be6c719547d9d) | Römisches Recht&#58; Bonorum Possessio&#46; Geführter Fachmodul mit Quellenlogik&#44; Prüfroutine&#44; Red&#45;Team&#45;Fragen und verwertbarem Output&#46; | Klotzkette | German |
+| [Bookkeeping](https://agentskillsatlas.com/skill/?id=2bec18b6f328ebeaa1c32009) | 記帳系統。解析自然語言記帳指令&#44;寫入 SQLite 資料庫並同步 Beancount 帳本。Use when user wants to record expenses&#44; check spending&#44; query transaction history&#44; or manage accounts&#46; Triggers on keywords like &#34;記帳&#34;&#44; &#34;記賬&#34;&#44; &#34;花了&#34;&#44; &#34;買了&#34;&#44; &#34;支出&#34;&#44; &#34;收入&#34;&#44; amount&#43;category patterns… | rikitrader | Chinese |
+| [Borgbackup Deduplicating Encrypted Backup](https://agentskillsatlas.com/skill/?id=3353e1340267186d71574c9a) | BorgBackup &#40;Borg&#41; is a deduplicating backup program with optional compression and authenticated encryption&#46; It uses content&#45;defined chunking for space&#45;efficient daily backups&#44; making it ideal for automating secure incremental backups to… | Community author | English |
+| [Bot Audit](https://agentskillsatlas.com/skill/?id=1ae0486f416fb896c22a4c38) | Полный аудит бота&#58; 3 senior&#45;ревью &#40;баги&#44; security&#44; рефакторинг&#41; &#43; 5 QA&#45;агентов &#40;50 тестов по 10&#41; &#43; health&#45;check&#46; 8 параллельных агентов&#46; | artvision&#45;agency | Russian |
+| [Botlearn Healthcheck](https://agentskillsatlas.com/skill/?id=f485854f47b484d9f952bcb5) | Autonomously inspects a live OpenClaw instance across 5 health domains &#40;hardware&#44; config&#44; security&#44; skills&#44; autonomy&#41; and delivers a quantified traffic&#45;light report with actionable fix guidance&#46; | ndesv21 | English |
+| [Boundary Case Read Classification Via Sequence Alignment](https://agentskillsatlas.com/skill/?id=861789b639dc429222c0db5e) | Use when when two mapping implementations &#40;or versions of the same mapper&#41; show disagreement on per&#45;read mapping status—e&#46;g&#46;&#44; one mapper leaves reads fully unmapped that the other maps&#44; or one maps with high confidence where the other… | HolobiomicsLab | English |
+
+[← Back](../../titles-b.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)

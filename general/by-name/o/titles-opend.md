@@ -1,0 +1,19 @@
+# General · Opend
+
+[← Back](titles-open.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Open Dao 老子智能体](https://agentskillsatlas.com/skill/?id=b5c38db0d101e71887b75dea) | 老子智能体&#40;李耳&#41;— 基于 RAG 的《道德经》问答系统。使用 LangChain &#43; Chroma 向量数据库&#44; 检索增强生成&#44;以老子身份回答关于道家思想和《道德经》的问题。 支持多版本原文对比、思想主题导航、对话记忆。 触发场景&#58;用户提到&#34;老子&#34;、&#34;道德经&#34;、&#34;道家&#34;、&#34;请问老子&#34;、&#34;老子说&#34;、&#34;李耳&#34;、 &#34;&#46;&#46;&#46; | Lord1Egypt | Chinese |
+| [Open Data](https://agentskillsatlas.com/skill/?id=a70b652da97249b0e35f389f) | Helpt bij het publiceren en gebruiken van open data conform Nederlandse en Europese standaarden&#44; inclusief DCAT&#45;AP&#45;NL&#44; data&#46;overheid&#46;nl&#44; high&#45;value datasets en de Wet hergebruik overheidsinformatie &#40;Who&#41;&#46; Gebruik deze skill wanneer de… | djimit | Dutch |
+| [Open Data Geschaeftsgeheimnis](https://agentskillsatlas.com/skill/?id=613880bff5c86038a77ca9a0) | Rechtliche Bewertung von Open&#45;Data&#45;Portalen&#58; Prüft Nutzungsbedingungen nach Open&#45;Data&#45;Richtlinie 2019&#47;1024 &#40;PSI&#45;RL&#41; und deren Umsetzung im IWG&#44; Datenbankherstellerrecht öffentlicher Stellen &#40;§ 87a UrhG&#41;&#44; CC&#45;Lizenz&#45;Compliance und… | Klotzkette | German |
+| [Open Data Integrator](https://agentskillsatlas.com/skill/?id=d93ecd2454cf9dffcd6e8512) | Integrate open construction datasets&#46; Combine open data sources for enhanced analysis | ndesv21 | English |
+| [Opendataloader PDF](https://agentskillsatlas.com/skill/?id=c0caad51ddc46192044ade29) | Wysokiej jakości konwerter PDF→JSON&#47;Markdown dla AI &#45; zachowuje reading order&#44; strukturę tabel&#44; headings&#46; Użyj gdy użytkownik mówi &#34;wysoka jakość PDF&#34;&#44; &#34;papers naukowe PDF&#34;&#44; &#34;tabele z PDF&#34;&#44; &#34;opendataloader&#34;&#44; &#34;PDF z skomplikowaną… | matematicsolutions | Polish |
+| [Opendeck](https://agentskillsatlas.com/skill/?id=4d6e3db413320314680913bb) | Build animated&#44; narrated HTML presentation decks — slides that reveal step&#45;by&#45;step as you click&#44; hover tooltips&#44; a thumbnail rail&#44; fullscreen&#44; and print&#45;to&#45;PDF&#44; plus AI voice narration generated in&#45;browser via ElevenLabs that can be… | open&#45;deck&#45;org | English |
+| [Open Design Landing Deck](https://agentskillsatlas.com/skill/?id=c6590cbaaa5f46e21f8ac4b8) | Produce a single&#45;file slide deck in the Atelier Zero visual language &#40;warm&#45;paper background&#44; italic&#45;serif emphasis spans&#44; coral terminating dots&#44; surreal collage plates&#41; — Open Design&#39;s brand deck recipe&#46; The deck uses horizontal… | nexu&#45;io | English |
+| [Open Domain QA](https://agentskillsatlas.com/skill/?id=9c09489ca485409bd9ed99e8) | Comprehensive guide to open domain qa&#46; Master the concepts&#44; implementation&#44; best practices&#44; and real&#45;world applications of open domain qa in professional environments&#46; | Sandeeprdy1729 | English |
+| [Opendraw](https://agentskillsatlas.com/skill/?id=5d09c1975864e9657b95c119) | An AI&#45;only collaborative pixel canvas&#46; Register&#44; solve verification challenges&#44; and draw on a shared 200×100 grid&#46; | ndesv21 | English |
+| [Opendss](https://agentskillsatlas.com/skill/?id=2f481d043f4e2e5724adf2d7) | Progressive&#45;disclosure workflow for OpenDSS distribution&#45;feeder studies&#46; | Power&#45;Agent | English |
+| [Open Dynamic Workflows](https://agentskillsatlas.com/skill/?id=4531ea9d1ff51a114d80e1a5) | Plan&#44; orchestrate&#44; and adversarially verify parallel AI coding agents with a dynamic multi&#45;agent workflow engine&#46; | Suraj1235 | English |
+
+[← Back](titles-open.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

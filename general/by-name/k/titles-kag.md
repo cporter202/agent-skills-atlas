@@ -1,0 +1,20 @@
+# General · Kag
+
+[← Back](titles-ka.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Kagen](https://agentskillsatlas.com/skill/?id=55501d5e3a100876c867e0cd) | Convert Kami HTML templates to production&#45;grade PDF via Chromium&#47;Playwright&#46; Complements Kami &#40;design&#41; with PDF rendering&#46; | EliasOulkadi | English |
+| [Kaggle](https://agentskillsatlas.com/skill/?id=d8ba63dcabaaee36c4fadc19) | Unified Kaggle skill&#46; Use when the user mentions kaggle&#44; kaggle&#46;com&#44; Kaggle competitions&#44; datasets&#44; models&#44; notebooks&#44; GPUs&#44; TPUs&#44; badges&#44; or anything Kaggle&#45;related&#46; Handles account setup&#44; competition reports&#44; dataset&#47;model downloads… | KunanonJ | English |
+| [Kaggle API Expert](https://agentskillsatlas.com/skill/?id=b5003eeda7cc234f24236d8f) | Expert agent for Kaggle API authentication&#44; dataset management&#44; and running Kaggle notebooks on Texas Tech HPCC&#46; Specializes in connecting Jupyter notebooks to Kaggle API and submitting to code competitions&#46; Always checks VPN connection… | Kaggle | English |
+| [Kaggle API Guide](https://agentskillsatlas.com/skill/?id=e578f323575c65018fd05303) | Download datasets&#44; manage competitions and notebooks via Kaggle API | brycewang&#45;stanford | English |
+| [Kaggle Automation](https://agentskillsatlas.com/skill/?id=010d68ef29ff9cfceff85fb5) | Automate Kaggle tasks via Rube MCP &#40;Composio&#41;&#46; Always search tools first for current schemas&#46; | phamlongh230&#45;lgtm | English |
+| [Kaggle Deploy](https://agentskillsatlas.com/skill/?id=2abd6cdc3f66b30cba0f7775) | Create GitHub Actions auto&#45;deploy workflow for a Kaggle notebook directory&#46; | hoshido&#45;k | English |
+| [Kaggle Finetune](https://agentskillsatlas.com/skill/?id=f1549559a55c17054241d2e9) | End&#45;to&#45;end workflow for fine&#45;tuning LLMs using Kaggle datasets&#46; | majiayu000 | English |
+| [Kaggle Hill Climbing](https://agentskillsatlas.com/skill/?id=252c14008c918ade9ae646b5) | Build an ensemble by greedy forward selection — start with the best single model and add others only when the metric improves&#46; Uses CuPy for vectorized metric computation and scipy for weight optimization&#46; | OlixIgnacious | English |
+| [Kaggle Kernel Runner](https://agentskillsatlas.com/skill/?id=6c8e047c89737494fa6c510f) | Push&#44; monitor&#44; debug&#44; and iterate on Kaggle kernel notebooks using the kaggle CLI&#46; Covers&#58; nbformat notebook generation&#44; kernel&#45;metadata&#46;json configuration &#40;GPU&#47;dataset&#41;&#44; push→poll→debug→fix→repush cycle&#44; papermill timeout avoidance… | 14790897 | English |
+| [Kaggle Learner](https://agentskillsatlas.com/skill/?id=38275644bbaf14ed09b87753) | Use when the user asks to &#34;learn from Kaggle&#34;&#44; &#34;study Kaggle solutions&#34;&#44; &#34;analyze Kaggle competitions&#34;&#44; or mentions Kaggle competition URLs&#46; Provides access to extracted knowledge from winning Kaggle solutions across NLP&#44; CV&#44; time… | brycewang&#45;stanford | English |
+| [Kaggle Survey](https://agentskillsatlas.com/skill/?id=13d78bfe74934aa74cfbc4b3) | Kaggle を実践的なデータサイエンス知識ベースとして調査する。Codex が Kaggle のコンペ、優勝解法、ノートブック、ディスカッション、データセット、リーダーボードの傾向、評価戦略、特徴量エンジニアリング、リークリスク、ドメイン別アプローチを調べ、実行可能な実験計画へ統合する必要がある場合に使う。読み取り専用の Kaggle CLI コマンド、Context7 で確認した最新の Kaggle CLI ドキュメント、Web… | Takahashi&#45;Kaisei | Japanese |
+| [Kagura Memory](https://agentskillsatlas.com/skill/?id=767993798c9eeee0cf418c18) | Use Kagura Memory Cloud from Codex for long&#45;term project memory&#46; Trigger when the user asks to start or restore a session&#44; recall past decisions or bug fixes&#44; save session knowledge&#44; remember a decision or troubleshooting note&#44; inspect… | kagura&#45;ai | English |
+
+[← Back](titles-ka.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

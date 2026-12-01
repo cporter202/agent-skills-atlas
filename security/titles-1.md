@@ -1,0 +1,17 @@
+# Security · 1
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [10x Health Check](https://agentskillsatlas.com/skill/?id=2df1691ea1b44906805dd8b0) | Run a health check on an existing project&#58; dependency audit&#44; security scan&#44; test runner detection&#44; CI&#47;CD evaluation&#44; and missing configuration analysis&#46; Maps the three execution gates &#40;pre&#47;in&#47;post&#41; from &#47;10x&#45;bootstrapper to an… | PixelSculptor | English |
+| [10x Team](https://agentskillsatlas.com/skill/?id=df56c3f2b1fcdb3a4b90e57f) | You MUST use this when building projects end&#45;to&#45;end&#46; Orchestrates all 12 team roles — automatically switches between CTO&#44; architect&#44; PM&#44; engineers&#44; SRE&#44; security&#44; DBA&#44; QA&#44; and EM based on the current phase of work&#46; Starts with… | Jaan&#45;Mustafa | English |
+| [1753 Bug Hunter Prepush](https://agentskillsatlas.com/skill/?id=34bdcd6b548e577f0b0206af) | 1753 SKINCARE pre&#45;push read&#45;only bug&#45;hunter&#46; Single&#45;agent review of the files changed since the last push &#40;or an explicit scope&#41; that flags REAL bugs&#44; regressions&#44; broken contracts&#44; payment&#47;invoice threats&#44; i18n gaps&#44; and a11y blockers… | chgenberg | English |
+| [1c Bitrix Cms Security](https://agentskillsatlas.com/skill/?id=31a1b93dd7df41cb3587c53b) | Безопасность сайтов на «1С&#45;Битрикс&#58; Управление сайтом» — модуль «Проактивная защита» &#40;проактивный фильтр&#47;WAF&#44; веб&#45;антивирус&#44; панель безопасности&#44; OTP&#47;двухфакторка&#41;&#44; безопасная разработка &#40;XSS&#45;экранирование htmlspecialcharsbx… | vrtalex | Russian |
+| [1c Ssl Patterns](https://agentskillsatlas.com/skill/?id=0230d97c88c9164f4cf58526) | SSL&#47;БСП subsystems guidance and search via 1c&#45;mcpsslserver MCP&#46; | Desko77 | English |
+| [1k Auditing Pre Release Security](https://agentskillsatlas.com/skill/?id=107a7a4c94f4bcde6c124198) | Audits security and supply&#45;chain risk between two git refs with Codex cross&#45;validation&#46; 预发布安全审计&#40;含 Codex 交叉验证&#41;。Use when performing pre&#45;release security audits&#44; supply&#45;chain reviews&#44; or comparing two git refs for security regressions&#46;… | OneKeyHQ | English |
+| [1password CLI](https://agentskillsatlas.com/skill/?id=c4b8faf6ae9afac6b9a7a62c) | Entry&#45;point router skill for the 1Password CLI&#46; | radesjardins | English |
+| [1password Credential Lookup](https://agentskillsatlas.com/skill/?id=f81e0e7c156ea5fb46b6380b) | Use when agents need to log into websites&#44; retrieve passwords&#44; or access credentials&#46; CRITICAL &#45; always use findcredential with the website URL&#44; never guess item names&#46; | aiskillstore | English |
+| [1password Direnv Secrets](https://agentskillsatlas.com/skill/?id=e0d6d2ecd2a56236257aff85) | Configures 1Password CLI with direnv for fast&#44; secure credential loading&#46; Activates for&#58; 1Password &#43; direnv setup&#44; slow secrets &#40;&#62;2 sec&#41;&#44; &#46;env&#46;op files&#44; op&#58;&#47;&#47; references&#44; AWS credentials via env vars&#44; &#45;&#45;reveal flag issues&#44; repeated… | diegosouzapw | English |
+
+[← Back](README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=security&lang=all)

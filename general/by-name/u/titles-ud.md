@@ -1,0 +1,18 @@
+# General · Ud
+
+[← Back](../../titles-u.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Ud Dreamwork Hooks](https://agentskillsatlas.com/skill/?id=cc2e1f84d43c9ad48b81ac65) | Dreamwork plugin — optional Claude Code harness hooks for the loop&#44; OFF by default&#46; A PreCompact hook writes a bounded &#34;preservation focus&#34; record &#40;current task&#44; open&#45;question count&#44; trigger&#41; to machine&#45;local state before every… | ultradyn | English |
+| [Ud Dreamwork Worktrees](https://agentskillsatlas.com/skill/?id=2b855b05332cf365ee3ddeed) | Dreamwork plugin — isolated git worktrees for parallel agents&#46; Two modes&#58; &#40;1&#41; subagent&#58; coordinator launches one&#45;task dreamers in &#46;worktrees&#47; with disjoint file ownership&#44; red&#47;green&#47;commit&#44; then validates&#47;rebases&#47;merges&#47;cleans&#59; &#40;2&#41;… | ultradyn | English |
+| [Udebug](https://agentskillsatlas.com/skill/?id=fb5e592dc0560c58f0a56000) | Use on any bug&#44; test failure&#44; or unexpected behavior before proposing a fix&#46; Enforces four&#45;phase root&#45;cause investigation — reproduce&#44; pattern&#45;match&#44; hypothesize&#44; fix — with a hard rule against symptom patches&#46; | btseytlin | English |
+| [Udesign](https://agentskillsatlas.com/skill/?id=0313a5cb64d77f1c353db5e4) | Use before any creative work — features&#44; components&#44; behavior changes&#46; Turns an idea into a validated spec with explicit tradeoffs and unknowns&#44; and splits scope into multiple tasks if it&#39;s too large&#46; Output is the Design section of the… | btseytlin | English |
+| [Udl Barrier Anticipator](https://agentskillsatlas.com/skill/?id=60d24aa1a72c61a7e6bcb6c3) | Predicts access barriers in a learning task before delivery&#44; given a learner variability profile&#46; Distinguishes between barriers addressable through design and those requiring specialist support&#46; | Alex0nder | English |
+| [Udl Lesson Auditor](https://agentskillsatlas.com/skill/?id=6798da70f229440f61b26d9e) | Audits an existing lesson against UDL&#39;s three principles — engagement&#44; representation&#44; and action&#47;expression&#46; Identifies specific access barriers and suggests concrete modifications ranked by impact&#46; | Alex0nder | English |
+| [Udl Options Designer](https://agentskillsatlas.com/skill/?id=3bef2d9b08479fb660bcdef0) | Generates multiple means of engagement&#44; representation&#44; and action&#47;expression for a given learning goal&#46; Produces specific&#44; practical alternatives — not generic options — and recommends the highest&#45;impact single change&#46; | Alex0nder | English |
+| [Udoc](https://agentskillsatlas.com/skill/?id=47ca23a498c4108ec009fba8) | Update documentation and generate changelog from a completed ETNATRADER task implementation | tombelial666 | English |
+| [Udocument](https://agentskillsatlas.com/skill/?id=a2569ba3e804883da1ffba39) | Use when writing or editing documentation — project docs&#44; CLAUDE&#46;md&#44; READMEs&#44; SKILL&#46;md&#44; docstrings&#44; inline comments&#46; Auto&#45;triggers on &#46;md files and docstring edits&#46; Enforces lead&#45;with&#45;why&#44; kill stale content&#44; lists over tables&#44; no… | btseytlin | English |
+| [Udon Noodle Recipe Search](https://agentskillsatlas.com/skill/?id=992e42732d12bf78e2cdfc85) | Search and browse 100 curated Japanese udon noodle recipes from Cookpad&#46; | Lord1Egypt | English |
+
+[← Back](../../titles-u.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

@@ -1,0 +1,24 @@
+# General · Kic
+
+[← Back](titles-ki.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Kicad](https://agentskillsatlas.com/skill/?id=437b7c01759cee560bdf7b0a) | Analyze KiCad projects and PDF schematics&#58; schematics&#44; PCB layouts&#44; Gerbers&#44; footprints&#44; symbols&#44; netlists&#44; and design rules&#46; Reviews designs for bugs&#44; traces nets&#44; cross&#45;references schematic to PCB&#44; extracts BOM data&#44; checks DRC&#47;ERC… | mgiesen | English |
+| [Kicad Library](https://agentskillsatlas.com/skill/?id=1e3799d69d781b6c5c0ca01a) | Library management workflow for KiCAD — creating symbols&#44; footprints&#44; and managing libraries via MCP tools&#46; | mixelpixx | English |
+| [Kicad Manufacture](https://agentskillsatlas.com/skill/?id=de8e28e5f89847a2890d29cb) | Manufacturing and fabrication workflow for KiCAD projects via MCP tools&#46; | mixelpixx | English |
+| [Ki CAD PCB](https://agentskillsatlas.com/skill/?id=d98ad67ceea4959da7f4280e) | Control KiCAD for electronic circuit design&#44; schematic creation&#44; and PCB layout operations | majiayu000 | Uncertain |
+| [Kicad Pcb](https://agentskillsatlas.com/skill/?id=5317bbe3cf71b1e2d51ed15b) | Workflow skill for KiCAD PCB layout and routing via MCP tools&#46; | mixelpixx | English |
+| [Kicad Review](https://agentskillsatlas.com/skill/?id=8111ca76f5c07e8f211c8430) | Design review and validation workflow for KiCAD projects via MCP tools&#46; | mixelpixx | English |
+| [Kicad Schematic](https://agentskillsatlas.com/skill/?id=31a57f2b02a492844767e144) | Workflow skill for KiCAD schematic design via MCP tools&#46; | mixelpixx | English |
+| [Kicad Setup](https://agentskillsatlas.com/skill/?id=1ce94c7108e7870aa8b9c4b6) | KiCad 회로도 에이전트와 CLAUDE&#46;md를 타겟 프로젝트에 설치합니다&#46; &#39;KiCad 설정&#39;&#44; &#39;kicad 설치&#39;&#44; &#39;KiCad 에이전트 설치&#39;&#44; &#39;회로도 셋업&#39; 등의 요청에 자동 적용&#46; | pjy4617 | Korean |
+| [Kickbox Automation](https://agentskillsatlas.com/skill/?id=ce0840fa65cc22545a9524c3) | Automate Kickbox tasks via Rube MCP &#40;Composio&#41;&#46; Always search tools first for current schemas&#46; | phamlongh230&#45;lgtm | English |
+| [Kick Off](https://agentskillsatlas.com/skill/?id=93b91b3e399d807252bff873) | Run the full Lineup agentic pipeline for complex tasks&#44; with optional per&#45;project tactics | izantech | English |
+| [Kickoff](https://agentskillsatlas.com/skill/?id=c82f343b6008f60ac6bf65ad) | Kick off GoC in a fresh repo — introduce GoC&#44; ask which persona fits&#44; confirm AGENTS&#46;md merge&#44; scaffold project state via goc install&#46; AUTO&#45;INVOKE when the user says &#34;kickoff&#34;&#44; &#34;use GoC here&#34;&#44; &#34;set up game of cards&#34;&#44; &#34;initialize GoC&#34;… | zauberzeug | English |
+| [Kickoff Agenda Builder](https://agentskillsatlas.com/skill/?id=4a2604e6ab5db38d01eeb8ad) | Use when a first implementation kickoff agenda must be grounded in confirmed commitments&#44; known risks&#44; open questions&#44; and approval gates&#46; | vibesec&#45;advisory | English |
+| [Kickoff Agenda Designer](https://agentskillsatlas.com/skill/?id=f7d9c175fc923bf6c8bd0465) | Proje kick&#45;off &#40;başlangıç&#41; toplantısı için detaylı gündem&#44; kolaylaştırıcı notları&#44; zaman bloğu&#44; katılımcı listesi&#44; beklenen çıktılar ve hazırlık listesi üretir&#46; İç ekip ve müşteri&#47;sponsor kick&#45;off&#39;larını ayrı formatlarda işler&#46;… | bahadir&#45;digital | Turkish |
+| [Kickoff Guide](https://agentskillsatlas.com/skill/?id=bdea8c74ceaef90325571039) | 착수보고서 작성 기준 문서를 Markdown으로 생성하고&#44; &#47;visualize로 인터랙티브 HTML 가이드를 만든다&#46; PM 표준 기반 9개 섹션별 작성법·좋은 예·나쁜 예·흔한 실수를 시각화&#46; Keywords&#58; 착수보고서 작성법&#44; kickoff guide&#44; project charter template&#44; 작성 기준&#44; 작성 가이드&#44; 예시&#44; 템플릿&#44; 시각화&#46; | SeokRae | Korean |
+| [Kickoff Review](https://agentskillsatlas.com/skill/?id=ddacc6571fa18316951a015f) | 착수보고서&#40;Project Charter &#47; Kickoff Report&#41;를 PMI&#47;PRINCE2 표준 기반으로 체크리스트 검토&#46; 완성도·모호성·일관성·리스크를 분석하고 종합 점수&#40;A&#126;D&#41; 및 개선 권고사항을 제시&#46; Keywords&#58; 착수보고서 검토&#44; kickoff review&#44; project charter review&#44; PM 문서 검토&#44; 완성도 체크&#44; 리스크 분석&#44; 프로젝트 착수&#46; | SeokRae | Korean |
+| [Ki Club Adaptive Theming](https://agentskillsatlas.com/skill/?id=50c71453ea348e0df4fac52d) | Implementiert ein dynamisches&#44; CSS&#45;Variablen&#45;basiertes Theme&#45;System für Websites mit Theme&#45;Switcher UI&#44; LocalStorage&#45;Persistenz und Unterstützung für interne sowie externe Themes&#46; Verwende diesen Skill&#44; wenn der Benutzer ein… | jw45665 | German |
+
+[← Back](titles-ki.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

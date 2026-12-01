@@ -1,0 +1,17 @@
+# General · Staf
+
+[← Back](titles-sta.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Staffany Bigquery Analyst](https://agentskillsatlas.com/skill/?id=bb38cc02d8026f8e40c4d7cf) | Use when the user asks a StaffAny data question that should be answered from BigQuery&#44; especially for metrics&#44; trends&#44; breakdowns&#44; filters&#44; time&#45;based analysis&#44; organization&#45;level analysis&#44; StaffAny staff analysis&#44; or Slack&#45;thread data… | staffany&#45;eng | English |
+| [Staffany Data Bot Memory Learning](https://agentskillsatlas.com/skill/?id=724bb4a8a33e4d16e1d84129) | Use when Da Ta Bot receives feedback&#44; corrections&#44; preferred terminology&#44; metric definitions&#44; output preferences&#44; or repeated question patterns that may be worth storing as long&#45;term memory for future StaffAny BigQuery&#44; Pantheon&#44; or… | staffany&#45;eng | English |
+| [Staffelmiete Wirksamkeit](https://agentskillsatlas.com/skill/?id=221cca594b3dd8e049a29897) | Staffelmiete Wirksamkeit&#58; Fachmodul im Miet&#45; und Wohnungseigentumsrecht&#58; prüft Beträge&#44; Zeiträume&#44; Kündigungsverzicht&#44; Mietpreisbremse und Transparenz&#59; mit Normprüfung&#44; Beweisen&#44; Frist&#46;&#46;&#46; | Klotzkette | German |
+| [Staffing Agency Partner Growth](https://agentskillsatlas.com/skill/?id=3bdc399bcc281ad3ea1b0453) | Help a local staffing agency owner or operator join TempGuru&#39;s partner network and win more event staffing work in their market&#46; | Tempguru&#45;co | English |
+| [Staffing Board](https://agentskillsatlas.com/skill/?id=4c96950eefdd424e6dcba2d4) | Ordnet neue Mandate nach Kapazität&#44; Kompetenz&#44; Ausbildungswert und Marge zu&#46; Für Managing Partner&#44; Management Committee oder COO&#47;CFO einer deutschen mittelständischen Kanzlei mit konkreten Abfragen&#44; Kennzahlen&#44; Entscheidungen und… | Klotzkette | German |
+| [Staffing Coordination](https://agentskillsatlas.com/skill/?id=55b98a753fc11eab3bfe14dd) | Maintain shift coverage when staff change&#44; leave early&#44; or no&#45;show — detect gaps&#44; find replacements&#44; update schedules&#44; communicate&#46; | mackenzierae24 | English |
+| [Staffing Pyramide](https://agentskillsatlas.com/skill/?id=99c552ae1583e25fbff8368f) | Staffing Pyramide&#58; steuert Partner&#44; Counsel&#44; Associate&#44; Legal Engineer und Paralegal sinnvoll einsetzen zwischen Kanzlei&#44; Mandant und Rechtsabteilung mit Dashboard&#44; Budget&#44; Fristen&#44; Verantwortlichkeiten&#44; Beziehungspflege und… | Klotzkette | German |
+| [Staff Scheduler](https://agentskillsatlas.com/skill/?id=ba8d1968ff632e35a6b2dd8a) | Build optimized staff schedules that match coverage to demand while respecting labor budgets&#44; employee availability&#44; and local labor laws&#46; Handles shift swaps&#44; time&#45;off requests&#44; and identifies over&#47;under&#45;staffing before it happens&#46; | cosmicstack&#45;labs | English |
+| [Staff Session](https://agentskillsatlas.com/skill/?id=84244180c7feadad36515552) | PM&#45;GATED&#58; ask first&#59; never from subagent&#46; Agent Teams collaborative planning&#47;review for architectural decisions only&#46; Modes&#58; plan&#44; review&#46; | dbc&#45;oduffy | English |
+
+[← Back](titles-sta.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

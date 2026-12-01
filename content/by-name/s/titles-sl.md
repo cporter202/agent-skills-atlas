@@ -1,0 +1,15 @@
+# Content & writing · Sl
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=content&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Slack Message Writer](https://agentskillsatlas.com/skill/?id=50125f744f7882160a641cd1) | Craft effective&#44; well&#45;formatted Slack messages for team communication | ID8Labs | English |
+| [Slides Creator](https://agentskillsatlas.com/skill/?id=0e681c772c3911dc8f951df8) | Narrative&#45;first slide deck creation&#46; Guides users through structured narrative design &#40;ABCDEFG model&#41;&#44; then delegates visual generation to baoyu&#45;slide&#45;deck&#46; Triggers on &#34;create slides&#34;&#44; &#34;make a presentation&#34;&#44; &#34;generate deck&#34;&#44; &#34;slide… | daymade | English |
+| [Slides Gen](https://agentskillsatlas.com/skill/?id=b993895e2071418e3b8816ab) | Generate slides&#46;md from a script&#47;voiceover file and source document&#46; Maps narrative sections to typed slide outlines with real data&#44; chart specs&#44; and animation directives&#46; Usage&#58; &#47;slides&#45;gen &#45;&#45;script voiceover&#46;md &#45;&#45;source full&#46;md… | flowKKo | English |
+| [Slidev Markdown Presentation Slides Developers](https://agentskillsatlas.com/skill/?id=76d1f2b6fdf22868d091e8d1) | Slidev is a web&#45;based presentation tool built for developers that turns Markdown files into interactive slide decks with code highlighting&#44; live coding via Monaco Editor&#44; LaTeX math&#44; Mermaid diagrams&#44; and export to PDF or PPTX&#46; | Community author | English |
+| [Slim Meeting Summary](https://agentskillsatlas.com/skill/?id=f2cfcbd8b8767bd07cdf1f9a) | Write comprehensive meeting summaries with action items from meeting notes&#44; transcripts&#44; or agendas&#46; Automatically fulfills actionable tasks using available tools discovered from TECH&#46;md &#40;MCP servers&#44; APIs&#44; local scripts&#41; and provides… | majiayu000 | English |
+| [Slop Score](https://agentskillsatlas.com/skill/?id=25d65a4d91ad47c1290c038f) | One repeatable RSI pass over CODE SLOP — the slop the compiler can&#39;t see&#46; Runs the code&#45;slop scorecard &#40;tools&#47;codeslopscorecard&#46;py&#41;&#44; reads the slop&#45;debt work&#45;list&#44; retires debt worst&#45;first using ONLY genuine fixes &#40;extract a copy&#45;paste… | anthony&#45;chaudhary | English |
+| [Slovak to English Gdpr Translation](https://agentskillsatlas.com/skill/?id=eff30cf2d270c6cc07b32c74) | Translates legal articles from Slovak to English with strict terminology mappings for GDPR terms &#40;&#39;prevádzkovateľ&#39; to &#39;Controller&#39;&#44; &#39;sprostredkovateľ&#39; to &#39;processor&#39;&#41;&#44; maintaining text structure and grammatical accuracy&#46; | gabrielmoreira | English |
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=content&lang=all)

@@ -1,0 +1,15 @@
+# Sales · Sc
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Scheduler and Booking Design](https://agentskillsatlas.com/skill/?id=38d62ed15800ff51decc55f2) | Designing meeting schedulers and booking experiences that qualify leads&#44; set up calls well&#44; and convert at higher rates than a generic Calendly link&#46; Availability logic&#44; qualification gating&#44; prep automation&#44; follow&#45;up sequencing&#46;… | rampstackco | English |
+| [Schiffbauwerk Closing Planen](https://agentskillsatlas.com/skill/?id=0b7aa548006a3b104c85dd8e) | Schiffbauwerk&#58; Closing eines Schiff im Bau &#40;Schiffbauwerk&#41;&#45;Kaufs oder einer Finanzierung planen&#58; Eigentumsuebergang &#40;SchRG § 2&#41;&#59; Hypothekenloesung &#40;SchRG § 19&#41;&#59; simultane Zahlung und Eintragung&#59; Zertifikats&#45;Ummeldung&#46; Output… | Klotzkette | German |
+| [Schiffshypothek Closing Planen](https://agentskillsatlas.com/skill/?id=f100752e2a835b9ea65133d7) | Schiffshypothek&#58; Closing eines hypothekenbelastetes Seeschiff&#45;Kaufs oder einer Finanzierung planen&#58; Eigentumsuebergang &#40;SchRG § 2&#41;&#59; Hypothekenloesung &#40;SchRG § 19&#41;&#59; simultane Zahlung und Eintragung&#59; Zertifikats&#45;Ummeldung&#46; Output… | Klotzkette | German |
+| [Schiffsverkauf Closing](https://agentskillsatlas.com/skill/?id=df55c22008ad52369c746220) | Mandant schliesst Schiffsveraeusserung ab&#58; MOA &#40;Norwegian Saleform&#47;Nipponsale&#41; prufen&#59; Closing&#45;Bedingungen&#59; Eigentumsuebergang &#40;SchRG § 2&#41;&#59; Flaggenwechsel&#59; Loeschung alter Hypotheken &#40;SchRG § 19&#41;&#59; P&#38;I&#45;Abrechnung&#59; Zertifikats&#45;Ummeldung&#46;… | Klotzkette | German |
+| [Score Accounts](https://agentskillsatlas.com/skill/?id=55b91bb078ba97616bddee75) | Score and rank a list of accounts &#40;mixed ZoomInfo company IDs&#44; names&#44; or domains&#41; by ICP fit &#43; buying intent &#43; recent triggers&#46; Returns per&#45;account composite score &#40;0–100&#41;&#44; tier &#40;A&#47;B&#47;C&#41;&#44; explainable component breakdown &#40;fit &#47; intent &#47;… | Zoominfo | English |
+| [Screening Deal Flow Pipeline](https://agentskillsatlas.com/skill/?id=ecd8f7c3ebcbabfe1ad09f4a) | Filters inbound deal flow against fund thesis&#44; stage&#44; sector&#44; and return requirements with structured pass&#47;advance decisions&#46; | CaseMark | English |
+| [Sc Sales Tax](https://agentskillsatlas.com/skill/?id=2bb836667f57c86c0908df6f) | Use when asked about South Carolina sales tax&#44; South Carolina use tax&#44; SC sales tax nexus&#44; SC sales tax returns&#44; SC exemption certificates&#44; taxability of goods or services in South Carolina&#44; or any request involving South Carolina… | openaccountants | English |
+
+[← Back](../../titles-s.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=sales&lang=all)

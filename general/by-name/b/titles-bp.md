@@ -1,0 +1,32 @@
+# General · Bp
+
+[← Back](../../titles-b.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Bpa Rules](https://agentskillsatlas.com/skill/?id=b0dd3f009fd9b511c2881b47) | Interactive BPA rule generation for Power BI semantic models&#59; guided discovery&#44; model investigation&#44; and expert rule authoring&#46; Automatically invoke when the user mentions &#34;BPA rule&#34;&#44; &#34;Best Practice Analyzer&#34;&#44; or asks to &#34;create a BPA… | data&#45;goblin | English |
+| [Bpcore Engine](https://agentskillsatlas.com/skill/?id=f393dda632d6b9a8bb3d5571) | BPCore Engine &#45; Lua game framework for Gameboy Advance with sprites&#44; tilemaps&#44; entities&#44; collision&#44; audio&#44; multiplayer | Mte90 | English |
+| [Bp Gateway Validate](https://agentskillsatlas.com/skill/?id=d83f690032be5ca021da67e2) | Use when the user asks to &#34;validate gateway&#34;&#44; &#34;check gateway routing&#34;&#44; &#34;verify gateway command&#34;&#44; &#34;lint gateway&#34;&#44; &#34;test gateway&#34;&#44; or needs to verify a gateway command structure is complete and correct&#46; Triggers on &#34;validate gateway&#34;… | hiivmind | English |
+| [Bpjs Calculator](https://agentskillsatlas.com/skill/?id=23b080b1277c86eea5ebc166) | Calculate monthly employer and employee contributions for BPJS Ketenagakerjaan and BPJS Kesehatan&#46; | adamriofc | English |
+| [Bpjs Tenagakerja Admin](https://agentskillsatlas.com/skill/?id=0504eb4ac7660c3595f1dd61) | Guide for HR administrators managing the BPJS Ketenagakerjaan corporate portal &#40;SIPP&#41;&#46; | adamriofc | Indonesian |
+| [Bpmn Best Practices](https://agentskillsatlas.com/skill/?id=7d311dd46fe51f669c169219) | Review and apply BPMN modeling best practices to a process&#46; | meyerdan | English |
+| [Bpmn Optimized Reader](https://agentskillsatlas.com/skill/?id=f03cacb80cb16f5a3a8910c0) | Use when an agent needs to inspect&#44; understand&#44; summarize&#44; validate&#44; or reason about BPMN files or BPMN XML&#46; Convert BPMN to the bundled optimized JSON format first&#44; then analyze the compact representation&#46; Also use when evaluating… | killreal777 | English |
+| [BPM Transformation Partner](https://agentskillsatlas.com/skill/?id=af82117fb4cb642b4976c9c5) | Helps COOs&#44; BPM Leads&#44; and Transformation teams plan and sequence BPM initiatives using the wiki content as a baseline&#46; | InsightPulseAI | English |
+| [Bprr](https://agentskillsatlas.com/skill/?id=a2c3a7b4aeac9902f89bf21d) | Bulk review all unreviewed pull requests for the awesome&#45;quant curated list&#46; Review all open PRs without the &#34;reviewed&#34; label in one session&#44; then present a summary table for user selection before merging&#46; | wilsonfreitas | English |
+| [Bp Skill Upgrade](https://agentskillsatlas.com/skill/?id=ff4b93db7bb6ccf9db42fd1b) | Use when the user asks to &#34;upgrade workflow&#34;&#44; &#34;migrate workflow version&#34;&#44; &#34;update schema version&#34;&#44; &#34;fix deprecated types&#34;&#44; &#34;upgrade workflow&#46;yaml&#34;&#44; &#34;modernize workflow&#34;&#44; or needs to update a workflow&#46;yaml from an older schema to v2&#46;4&#43;&#46;… | hiivmind | English |
+| [Bpx Export](https://agentskillsatlas.com/skill/?id=3c10a7c18e5b356864f12576) | BPX export command skill&#46; Inspect export headers or update selected header fields&#46; | wilddogjp | English |
+| [Bpx Find](https://agentskillsatlas.com/skill/?id=fcc99e5e5b4145421d4b89bc) | BPX find command skill&#46; Scan directories for assets and summarize parse outcomes&#46; | wilddogjp | English |
+| [Bpx Import](https://agentskillsatlas.com/skill/?id=00c0a246fe90bfbf9b27159d) | BPX import command skill&#46; Inspect ImportMap entries and aggregate import dependency graphs&#46; | wilddogjp | English |
+| [Bpx Level](https://agentskillsatlas.com/skill/?id=5d1ce964b6970d0ae8bfe1e6) | BPX level command skill&#46; Inspect level exports and read&#47;write actor properties in &#46;umap&#46; | wilddogjp | English |
+| [Bpx Material](https://agentskillsatlas.com/skill/?id=4d37faa3d61591f70a2600d6) | BPX material command skill&#46; Inspect materials&#44; scan child instances&#44; and extract custom HLSL&#46; | wilddogjp | English |
+| [Bpx Metadata](https://agentskillsatlas.com/skill/?id=b89504202ac6f62af6a4690a) | BPX metadata command skill&#46; Read metadata exports or update root&#47;object metadata key&#45;values&#46; | wilddogjp | English |
+| [Bpx Name](https://agentskillsatlas.com/skill/?id=5636fe8d92adb7c995ce119d) | BPX name command skill&#46; Inspect and edit NameMap entries with UE5&#45;compatible hashes&#46; | wilddogjp | English |
+| [Bpx Package](https://agentskillsatlas.com/skill/?id=1f6887f41f68d0e353eefa44) | BPX package command skill&#46; Inspect package metadata&#47;sections or update package flags&#46; | wilddogjp | English |
+| [Bpx Prop](https://agentskillsatlas.com/skill/?id=370587d4f01689b342b5c85e) | BPX prop command skill&#46; Read decoded properties or mutate properties in one export&#46; | wilddogjp | English |
+| [Bpx Ref](https://agentskillsatlas.com/skill/?id=c4f91ab1dd1c61d14aee83cc) | BPX ref command skill&#46; Bulk&#45;rewrite reference strings in NameMap and decoded properties&#46; | wilddogjp | English |
+| [Bpx Shared](https://agentskillsatlas.com/skill/?id=b248602ecf8c81dd08997f2d) | Shared BPX safety and execution guidance&#46; Use before command&#45;specific BPX skills&#46; | wilddogjp | English |
+| [Bpx Validate](https://agentskillsatlas.com/skill/?id=02ec499055513196f55d6426) | BPX validate command skill&#46; Run package integrity checks &#40;exit code 2 when result is not OK&#41;&#46; | wilddogjp | English |
+| [Bpx Var](https://agentskillsatlas.com/skill/?id=f9e943cbebb02efb049b4ed5) | BPX var command skill&#46; Inspect variable defaults&#47;declarations and update defaults or names&#46; | wilddogjp | English |
+| [Bpx Widget](https://agentskillsatlas.com/skill/?id=a49d3e5a553fc6835965540a) | BPX widget construction and inspection skill&#46; Use for widget&#45;init&#47;read&#47;parent&#45;class&#47;add&#47;remove&#47;write workflows&#46; | wilddogjp | English |
+
+[← Back](../../titles-b.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

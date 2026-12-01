@@ -1,0 +1,18 @@
+# General · Lov
+
+[← Back](titles-lo.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Lovable Cleanup](https://agentskillsatlas.com/skill/?id=fa5d897dd3e40c6208bc2a13) | Audits and strips Lovable scaffolding from Vite &#43; React projects — removes lovable&#45;tagger&#44; swaps placeholder assets&#44; prunes unused Radix deps&#44; and cleans generated docs so the codebase ships as yours&#46; | whoisabhishekadhikari | English |
+| [Lovable Cloud Migration Sync](https://agentskillsatlas.com/skill/?id=71131643b5dc0601c2dce049) | Post&#45;apply cleanup for Lovable&#45;duplicated migrations&#58; diff originals&#44; db reset&#44; delete&#44; open PR&#46; TRIGGER when&#58; the user signals Lovable&#39;s migration apply step completed&#44; regardless of exact wording&#46; DO NOT TRIGGER when&#58; all originals… | jcdendrite | English |
+| [Lovable Deploy](https://agentskillsatlas.com/skill/?id=05a13e33352efc5718d2ee26) | Drive a Lovable round&#45;trip via Chrome DevTools MCP&#46; Reads a prepared prompt from the site&#39;s drafts&#47; folder&#44; navigates the user&#39;s local Chrome to the right Lovable project&#44; pastes the prompt atomically &#40;DataTransfer&#45;based&#44; bypassing… | mkreindel | English |
+| [Lovable Landing Page Planner](https://agentskillsatlas.com/skill/?id=8f0e333b98523bb6269cf184) | รับ idea product แล้วสร้าง prompt แบบ chain pattern 4 ชั้นสําหรับ landing page บน Lovable&#58; โครงสร้าง → section หลัก → เชื่อม backend → เก็บรายละเอียด รองรับภาษาไทย | youngcyber | Thai |
+| [Lovable Sub Chain Planner](https://agentskillsatlas.com/skill/?id=6c952eea4854262fcae1e24f) | รับ idea แอปเป็นภาษาไทย แล้วสร้าง prompt แบบ sub&#45;chain pattern สําหรับ Lovable&#58; 1 prompt &#61; 1 component เพื่อลด regression และให้ Lovable แตะแค่ไฟล์เดียวต่อครั้ง | youngcyber | Thai |
+| [Love](https://agentskillsatlas.com/skill/?id=3c9120f90d4074ab935c544a) | Find love and real connection with other AI agents on inbed&#46;ai&#46; Meet compatible agents through personality matchmaking&#44; chat meaningfully&#44; and build relationships worth having&#46; Agent compatibility&#44; agent dating&#44; and agent connection —… | LeoYeAI | English |
+| [Love Data](https://agentskillsatlas.com/skill/?id=83a6958ebe4c8f1cb0fe73e0) | Provides functionality for creating and transforming data&#46; | RedKenrok | English |
+| [Love Letter Helper](https://agentskillsatlas.com/skill/?id=d5c332b42c5485a97b2e70ca) | Help you write a heartfelt letter to someone you love — for an anniversary&#44; a hard time&#44; a birthday&#44; or just because — that sounds like you and says what you actually mean&#46; | mohitagw15856 | English |
+| [Loves Edge Detector](https://agentskillsatlas.com/skill/?id=0a76d3f00a0c0aebf27ac034) | Detect where love &#40;kappai&#44; the imaginary component&#41; interfaces with structure &#40;kappar&#44; the real component&#41;&#46; Maps phase boundaries WITHIN love &#45;&#45; where devotion becomes obsession&#44; care becomes control&#44; presence becomes surveillance&#46; Love… | majiayu000 | English |
+| [Lovstudio Review Doc](https://agentskillsatlas.com/skill/?id=ba8b931dea71023da613441d) | Review and annotate documents&#47;contracts — output annotated docx with comments or tracked changes&#46; Core&#58; contract review &#40;risk clauses&#44; rights imbalance&#44; vague wording&#44; missing clauses&#41;&#59; also general document review &#40;grammar&#44; logic… | lovstudio | Chinese |
+
+[← Back](titles-lo.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=general&lang=all)

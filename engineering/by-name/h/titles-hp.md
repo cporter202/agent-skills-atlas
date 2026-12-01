@@ -1,0 +1,15 @@
+# Engineering · Hp
+
+[← Back](../../titles-h.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
+
+| Skill on Atlas | What it does | Author | Language |
+| --- | --- | --- | --- |
+| [Hpca Topic Selection](https://agentskillsatlas.com/skill/?id=d108656409dae34b119cf287) | Use when deciding whether a project is HPCA&#45;shaped or better routed to ISCA&#44; MICRO&#44; ASPLOS&#44; or a systems&#47;theory venue&#44; weighing whether the machine&#44; the mechanism&#44; or the measurement is the contribution&#44; and whether the main track or… | brycewang&#45;stanford | English |
+| [Hpc Submit](https://agentskillsatlas.com/skill/?id=98371ef9e7e060b81fccad90) | Generates HPC job&#45;submission scripts &#40;SLURM&#44; PBS&#47;Torque&#44; SGE&#47;UGE&#44; LSF&#41; from a Python&#47;R&#47;Julia script with sensible resource estimates&#44; partition selection&#44; module loading&#44; and container setup&#46; | hotak92 | English |
+| [Hpg Audit Optimize](https://agentskillsatlas.com/skill/?id=2e97b69eef50aef24621b861) | Use when auditing&#44; reviewing&#44; optimizing or cleaning up the HPG codebase — Code&#45;Review&#44; Performance&#45;Analyse&#44; tote Konstanten&#44; Modul&#45;Duplikate&#44; Batch&#45;Größen&#44; librosa&#45;Speicher&#44; Doku&#45;Widersprüche&#44; Release&#45;&#47;Produktionsreife&#45;Check&#46; | Crusty696 | German |
+| [Hpp Hunter](https://agentskillsatlas.com/skill/?id=efc1352e9f112baf9cf75cf7) | Complete HTTP Parameter Pollution methodology — server behavior fingerprinting&#44; server&#45;side and client&#45;side HPP&#44; WAF bypass via parameter splitting&#44; OAuth&#47;payment&#47;access&#45;control abuse&#44; header and JSON body pollution&#44; and report structure&#46; | Rifteo | English |
+| [Hps Retro Tv](https://agentskillsatlas.com/skill/?id=592765b367957b44c5a6946e) | Retro TV deck — 80s&#47;90s picture&#45;tube nostalgia as a locked single&#45;theme HTML deck&#46; Warm cream canvas with CRT scanlines overlaid on every slide&#44; curved&#45;glass tube vignette&#44; amber e67e14 &#47; brick&#45;red c73a1f accents&#44; Playfair Display… | nexu&#45;io | English |
+| [Hps True Blueprint](https://agentskillsatlas.com/skill/?id=c9aea4ab0c193fdfad83f274) | True Blueprint deck theme — blueprint&#45;blue 0b3a6f field under a 40px white drafting grid&#44; dashed&#45;border translucent cards&#44; white&#47;ice&#45;blue ink with amber annotations&#44; all JetBrains Mono&#44; 2px corners&#44; zero shadows&#46; Drawing&#45;sheet chrome… | nexu&#45;io | English |
+| [Hpx Architecture](https://agentskillsatlas.com/skill/?id=930a4d4a1113b4f1b4a00aea) | Maps HPX C&#43;&#43; library components to their vendor&#47;hpx&#47; source locations&#44; tracks which HPX features are already wrapped in HPyX&#44; and identifies unwrapped candidates for new Python bindings&#46; | uw&#45;ssec | English |
+
+[← Back](../../titles-h.md) · [Category index](../../README.md) · [Search on Atlas](https://agentskillsatlas.com/skills/?category=engineering&lang=all)
